@@ -57,7 +57,7 @@
     412,
     3723
    ],
-   "area_from": "the grid finder (s0-L000-g2): 9 squares disagree with the puzzle's",
+   "area_from": "the drawn grid (s0-L000-g2): 9 squares disagree with the puzzle's",
    "how": "paired (pair/1): next issue, same printed title; 1 candidate(s) in the window"
   }
  ],
@@ -75,10 +75,13 @@
   },
   "doubts": [],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "paired",
    "pairing_json": "issues/1925-04-04/pairing.json"
-  }
+  },
+  "held": [
+   "pages (solution): the key is a drawn grid (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing"
+  ]
  },
  "batches": [],
  "state": "held",
@@ -148,14 +151,53 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T20:44:25Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-04-11 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:46:14Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 15, loose 9, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:46:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:46:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:17:55Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-04-11 leaf 0"
+  },
+  {
+   "at": "2026-12-13T21:46:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there; pages (solution): the key is a drawn grid (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
-   "shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there"
+   "shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
+   "pages (solution): the key is a drawn grid (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing"
   ],
   "waits": [
    "check labels-match: 24 clues for 23 slots; no slot for A1"
@@ -441,10 +483,10 @@
    "readings/2.xd": "sha256:2ee30d0affd0ebf2a25ed81ab4f08d0aff0ef36ab970f50882e6b8341a12d7b5",
    "readings/2.doubts.tsv": "sha256:6392558e7d1207e8a77f7cceb7f3376869049c906e2dd171815c4b5528791174",
    "compare.json": "sha256:9bb0494835852b238c0acb560382edb324ce0e10ebc5dc3a7e329e1ce91d2648",
-   "trace.json": "sha256:d3ab861d6bed4ac520fa7126ad6159f48dff7270b870f65adfde2afbf5bf41ea",
-   "checks.json": "sha256:a8d31f67063cb7ea50323612a846c180fd2f2723c63f32343e46a4595aa5c552",
+   "trace.json": "sha256:cbb0164a67a801d0daafe7c1db1825d8af63eef12cf3341beff3227dd7c1bb6c",
+   "checks.json": "sha256:020965b8235565f5be3029cd1775fecac9ff9904548131e4ecd7883b6e1507ad",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+   "../../rules/run.json": "sha256:3986ab337db9551b37e5f246e647ba33acb6cb95c4b34b4a7a2fb166fa572d22"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "courier",
- "made": "2026-12-13T20:14:29Z",
+ "made": "2026-12-13T21:46:14Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -227,7 +227,7 @@
     "clean": 1
    },
    "held_by_reason": {
-    "pages (solution)": 4,
+    "pages (solution)": 5,
     "shape": 2
    },
    "reopened": [],
@@ -256,8 +256,8 @@
      "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
     },
     "operating": {
-     "tokens": 0,
-     "hours": 0.02,
+     "tokens": 22920598,
+     "hours": 0.31,
      "owner_messages": 0,
      "rows": [
       {
@@ -303,9 +303,53 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected 1 adjudicate the session ran as subagents ($0.25 from their transcripts, counted in their records, not here); wall clock 0.0 min; 0 exception(s); summary courier-1925-27-20261213T151329.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "courier 1925-01-17 1925-01-24 1925-02-07 1925-02-14 1925-02-21 1925-02-28 1925-03-07 1925-03-14 1925-04-04 1925-04-11 1925-04-18 1925-04-25 1925-06-20 1925-07-11 1927-11-05: blitz drive, stages ship, results",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected no model tasks the session ran as subagents ($0.00 from their transcripts, counted in their records, not here); wall clock 0.1 min; 0 exception(s); summary courier-1925-27-20261213T151429.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "the first map of 1925-04-11, superseded",
+       "tokens": "295000",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0.34",
+       "by": "map agent (Opus 5.5 subagent)",
+       "note": "re-mapped after its key grid was drawn (rules/grids.tsv); the record keeps only the second map ($0.37); dollars from the drive's own measure of the first"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "drawing the 1925-04-11 key grid (one of the two jobs of a drawer subagent; the other is the Journal and Guide's 1925-02-07 key)",
+       "tokens": "584014",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0.29",
+       "by": "Claude Code subagent (Opus 5.5)",
+       "note": "corners and size only; black squares from the pixels; half of the subagent's $0.57, measured from its transcript (blitz drive measure)"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "the driving session's share: setup, rules, the window and Author rules, starting 31 Courier subagents, this report",
+       "tokens": "22041584",
+       "hours": "0.27",
+       "owner_messages": "0",
+       "dollars": "6.61",
+       "by": "Claude Code session (Opus 5.5)",
+       "note": "the session drove three papers (56 puzzles); measured to this point at list prices (blitz drive measure, $24.68) and split by puzzle count (15 of 56)"
       }
      ],
-     "dollars": 0.0,
+     "dollars": 7.24,
      "from": "batches/courier-1925-27.cost.tsv"
     },
     "development": {
@@ -316,10 +360,10 @@
      "rows": [],
      "from": "no development rows"
     },
-    "tokens": 21624643,
-    "hours": 0.45,
+    "tokens": 44545241,
+    "hours": 0.74,
     "owner_messages": 0,
-    "dollars": 14.58,
+    "dollars": 21.82,
     "measured": {
      "tasks": 30,
      "measured": 30,
@@ -329,10 +373,10 @@
     },
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 21624643.0,
-     "hours": 0.45,
+     "tokens": 44545241.0,
+     "hours": 0.74,
      "owner_messages": 0.0,
-     "dollars": 14.58
+     "dollars": 21.82
     }
    },
    "boxes": {
@@ -392,7 +436,7 @@
     },
     {
      "pid": "courier1925-02-07",
-     "title": "CROSS WORD PUZZLE--NO. 4",
+     "title": "",
      "value": "clue:D19",
      "why": "the readings differ (the text's box is loose)",
      "thumb": {
@@ -411,7 +455,7 @@
     },
     {
      "pid": "courier1925-02-07",
-     "title": "CROSS WORD PUZZLE--NO. 4",
+     "title": "",
      "value": "clue:D45",
      "why": "no box on the page",
      "thumb": {
@@ -430,7 +474,7 @@
     },
     {
      "pid": "courier1925-02-07",
-     "title": "CROSS WORD PUZZLE--NO. 4",
+     "title": "",
      "value": "clue:D18",
      "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
      "thumb": {
@@ -449,7 +493,7 @@
     },
     {
      "pid": "courier1925-02-07",
-     "title": "CROSS WORD PUZZLE--NO. 4",
+     "title": "",
      "value": "clue:D19",
      "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
      "thumb": {
@@ -468,7 +512,7 @@
     },
     {
      "pid": "courier1925-02-07",
-     "title": "CROSS WORD PUZZLE--NO. 4",
+     "title": "",
      "value": "",
      "why": "check labels-match: 53 clues for 52 slots; no slot for D18",
      "link": "/review/puzzle/?p=courier1925-02-07",
@@ -487,7 +531,7 @@
     },
     {
      "pid": "courier1925-02-07",
-     "title": "CROSS WORD PUZZLE--NO. 4",
+     "title": "",
      "value": "",
      "why": "check no-text-twice: text twice: “Wood of the agalloch” (not every reading has it in the same slots)",
      "link": "/review/puzzle/?p=courier1925-02-07",
@@ -506,7 +550,7 @@
     },
     {
      "pid": "courier1925-02-14",
-     "title": "CROSS WORD PUZZLE--NO. 5",
+     "title": "",
      "value": "header:Title",
      "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
      "thumb": {
@@ -525,7 +569,7 @@
     },
     {
      "pid": "courier1925-02-14",
-     "title": "CROSS WORD PUZZLE--NO. 5",
+     "title": "",
      "value": "header:Feature",
      "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
      "thumb": {
@@ -544,7 +588,7 @@
     },
     {
      "pid": "courier1925-02-14",
-     "title": "CROSS WORD PUZZLE--NO. 5",
+     "title": "",
      "value": "clue:D2",
      "why": "no box on the page",
      "thumb": {
@@ -563,7 +607,7 @@
     },
     {
      "pid": "courier1925-02-14",
-     "title": "CROSS WORD PUZZLE--NO. 5",
+     "title": "",
      "value": "clue:D75",
      "why": "no box on the page",
      "thumb": {
@@ -582,7 +626,7 @@
     },
     {
      "pid": "courier1925-02-21",
-     "title": "CROSS WORD PUZZLE--NO. 6",
+     "title": "",
      "value": "",
      "why": "held: shape: reading 1: printed number 38 sits on r10c4, which starts no slot (1-letter down run); standard numbering gives 38-41 for the printed 39-42; no 38 clue printed; reading 2: grid prints a number 38 in r10c4, which starts no word and has no clue; usual numbering would give 38-41 where 39-42 are printed",
      "link": "/review/puzzle/?p=courier1925-02-21",
@@ -601,7 +645,7 @@
     },
     {
      "pid": "courier1925-02-28",
-     "title": "CROSS WORD PUZZLE--NO. 7",
+     "title": "",
      "value": "clue:D3",
      "why": "no box on the page",
      "thumb": {
@@ -620,7 +664,7 @@
     },
     {
      "pid": "courier1925-03-07",
-     "title": "CROSS WORD PUZZLE--NO. 8",
+     "title": "",
      "value": "clue:D53",
      "why": "no box on the page",
      "thumb": {
@@ -641,7 +685,7 @@
      "pid": "courier1925-03-14",
      "title": "CROSS WORD PUZZLE—NO. 9",
      "value": "",
-     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
+     "why": "held: pages (solution): the issue its key would print in (1925-03-21, 1925-03-28) is not saved, and no key in the issues searched fits (nearest: 1925-03-14 pittsburgh-courier-1925-03-14 leaf 0 box [1182, 1649, 1526, 1963], answer-layout: 18 squares disagree, at most 10 for a fit)",
      "link": "/review/puzzle/?p=courier1925-03-14",
      "thumb": {
       "scan": "pittsburgh-courier-1925-03-14",
@@ -674,6 +718,25 @@
       "from": "grid page, the grid finder (layout stage, record sha256:46a8b2091da5): its quad's bounding box, grid s0-L000-g1 8x13"
      },
      "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "courier1925-04-04",
+     "title": "Village Church",
+     "value": "",
+     "why": "held: pages (solution): the key is a drawn grid (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing",
+     "link": "/review/puzzle/?p=courier1925-04-04",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-04",
+      "leaf": 0,
+      "area": [
+       227,
+       2228,
+       777,
+       2525
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:46a8b2091da5): its quad's bounding box, grid s0-L000-g1 8x13"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
     },
     {
      "pid": "courier1925-04-11",
@@ -813,7 +876,7 @@
     {
      "pid": "courier1925-01-17",
      "issue": "1925-01-17",
-     "title": "CROSS WORD PUZZLE--NO. 1",
+     "title": "",
      "state": "shipped",
      "grade": "clean",
      "xdid": "courier1925-01-17",
@@ -897,7 +960,7 @@
     {
      "pid": "courier1925-02-07",
      "issue": "1925-02-07",
-     "title": "CROSS WORD PUZZLE--NO. 4",
+     "title": "",
      "state": "waiting",
      "grade": null,
      "xdid": "",
@@ -908,19 +971,23 @@
      "waits_on": [
       {
        "value": "clue:D19",
-       "why": "the readings differ (the text's box is loose)"
+       "why": "the readings differ (the text's box is loose)",
+       "kind": "differ"
       },
       {
        "value": "clue:D45",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       },
       {
        "value": "clue:D18",
-       "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
       },
       {
        "value": "clue:D19",
-       "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
       }
      ],
      "waits": [
@@ -961,7 +1028,7 @@
     {
      "pid": "courier1925-02-14",
      "issue": "1925-02-14",
-     "title": "CROSS WORD PUZZLE--NO. 5",
+     "title": "",
      "state": "waiting",
      "grade": null,
      "xdid": "",
@@ -972,19 +1039,23 @@
      "waits_on": [
       {
        "value": "header:Title",
-       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+       "kind": "differ"
       },
       {
        "value": "header:Feature",
-       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+       "kind": "differ"
       },
       {
        "value": "clue:D2",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       },
       {
        "value": "clue:D75",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       }
      ],
      "waits": [
@@ -1022,7 +1093,7 @@
     {
      "pid": "courier1925-02-21",
      "issue": "1925-02-21",
-     "title": "CROSS WORD PUZZLE--NO. 6",
+     "title": "",
      "state": "held",
      "grade": null,
      "xdid": "",
@@ -1066,7 +1137,7 @@
     {
      "pid": "courier1925-02-28",
      "issue": "1925-02-28",
-     "title": "CROSS WORD PUZZLE--NO. 7",
+     "title": "",
      "state": "waiting",
      "grade": null,
      "xdid": "",
@@ -1077,7 +1148,8 @@
      "waits_on": [
       {
        "value": "clue:D3",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       }
      ],
      "waits": [
@@ -1113,7 +1185,7 @@
     {
      "pid": "courier1925-03-07",
      "issue": "1925-03-07",
-     "title": "CROSS WORD PUZZLE--NO. 8",
+     "title": "",
      "state": "waiting",
      "grade": null,
      "xdid": "",
@@ -1124,7 +1196,8 @@
      "waits_on": [
       {
        "value": "clue:D53",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       }
      ],
      "waits": [
@@ -1169,7 +1242,7 @@
       "pages (solution)"
      ],
      "held_why": [
-      "pages (solution): no printed key in the window fits the puzzle's black squares"
+      "pages (solution): the issue its key would print in (1925-03-21, 1925-03-28) is not saved, and no key in the issues searched fits (nearest: 1925-03-14 pittsburgh-courier-1925-03-14 leaf 0 box [1182, 1649, 1526, 1963], answer-layout: 18 squares disagree, at most 10 for a fit)"
      ],
      "out": null,
      "waits_on": [],
@@ -1210,10 +1283,12 @@
      "xdid": "",
      "shipped_before": false,
      "held": [
-      "shape"
+      "shape",
+      "pages (solution)"
      ],
      "held_why": [
-      "shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there"
+      "shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
+      "pages (solution): the key is a drawn grid (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing"
      ],
      "out": null,
      "waits_on": [],
@@ -1527,7 +1602,7 @@
      }
     }
    ],
-   "line": "15 puzzles: 1 shipped (1 clean), 4 waiting, 6 held, $14.58 and 21,624,643 tokens per shipped puzzle",
+   "line": "15 puzzles: 1 shipped (1 clean), 4 waiting, 6 held, $21.82 and 44,545,241 tokens per shipped puzzle",
    "repeats_out": [],
    "parts_out": [],
    "audit": null,
@@ -1562,9 +1637,9 @@
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
-     "value": "$14.58",
+     "value": "$21.82",
      "threshold": "$15",
-     "met": false,
+     "met": true,
      "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
     },
     {
@@ -1598,9 +1673,9 @@
    "shipped": 1,
    "waiting": 4,
    "held": 6,
-   "tokens": 21624643,
-   "dollars": 14.58,
-   "dollars_per_shipped": 14.58,
+   "tokens": 44545241,
+   "dollars": 21.82,
+   "dollars_per_shipped": 21.82,
    "dollars_floor": false,
    "owner_messages": 0,
    "accuracy": "no audit yet"
@@ -1622,7 +1697,7 @@
    "clean": 1
   },
   "held_by_reason": {
-   "pages (solution)": 4,
+   "pages (solution)": 5,
    "shape": 2
   },
   "reopened": [],

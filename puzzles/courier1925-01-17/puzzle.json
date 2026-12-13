@@ -147,10 +147,38 @@
    "tool": "blitz 0.1.0",
    "says": "shipped: courier1925-01-17 (its date's next free letter (pinned in fixes/xdids.tsv)), batch courier-1925-27; edition made, manifest held (not-published: the edition of the batch courier-1925-27 has not been published)",
    "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T20:45:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T20:47:59Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: courier1925-01-17 (the id it shipped with), batch courier-1925-27; edition made, manifest held (not-published: the edition of the batch courier-1925-27 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T21:45:53Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:46:13Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "unchanged: courier1925-01-17 is this transcription, shipped 2026-12-13",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "ship",
   "grade": "clean",
   "held": [],
@@ -345,13 +373,27 @@
   },
   "rule_applied": [
    {
+    "rule": "title_numbers",
+    "header": "Title",
+    "said": "CROSS WORD PUZZLE--NO. 1",
+    "number": "1",
+    "why": "Nos. 1-9 of 1925 print only the paper's heading 'CROSS WORD PUZZLE—NO. n' over each puzzle; the number is the puzzle's, the heading the series'",
+    "source": "pittsburghcourier puzzles.tsv heading column"
+   },
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the numbered series (Nos. 1-9) prints no title of its own, only 'CROSS WORD PUZZLE—NO. n' (title_numbers makes it Number)",
+    "source": "pittsburghcourier puzzles.tsv heading column"
+   },
+   {
     "rule": "headers_not_printed",
     "header": "Author",
     "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
     "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
    }
   ],
-  "transcription": "sha256:9a4b63f6dde9336830170f6fb45de5b91f7255774c5a63e526f97be7259ea3cc",
+  "transcription": "sha256:ed66b65f0088c34a096dcd0f18e3f75b9a966f98f67d41e501a2fbbb9fd1acbe",
   "inputs": {
    "readings/1.xd": "sha256:4f84ff83d73169543614f51b58baad365577a7eec588c52e9aaee78cd8753a33",
    "readings/1.doubts.tsv": "sha256:ddd4f051b38ad14bd3b578255fa9bb8b3c94de48beee6c200e50730e64c223b0",
@@ -361,20 +403,59 @@
    "trace.json": "sha256:a1d863f68bee9728f04d5286679b2f361164b99dcddaa2517ef4a098e559f10b",
    "checks.json": "sha256:848d73d0a9fcfbaff32ffc20a25349689a9a1b51ccc65405d1347677b00dc370",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+   "../../rules/run.json": "sha256:3986ab337db9551b37e5f246e647ba33acb6cb95c4b34b4a7a2fb166fa572d22"
   }
  },
- "ships": [],
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-13T20:14:28Z",
+   "xdid": "courier1925-01-17",
+   "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+   "batch": "courier-1925-27",
+   "xd": "xd/courier1925-01-17.xd",
+   "xd_sha256": "sha256:f8b2c98924cb4b1e9a5f2556a4bc32ca223a6db342b2ebee0a2e6d1b448b1d19",
+   "xd_fp": "6c594a26805b",
+   "transcription": "sha256:9a4b63f6dde9336830170f6fb45de5b91f7255774c5a63e526f97be7259ea3cc",
+   "headers": [
+    {
+     "header": "Date",
+     "value": "1925-01-17",
+     "from": "puzzle.json issue (the harvest's issue date)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/courier1925-01-17.xd",
+    "sha256": "f8b2c98924cb4b1e9a5f2556a4bc32ca223a6db342b2ebee0a2e6d1b448b1d19",
+    "held": [],
+    "kinds": []
+   },
+   "manifest": {
+    "status": "held",
+    "why": "not-published: the edition of the batch courier-1925-27 has not been published",
+    "updated_at": "2026-12-13"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+g0d7ba13",
+    "ship": "ship/1",
+    "decide": "decide/6",
+    "trace": "xword-ocr==1.0.1",
+    "edition": "e83d153f758d274d"
+   },
+   "grade": "clean"
+  }
+ ],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-13T20:14:28Z",
+  "at": "2026-12-13T20:47:59Z",
   "xdid": "courier1925-01-17",
-  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "xdid_from": "the id it shipped with",
   "batch": "courier-1925-27",
   "xd": "xd/courier1925-01-17.xd",
-  "xd_sha256": "sha256:f8b2c98924cb4b1e9a5f2556a4bc32ca223a6db342b2ebee0a2e6d1b448b1d19",
-  "xd_fp": "6c594a26805b",
-  "transcription": "sha256:9a4b63f6dde9336830170f6fb45de5b91f7255774c5a63e526f97be7259ea3cc",
+  "xd_sha256": "sha256:714309aa2368641b67bc020dbd29736f40b9ec7550a98303018d72d0841c2867",
+  "xd_fp": "3b3b93f345f0",
+  "transcription": "sha256:ed66b65f0088c34a096dcd0f18e3f75b9a966f98f67d41e501a2fbbb9fd1acbe",
   "headers": [
    {
     "header": "Date",
@@ -385,7 +466,7 @@
   "edition": {
    "status": "made",
    "path": "edition/courier1925-01-17.xd",
-   "sha256": "f8b2c98924cb4b1e9a5f2556a4bc32ca223a6db342b2ebee0a2e6d1b448b1d19",
+   "sha256": "714309aa2368641b67bc020dbd29736f40b9ec7550a98303018d72d0841c2867",
    "held": [],
    "kinds": []
   },
@@ -395,11 +476,11 @@
    "updated_at": "2026-12-13"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+g0d7ba13",
+   "blitz": "blitz 0.1.0+gf708000",
    "ship": "ship/1",
    "decide": "decide/6",
    "trace": "xword-ocr==1.0.1",
-   "edition": "e83d153f758d274d"
+   "edition": "9327091f78c4763e"
   },
   "grade": "clean"
  }

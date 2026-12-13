@@ -14,7 +14,7 @@ pixels.
 
 | Date | Puzzle | State | Why |
 |---|---|---|---|
-| **1925-01-17** | No. 1 (home-made, hand-written numbers) | **shipped** (clean) | key on 01-24; 298 of 298 values agreed; no Author by the paper's rule (below) |
+| **1925-01-17** | No. 1 (home-made, hand-written numbers) | **shipped** (clean) | key on 01-24; 298 of 298 values agreed; `Number: 1` from its heading and no Author, both by the paper's rules (below) |
 | 1925-01-24 | No. 2 (Western Newspaper Union) | held: no key | its key would be on 01-31, which is not saved (the 02-07 page answers No. 3, not No. 2) |
 | 1925-02-07 | No. 4, 13x13 with cut-off corners | waiting | two downs both printed as 18 or 19 ("Wood of the agalloch"): the readers placed it differently. A person decides misprint or reading. D45's clue has no box on the page. 2 calls settled by the adjudicator |
 | 1925-02-14 | No. 5 | waiting | which heading line is the Title and which the Feature (the readers split them differently); D2 and D75 have no box on the page |
@@ -22,7 +22,7 @@ pixels.
 | 1925-02-28 | No. 7 | waiting | D3's clue has no box on the page (the trace found no OCR line for it); 233 of 233 values agreed |
 | 1925-03-07 | No. 8 | waiting | D53's clue has no box on the page; 299 of 299 agreed. A22 prints MOULT for a MOULD clue (both readers flag a possible misprint) |
 | 1925-03-14 | No. 9 | held: no key | its key would be on 03-21, not saved |
-| 1925-04-04 | Village Church (children's picture puzzle) | held: shape | 1 Across is a printed one-letter clue (the steeple square); xd's numbering gives no slot there. Key on 04-11 (drawn grid), 130 of 130 agreed |
+| 1925-04-04 | Village Church (children's picture puzzle) | held: shape, and its key | 1 Across is a printed one-letter clue (the steeple square); xd's numbering gives no slot there. Its key on 04-11 is a drawn grid whose blacks read poorly from the pixels (3 read): 9 squares disagree, so pairing holds it for a person to check (blitz #184). 130 of 130 values agreed |
 | 1925-04-11 | The Grizzly Bear (picture) | counted | not linked: numbers-fit, 60% of the numbers read are start squares (needs 90%). The bear's outline is irregular and the finder's box is tight |
 | 1925-04-18 | Peter Rabbit (picture) | counted | not linked: numbers-fit, 8 of 28 clue numbers found (29%, needs 40%); paired with its key on 04-25 |
 | 1925-04-25 | The Apple Tree (picture) | held: no key | its key would be on 05-02, not saved |
@@ -45,6 +45,8 @@ The shipped puzzle's edition is made locally (`edition/`) and listed in shipped.
   Re-paired with `harvest pair --force`.
 - **run.json `headers_not_printed: Author`.** No 1925 puzzle names a maker. Nos. 2-9 print only "(© by Western
   Newspaper Union.)" and the picture puzzles nothing. Without this rule all five read puzzles waited on "no Author".
+- **run.json `title_numbers` and `headers_not_printed: Title`**: Nos. 1-9 print only "CROSS WORD PUZZLE—NO. n" over each
+  puzzle. A Title or Feature that is only this heading becomes `Number: n` (blitz #184). 01-17 was re-shipped as `Number: 1`.
 - **grids.tsv**: the 04-11 Village Church key (a picture-shaped grid in its bounding rectangle, 8x13). The tool read
   only 3 black squares from the pixels. The readers take the shape from the page, so this touched only pairing.
 
@@ -86,7 +88,7 @@ time, alongside the Planet's.
 2. **Shape**: 02-21 (the misplaced 38) and 04-04 (the one-letter 1 Across). Use the same answer as for the
    Afro-American's printed numbering.
 3. **The picture puzzles** (04-11, 04-18, 06-20): confirm each map's link on the count page (as for the Afro-American's
-   hand-ruled grids), or leave them counted. Confirm-link is in blitz #175, not yet merged. 04-11's key is on the 04-18 page
+   hand-ruled grids), or leave them counted. `blitz harvest confirm-link` (blitz #175) does it. 04-11's key is on the 04-18 page
    (puzzles.tsv), but neither the grid finder nor the map saw it; draw it once the link is confirmed.
 4. **1927-11-05**: a C. M. Brown "Two in One" puzzle, a different kind (one definitions list, three shades of square).
    Leave it out of scope, or count it as a variant.

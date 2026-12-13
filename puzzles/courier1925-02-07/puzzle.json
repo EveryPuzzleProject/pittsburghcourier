@@ -165,10 +165,24 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 6 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:45:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:45:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -294,19 +308,23 @@
   "waits_on": [
    {
     "value": "clue:D19",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:D45",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D18",
-    "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D19",
-    "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -361,13 +379,27 @@
   },
   "rule_applied": [
    {
+    "rule": "title_numbers",
+    "header": "Title",
+    "said": "CROSS WORD PUZZLE--NO. 4",
+    "number": "4",
+    "why": "Nos. 1-9 of 1925 print only the paper's heading 'CROSS WORD PUZZLE—NO. n' over each puzzle; the number is the puzzle's, the heading the series'",
+    "source": "pittsburghcourier puzzles.tsv heading column"
+   },
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the numbered series (Nos. 1-9) prints no title of its own, only 'CROSS WORD PUZZLE—NO. n' (title_numbers makes it Number)",
+    "source": "pittsburghcourier puzzles.tsv heading column"
+   },
+   {
     "rule": "headers_not_printed",
     "header": "Author",
     "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
     "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
    }
   ],
-  "transcription": "sha256:6dc62bf0cdd3dc4b16b4b65aac89325d9357cd1e35bf1803427a2ec28123506b",
+  "transcription": "sha256:477ee7acaa362595254430ff59762f6f167c75510f309ae169a6844eea22c55c",
   "inputs": {
    "readings/1.xd": "sha256:56a132189d040036a000d741b55327e774a145988170d731ecf0477639114b7c",
    "readings/1.doubts.tsv": "sha256:0f86a39b238ca28979b35d47bdede8357fe0b76cdd8f06e74a7c690f58daea18",
@@ -377,7 +409,7 @@
    "trace.json": "sha256:fe9a246bbd14f08c6b151845b2b2e76847d8933690392fa8b0b6e04acf242c61",
    "checks.json": "sha256:5b850f4adb2ca560c00c26b3869f17d7c6d01d9e3b7cf2909cc9b39acac0e314",
    "calls.jsonl": "sha256:ec71d7e0bf1e6e74aef81a5e95da960b9b59b6b75560030cfc20ebe40ea23c8e",
-   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+   "../../rules/run.json": "sha256:3986ab337db9551b37e5f246e647ba33acb6cb95c4b34b4a7a2fb166fa572d22"
   }
  }
 }

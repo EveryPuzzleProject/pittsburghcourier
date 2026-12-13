@@ -154,10 +154,24 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:46:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:45:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -346,19 +360,23 @@
   "waits_on": [
    {
     "value": "header:Title",
-    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+    "kind": "differ"
    },
    {
     "value": "header:Feature",
-    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+    "kind": "differ"
    },
    {
     "value": "clue:D2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D75",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -442,13 +460,27 @@
   },
   "rule_applied": [
    {
+    "rule": "title_numbers",
+    "header": "Title",
+    "said": "CROSS WORD PUZZLE--NO. 5",
+    "number": "5",
+    "why": "Nos. 1-9 of 1925 print only the paper's heading 'CROSS WORD PUZZLE—NO. n' over each puzzle; the number is the puzzle's, the heading the series'",
+    "source": "pittsburghcourier puzzles.tsv heading column"
+   },
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the numbered series (Nos. 1-9) prints no title of its own, only 'CROSS WORD PUZZLE—NO. n' (title_numbers makes it Number)",
+    "source": "pittsburghcourier puzzles.tsv heading column"
+   },
+   {
     "rule": "headers_not_printed",
     "header": "Author",
     "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
     "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
    }
   ],
-  "transcription": "sha256:2acfc3c5c7c3bbcec31231ecfe00220d3d3399178b9ad130e9b2621fc44937d6",
+  "transcription": "sha256:e4c6045940d123cda54f2e176ae5d1d727794b7f6c993f44df9f2c46523ea11a",
   "inputs": {
    "readings/1.xd": "sha256:1c343b7577745306ce3c11586bcecd44b07dfacf3d64854f18a8a6c6718e042d",
    "readings/1.doubts.tsv": "sha256:c10b6cf5ad167427b3894380f9fa81df8c6dcc8e74bc832ca30dd4a3d0373fb9",
@@ -458,7 +490,7 @@
    "trace.json": "sha256:28ca689534a2042a8573ff876827a0eeee6ed3d44a11b7d77d36f78d278ead44",
    "checks.json": "sha256:536340b36cecb86ad5f856f2dbe12441492c0f781090f266f1fd6c148e767b4e",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+   "../../rules/run.json": "sha256:3986ab337db9551b37e5f246e647ba33acb6cb95c4b34b4a7a2fb166fa572d22"
   }
  }
 }

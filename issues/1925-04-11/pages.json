@@ -3,7 +3,7 @@
  "version": "issue-pages/5",
  "issue": "1925-04-11",
  "publication": "courier",
- "made": "2026-12-13T19:53:53Z",
+ "made": "2026-12-13T20:44:42Z",
  "tool": "blitz 0.1.0",
  "clue_number_dash": true,
  "clue_headings": [
@@ -137,7 +137,7 @@
       "............."
      ],
      "pitch": 19.2,
-     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)"
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)"
     }
    ],
    "lines": 633,
@@ -1103,5 +1103,8 @@
  },
  "drawn": [
   "pittsburgh-courier-1925-04-11/0/[[150, 3577], [412, 3577], [412, 3723], [150, 3723]]/8x13"
+ ],
+ "provenance_only_since": [
+  "sha256:e65a2855ca59ece9649e056c329044720c9bd4a6ae1ff4faacf340cd9063157a"
  ]
 }
