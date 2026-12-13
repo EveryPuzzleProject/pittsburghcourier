@@ -147,10 +147,17 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:45:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -212,7 +219,8 @@
   "waits_on": [
    {
     "value": "clue:D53",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {

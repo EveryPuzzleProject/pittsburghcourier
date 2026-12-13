@@ -161,10 +161,17 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:45:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -353,19 +360,23 @@
   "waits_on": [
    {
     "value": "header:Title",
-    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+    "kind": "differ"
    },
    {
     "value": "header:Feature",
-    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+    "kind": "differ"
    },
    {
     "value": "clue:D2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D75",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {

@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "courier",
- "made": "2026-12-13T20:48:00Z",
+ "made": "2026-12-13T21:46:14Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -685,7 +685,7 @@
      "pid": "courier1925-03-14",
      "title": "CROSS WORD PUZZLE—NO. 9",
      "value": "",
-     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-03-14 pittsburgh-courier-1925-03-14 leaf 0 box [1182, 1649, 1526, 1963], answer-layout: 18 squares disagree, at most 10 for a fit)",
+     "why": "held: pages (solution): the issue its key would print in (1925-03-21, 1925-03-28) is not saved, and no key in the issues searched fits (nearest: 1925-03-14 pittsburgh-courier-1925-03-14 leaf 0 box [1182, 1649, 1526, 1963], answer-layout: 18 squares disagree, at most 10 for a fit)",
      "link": "/review/puzzle/?p=courier1925-03-14",
      "thumb": {
       "scan": "pittsburgh-courier-1925-03-14",
@@ -723,7 +723,7 @@
      "pid": "courier1925-04-04",
      "title": "Village Church",
      "value": "",
-     "why": "held: pages (solution): the key is a drawn grid (drawn by a person (rules/grids.tsv, Claude for the owner: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing",
+     "why": "held: pages (solution): the key is a drawn grid (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing",
      "link": "/review/puzzle/?p=courier1925-04-04",
      "thumb": {
       "scan": "pittsburgh-courier-1925-04-04",
@@ -971,19 +971,23 @@
      "waits_on": [
       {
        "value": "clue:D19",
-       "why": "the readings differ (the text's box is loose)"
+       "why": "the readings differ (the text's box is loose)",
+       "kind": "differ"
       },
       {
        "value": "clue:D45",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       },
       {
        "value": "clue:D18",
-       "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
       },
       {
        "value": "clue:D19",
-       "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
       }
      ],
      "waits": [
@@ -1035,19 +1039,23 @@
      "waits_on": [
       {
        "value": "header:Title",
-       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+       "kind": "differ"
       },
       {
        "value": "header:Feature",
-       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+       "kind": "differ"
       },
       {
        "value": "clue:D2",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       },
       {
        "value": "clue:D75",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       }
      ],
      "waits": [
@@ -1140,7 +1148,8 @@
      "waits_on": [
       {
        "value": "clue:D3",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       }
      ],
      "waits": [
@@ -1187,7 +1196,8 @@
      "waits_on": [
       {
        "value": "clue:D53",
-       "why": "no box on the page"
+       "why": "no box on the page",
+       "kind": "nobox"
       }
      ],
      "waits": [
@@ -1232,7 +1242,7 @@
       "pages (solution)"
      ],
      "held_why": [
-      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-03-14 pittsburgh-courier-1925-03-14 leaf 0 box [1182, 1649, 1526, 1963], answer-layout: 18 squares disagree, at most 10 for a fit)"
+      "pages (solution): the issue its key would print in (1925-03-21, 1925-03-28) is not saved, and no key in the issues searched fits (nearest: 1925-03-14 pittsburgh-courier-1925-03-14 leaf 0 box [1182, 1649, 1526, 1963], answer-layout: 18 squares disagree, at most 10 for a fit)"
      ],
      "out": null,
      "waits_on": [],
@@ -1278,7 +1288,7 @@
      ],
      "held_why": [
       "shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
-      "pages (solution): the key is a drawn grid (drawn by a person (rules/grids.tsv, Claude for the owner: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing"
+      "pages (solution): the key is a drawn grid (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing"
      ],
      "out": null,
      "waits_on": [],

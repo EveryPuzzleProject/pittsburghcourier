@@ -161,10 +161,24 @@
    "tool": "blitz 0.1.0",
    "says": "reshipped: courier1925-01-17 (the id it shipped with), batch courier-1925-27; edition made, manifest held (not-published: the edition of the batch courier-1925-27 has not been published)",
    "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T21:45:53Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:46:13Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "unchanged: courier1925-01-17 is this transcription, shipped 2026-12-13",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "ship",
   "grade": "clean",
   "held": [],

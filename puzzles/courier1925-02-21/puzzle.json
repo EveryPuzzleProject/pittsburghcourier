@@ -153,10 +153,17 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: printed number 38 sits on r10c4, which starts no slot (1-letter down run); standard numbering gives 38-41 for the printed 39-42; no 38 clue printed; reading 2: grid prints a number 38 in r10c4, which starts no word and has no clue; usual numbering would give 38-41 where 39-42 are printed",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:45:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: printed number 38 sits on r10c4, which starts no slot (1-letter down run); standard numbering gives 38-41 for the printed 39-42; no 38 clue printed; reading 2: grid prints a number 38 in r10c4, which starts no word and has no clue; usual numbering would give 38-41 where 39-42 are printed",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
