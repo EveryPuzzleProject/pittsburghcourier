@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:d6d7537b04ee5903c21c5a994836949015c4f6e352e46ab9de7156823f7c3f38",
+  "s2-leaf0000": "sha256:0d08b9d7a809397d7e890e51634efe4791e7fb83f3f5885f9a3801a3affd0bb4"
+ },
+ "tokens": 825623,
+ "seconds": 92.3,
+ "made": "2026-12-13T20:12:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2ee30d0affd0ebf2a25ed81ab4f08d0aff0ef36ab970f50882e6b8341a12d7b5",
+ "doubts": "sha256:6392558e7d1207e8a77f7cceb7f3376869049c906e2dd171815c4b5528791174",
+ "notes": "GRID: 13x8 (across by down), counted on the puzzle grid on leaf0000 (\"Village Church / CROSS-WORD PUZZLE\"), a grid in the outline of a church. Rows are of different widths; positions outside the building outline are `_`.\n\nSolution: the small \"Village Church\" key at the bottom left of s2-leaf0000 (outlined in s2-leaf0000_where.jpg); same title, same outline and same black squares as the puzzle, so it is this puzzle's key. Letters taken from it; the key is small and faint in places (bottom row, r7c5 under a pen-like mark).\n\n\"CROSS-WORD PUZZLE\" under the title is a generic subtitle, not written as a header.\n\nLayout: clue lists headed \"Across\" and \"Up and Down\". 1 Across is a single square (F, \"Sixth letter of the alphabet.\"); it has a printed clue and number, so it is kept as A1. Down 16, 17, 18 are two-letter slots (DI, TT, TE) with printed clues. No circled or shaded squares. No unclued words.\n\nSELF-CHECK: work/check.py over out.xd: all rows 13 wide; 12 across + 12 down clues = 24 slots (counting the one-square A1); every answer matches its slot and clue numbers match the grid numbering; no mismatches.\n",
+ "usage": {
+  "input": 20,
+  "output": 9380,
+  "cache_read": 758812,
+  "cache_write": 57411
+ },
+ "dollars": 0.6265,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aaded87251c640b62.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,2543 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-13T20:12:38Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:7d7984c4424873551afbf01e7b6d6b76f478656aea4570406b43732765283ebd",
+  "readings/2.xd": "sha256:7d7984c4424873551afbf01e7b6d6b76f478656aea4570406b43732765283ebd",
+  "puzzle.json#pages": "sha256:71ede541c7a08a85c705d9d0e5fc5456782ee60802cf003d402fdd4ce61a7158"
+ },
+ "pages": {
+  "pittsburgh-courier-1925-02-21/0": "ocr record ocr/4 ca4fa6c994d5"
+ },
+ "counts": {
+  "clues": {
+   "tight": 40,
+   "loose": 8,
+   "page": 0
+  },
+  "headers": {
+   "tight": 0,
+   "loose": 0,
+   "page": 1
+  },
+  "squares": {
+   "grid": "tight",
+   "solution": "tight"
+  }
+ },
+ "seconds": 3.71,
+ "values": {
+  "clue:A1": {
+   "status": "doubtful",
+   "score": 0.833,
+   "margin": 0.48,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      789,
+      1149,
+      942,
+      1176
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-0bstruetion",
+   "aligned_text": "1 Obstruction",
+   "tightness": "loose"
+  },
+  "clue:A4": {
+   "status": "high",
+   "score": 0.97,
+   "margin": 0.49,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      793,
+      1167,
+      1002,
+      1191
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Mischievous child",
+   "aligned_text": "4 Mischievous child",
+   "tightness": "tight"
+  },
+  "clue:A6": {
+   "status": "none",
+   "score": 0.465,
+   "margin": -0.127,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      791,
+      1191,
+      1002,
+      1215
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "kind of business, and will help you to be",
+   "aligned_text": "6 Kind of sail",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A9": {
+   "status": "high",
+   "score": 0.917,
+   "margin": 0.217,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      791,
+      1199,
+      961,
+      1227
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9-Amother time",
+   "aligned_text": "9 Another time",
+   "tightness": "tight"
+  },
+  "clue:A10": {
+   "status": "none",
+   "score": 0.5,
+   "margin": 0.056,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      780,
+      1227,
+      1000,
+      1255
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10",
+   "aligned_text": "10 Love",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A11": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.357,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      780,
+      1233,
+      1000,
+      1262
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11-Kind of carriage",
+   "aligned_text": "11 Kind of carriage",
+   "tightness": "tight"
+  },
+  "clue:A12": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      781,
+      1252,
+      920,
+      1277
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12-Terminal",
+   "aligned_text": "12 Terminal",
+   "tightness": "tight"
+  },
+  "clue:A14": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.478,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      781,
+      1268,
+      911,
+      1293
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14-Prohibit",
+   "aligned_text": "14 Prohibit",
+   "tightness": "tight"
+  },
+  "clue:A15": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.571,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      780,
+      1285,
+      918,
+      1311
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-Sky-blue",
+   "aligned_text": "15 Sky-blue",
+   "tightness": "tight"
+  },
+  "clue:A17": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.28,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      781,
+      1302,
+      971,
+      1330
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17-Kind of plant",
+   "aligned_text": "17 Kind of plant",
+   "tightness": "tight"
+  },
+  "clue:A19": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.778,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      782,
+      1319,
+      893,
+      1345
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19.-Soften",
+   "aligned_text": "19 Soften",
+   "tightness": "tight"
+  },
+  "clue:A22": {
+   "status": "high",
+   "score": 0.971,
+   "margin": 0.608,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      780,
+      1335,
+      1000,
+      1364
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22-Printing mieasure",
+   "aligned_text": "22 Printing measure",
+   "tightness": "tight"
+  },
+  "clue:A23": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.25,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      781,
+      1352,
+      898,
+      1379
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28-Father",
+   "aligned_text": "23 Father",
+   "tightness": "tight"
+  },
+  "clue:A24": {
+   "status": "doubtful",
+   "score": 0.833,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      781,
+      1369,
+      882,
+      1398
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24-Demy",
+   "aligned_text": "24 Deny",
+   "tightness": "loose"
+  },
+  "clue:A28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      782,
+      1388,
+      875,
+      1411
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28-Real",
+   "aligned_text": "28 Real",
+   "tightness": "tight"
+  },
+  "clue:A30": {
+   "status": "none",
+   "score": 0.444,
+   "margin": 0.194,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      781,
+      1411,
+      976,
+      1434
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30",
+   "aligned_text": "30 Jolly",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A32": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.469,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      781,
+      1420,
+      976,
+      1448
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "82-Play on words",
+   "aligned_text": "32 Play on words",
+   "tightness": "tight"
+  },
+  "clue:A34": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.656,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      782,
+      1439,
+      970,
+      1462
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "S4-Beam of light",
+   "aligned_text": "34 Beam of light",
+   "tightness": "tight"
+  },
+  "clue:A35": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.314,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      783,
+      1457,
+      956,
+      1478
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "85-Sweet potato",
+   "aligned_text": "35 Sweet potato",
+   "tightness": "tight"
+  },
+  "clue:A37": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      782,
+      1472,
+      903,
+      1496
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37-Images",
+   "aligned_text": "37 Images",
+   "tightness": "tight"
+  },
+  "clue:A39": {
+   "status": "none",
+   "score": 0.222,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      782,
+      1496,
+      1040,
+      1520
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "3",
+   "aligned_text": "39 Fleshy",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A40": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.81,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      782,
+      1507,
+      1040,
+      1530
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40-Number below eleven",
+   "aligned_text": "40 Number below eleven",
+   "tightness": "tight"
+  },
+  "clue:A41": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      783,
+      1523,
+      917,
+      1547
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "41-Consume",
+   "aligned_text": "41 Consume",
+   "tightness": "tight"
+  },
+  "clue:A42": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": 0.229,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      784,
+      1541,
+      865,
+      1563
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42-Flx",
+   "aligned_text": "42 Fix",
+   "tightness": "loose"
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1157,
+      1147,
+      1251,
+      1180
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-Sack",
+   "aligned_text": "1 Sack",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.375,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1163,
+      1168,
+      1263,
+      1194
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-Lively",
+   "aligned_text": "2 Lively",
+   "tightness": "tight"
+  },
+  "clue:D3": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.547,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1165,
+      1188,
+      1306,
+      1209
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "$-Torn cloth",
+   "aligned_text": "3 Torn cloth",
+   "tightness": "tight"
+  },
+  "clue:D4": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.538,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1166,
+      1205,
+      1315,
+      1226
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-Girl's name",
+   "aligned_text": "4 Girl's name",
+   "tightness": "tight"
+  },
+  "clue:D5": {
+   "status": "high",
+   "score": 0.968,
+   "margin": 0.387,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1163,
+      1218,
+      1357,
+      1245
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "-Christian priest",
+   "aligned_text": "5 Christian priest",
+   "tightness": "tight"
+  },
+  "clue:D6": {
+   "status": "high",
+   "score": 0.917,
+   "margin": 0.446,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1166,
+      1239,
+      1346,
+      1261
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6--Plece of work",
+   "aligned_text": "6 Piece of work",
+   "tightness": "tight"
+  },
+  "clue:D7": {
+   "status": "none",
+   "score": 0.545,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1164,
+      1261,
+      1346,
+      1283
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Along",
+   "aligned_text": "7 Angry",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D8": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.571,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1164,
+      1273,
+      1317,
+      1294
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-Boy's name",
+   "aligned_text": "8 Boy's name",
+   "tightness": "tight"
+  },
+  "clue:D13": {
+   "status": "high",
+   "score": 0.988,
+   "margin": 0.738,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1153,
+      1287,
+      1512,
+      1327
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "13-Perforated block with an inters | nal screw thread",
+   "aligned_text": "13 Perforated block with an internal screw thread",
+   "tightness": "tight"
+  },
+  "clue:D15": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.833,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1155,
+      1323,
+      1329,
+      1345
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-Year (Latin)",
+   "aligned_text": "15 Year (Latin)",
+   "tightness": "tight"
+  },
+  "clue:D16": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.282,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1156,
+      1341,
+      1363,
+      1362
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-Withont content",
+   "aligned_text": "16 Without content",
+   "tightness": "tight"
+  },
+  "clue:D17": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.28,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1157,
+      1359,
+      1328,
+      1377
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17-Kind of tree",
+   "aligned_text": "17 Kind of tree",
+   "tightness": "tight"
+  },
+  "clue:D18": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1154,
+      1371,
+      1350,
+      1398
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-Arbiter (abbr.)",
+   "aligned_text": "18 Arbiter (abbr.)",
+   "tightness": "tight"
+  },
+  "clue:D20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1156,
+      1391,
+      1261,
+      1413
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-Equal",
+   "aligned_text": "20 Equal",
+   "tightness": "tight"
+  },
+  "clue:D21": {
+   "status": "high",
+   "score": 0.9,
+   "margin": 0.718,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1156,
+      1408,
+      1305,
+      1430
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "21-Fish egss",
+   "aligned_text": "21 Fish eggs",
+   "tightness": "tight"
+  },
+  "clue:D25": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.808,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1155,
+      1424,
+      1511,
+      1462
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25--Piece for practice for some spe- | cial kind of technique",
+   "aligned_text": "25 Piece for practice for some special kind of technique",
+   "tightness": "tight"
+  },
+  "clue:D26": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.8,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1156,
+      1458,
+      1376,
+      1480
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-Elegantly concise",
+   "aligned_text": "26 Elegantly concise",
+   "tightness": "tight"
+  },
+  "clue:D27": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.455,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1156,
+      1475,
+      1242,
+      1497
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "27-Age",
+   "aligned_text": "27 Age",
+   "tightness": "tight"
+  },
+  "clue:D29": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.698,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1156,
+      1491,
+      1382,
+      1513
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29-Any omcial decree",
+   "aligned_text": "29 Any official decree",
+   "tightness": "tight"
+  },
+  "clue:D31": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.765,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1157,
+      1509,
+      1351,
+      1530
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31-Indian peasant",
+   "aligned_text": "31 Indian peasant",
+   "tightness": "tight"
+  },
+  "clue:D32": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.75,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1156,
+      1526,
+      1359,
+      1547
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "32--Hole in ground",
+   "aligned_text": "32 Hole in ground",
+   "tightness": "tight"
+  },
+  "clue:D33": {
+   "status": "high",
+   "score": 0.968,
+   "margin": 0.746,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1156,
+      1542,
+      1354,
+      1564
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "33-Negative prefx",
+   "aligned_text": "33 Negative prefix",
+   "tightness": "tight"
+  },
+  "clue:D35": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.778,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1158,
+      1560,
+      1360,
+      1579
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "35-Positive answer",
+   "aligned_text": "35 Positive answer",
+   "tightness": "tight"
+  },
+  "clue:D36": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.818,
+   "boxes": [
+    {
+     "page": "pittsburgh-courier-1925-02-21/0",
+     "box": [
+      1154,
+      1574,
+      1425,
+      1596
+     ],
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ],
+   "ocr": "36-Came face to face with",
+   "aligned_text": "36 Came face to face with",
+   "tightness": "tight"
+  },
+  "header:Title": {
+   "status": "none",
+   "score": 0.286,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "Col-",
+   "aligned_text": "CROSS WORD PUZZLE--NO. 6",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "pittsburgh-courier-1925-02-21",
+     "leaf": 0
+    }
+   ]
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "tight",
+   "page": {
+    "scan": "pittsburgh-courier-1925-02-21",
+    "leaf": 0
+   },
+   "black_mismatches": 0,
+   "from": "the grid finder (answer-layout stage layout/10 21482679bede): grid 11x11, every black square where the readings have one",
+   "cells": {
+    "r1c1": [
+     786,
+     425,
+     852,
+     487
+    ],
+    "r1c2": [
+     851,
+     425,
+     917,
+     487
+    ],
+    "r1c3": [
+     916,
+     425,
+     981,
+     488
+    ],
+    "r1c4": [
+     981,
+     425,
+     1046,
+     488
+    ],
+    "r1c5": [
+     1046,
+     425,
+     1111,
+     488
+    ],
+    "r1c6": [
+     1110,
+     425,
+     1175,
+     488
+    ],
+    "r1c7": [
+     1175,
+     425,
+     1240,
+     488
+    ],
+    "r1c8": [
+     1240,
+     426,
+     1304,
+     488
+    ],
+    "r1c9": [
+     1304,
+     426,
+     1369,
+     488
+    ],
+    "r1c10": [
+     1369,
+     426,
+     1433,
+     488
+    ],
+    "r1c11": [
+     1433,
+     426,
+     1498,
+     488
+    ],
+    "r2c1": [
+     787,
+     487,
+     852,
+     550
+    ],
+    "r2c2": [
+     852,
+     487,
+     917,
+     550
+    ],
+    "r2c3": [
+     917,
+     487,
+     982,
+     550
+    ],
+    "r2c4": [
+     981,
+     488,
+     1047,
+     550
+    ],
+    "r2c5": [
+     1046,
+     488,
+     1111,
+     550
+    ],
+    "r2c6": [
+     1111,
+     488,
+     1176,
+     550
+    ],
+    "r2c7": [
+     1175,
+     488,
+     1240,
+     550
+    ],
+    "r2c8": [
+     1240,
+     488,
+     1305,
+     550
+    ],
+    "r2c9": [
+     1304,
+     488,
+     1369,
+     551
+    ],
+    "r2c10": [
+     1369,
+     488,
+     1434,
+     551
+    ],
+    "r2c11": [
+     1433,
+     488,
+     1498,
+     551
+    ],
+    "r3c1": [
+     787,
+     550,
+     853,
+     613
+    ],
+    "r3c2": [
+     852,
+     550,
+     918,
+     613
+    ],
+    "r3c3": [
+     917,
+     550,
+     982,
+     613
+    ],
+    "r3c4": [
+     982,
+     550,
+     1047,
+     613
+    ],
+    "r3c5": [
+     1047,
+     550,
+     1112,
+     613
+    ],
+    "r3c6": [
+     1111,
+     550,
+     1176,
+     613
+    ],
+    "r3c7": [
+     1176,
+     550,
+     1241,
+     613
+    ],
+    "r3c8": [
+     1240,
+     550,
+     1305,
+     613
+    ],
+    "r3c9": [
+     1305,
+     550,
+     1370,
+     613
+    ],
+    "r3c10": [
+     1369,
+     551,
+     1434,
+     613
+    ],
+    "r3c11": [
+     1434,
+     551,
+     1498,
+     613
+    ],
+    "r4c1": [
+     788,
+     612,
+     853,
+     675
+    ],
+    "r4c2": [
+     853,
+     613,
+     918,
+     675
+    ],
+    "r4c3": [
+     918,
+     613,
+     983,
+     675
+    ],
+    "r4c4": [
+     982,
+     613,
+     1048,
+     675
+    ],
+    "r4c5": [
+     1047,
+     613,
+     1112,
+     675
+    ],
+    "r4c6": [
+     1112,
+     613,
+     1177,
+     675
+    ],
+    "r4c7": [
+     1176,
+     613,
+     1241,
+     675
+    ],
+    "r4c8": [
+     1241,
+     613,
+     1306,
+     675
+    ],
+    "r4c9": [
+     1305,
+     613,
+     1370,
+     675
+    ],
+    "r4c10": [
+     1370,
+     613,
+     1434,
+     675
+    ],
+    "r4c11": [
+     1434,
+     613,
+     1499,
+     675
+    ],
+    "r5c1": [
+     789,
+     675,
+     854,
+     738
+    ],
+    "r5c2": [
+     853,
+     675,
+     919,
+     738
+    ],
+    "r5c3": [
+     918,
+     675,
+     983,
+     738
+    ],
+    "r5c4": [
+     983,
+     675,
+     1048,
+     738
+    ],
+    "r5c5": [
+     1048,
+     675,
+     1113,
+     738
+    ],
+    "r5c6": [
+     1112,
+     675,
+     1177,
+     738
+    ],
+    "r5c7": [
+     1177,
+     675,
+     1242,
+     738
+    ],
+    "r5c8": [
+     1241,
+     675,
+     1306,
+     737
+    ],
+    "r5c9": [
+     1306,
+     675,
+     1370,
+     737
+    ],
+    "r5c10": [
+     1370,
+     675,
+     1435,
+     737
+    ],
+    "r5c11": [
+     1434,
+     675,
+     1499,
+     737
+    ],
+    "r6c1": [
+     789,
+     738,
+     854,
+     800
+    ],
+    "r6c2": [
+     854,
+     738,
+     919,
+     800
+    ],
+    "r6c3": [
+     919,
+     738,
+     984,
+     800
+    ],
+    "r6c4": [
+     983,
+     738,
+     1049,
+     800
+    ],
+    "r6c5": [
+     1048,
+     738,
+     1113,
+     800
+    ],
+    "r6c6": [
+     1113,
+     738,
+     1178,
+     800
+    ],
+    "r6c7": [
+     1177,
+     737,
+     1242,
+     800
+    ],
+    "r6c8": [
+     1242,
+     737,
+     1306,
+     800
+    ],
+    "r6c9": [
+     1306,
+     737,
+     1371,
+     800
+    ],
+    "r6c10": [
+     1370,
+     737,
+     1435,
+     800
+    ],
+    "r6c11": [
+     1435,
+     737,
+     1499,
+     800
+    ],
+    "r7c1": [
+     790,
+     800,
+     855,
+     863
+    ],
+    "r7c2": [
+     854,
+     800,
+     920,
+     862
+    ],
+    "r7c3": [
+     919,
+     800,
+     984,
+     862
+    ],
+    "r7c4": [
+     984,
+     800,
+     1049,
+     862
+    ],
+    "r7c5": [
+     1049,
+     800,
+     1114,
+     862
+    ],
+    "r7c6": [
+     1113,
+     800,
+     1178,
+     862
+    ],
+    "r7c7": [
+     1178,
+     800,
+     1242,
+     862
+    ],
+    "r7c8": [
+     1242,
+     800,
+     1307,
+     862
+    ],
+    "r7c9": [
+     1306,
+     800,
+     1371,
+     862
+    ],
+    "r7c10": [
+     1371,
+     800,
+     1436,
+     862
+    ],
+    "r7c11": [
+     1435,
+     800,
+     1500,
+     862
+    ],
+    "r8c1": [
+     790,
+     862,
+     855,
+     925
+    ],
+    "r8c2": [
+     855,
+     862,
+     920,
+     925
+    ],
+    "r8c3": [
+     920,
+     862,
+     985,
+     925
+    ],
+    "r8c4": [
+     984,
+     862,
+     1049,
+     925
+    ],
+    "r8c5": [
+     1049,
+     862,
+     1114,
+     925
+    ],
+    "r8c6": [
+     1114,
+     862,
+     1178,
+     924
+    ],
+    "r8c7": [
+     1178,
+     862,
+     1243,
+     924
+    ],
+    "r8c8": [
+     1242,
+     862,
+     1307,
+     924
+    ],
+    "r8c9": [
+     1307,
+     862,
+     1372,
+     924
+    ],
+    "r8c10": [
+     1371,
+     862,
+     1436,
+     924
+    ],
+    "r8c11": [
+     1436,
+     862,
+     1500,
+     924
+    ],
+    "r9c1": [
+     791,
+     925,
+     856,
+     987
+    ],
+    "r9c2": [
+     855,
+     925,
+     921,
+     987
+    ],
+    "r9c3": [
+     920,
+     925,
+     985,
+     987
+    ],
+    "r9c4": [
+     985,
+     925,
+     1050,
+     987
+    ],
+    "r9c5": [
+     1049,
+     924,
+     1114,
+     987
+    ],
+    "r9c6": [
+     1114,
+     924,
+     1179,
+     987
+    ],
+    "r9c7": [
+     1178,
+     924,
+     1243,
+     987
+    ],
+    "r9c8": [
+     1243,
+     924,
+     1308,
+     987
+    ],
+    "r9c9": [
+     1307,
+     924,
+     1372,
+     986
+    ],
+    "r9c10": [
+     1372,
+     924,
+     1436,
+     986
+    ],
+    "r9c11": [
+     1436,
+     924,
+     1500,
+     986
+    ],
+    "r10c1": [
+     791,
+     987,
+     857,
+     1050
+    ],
+    "r10c2": [
+     856,
+     987,
+     921,
+     1050
+    ],
+    "r10c3": [
+     921,
+     987,
+     986,
+     1049
+    ],
+    "r10c4": [
+     985,
+     987,
+     1050,
+     1049
+    ],
+    "r10c5": [
+     1050,
+     987,
+     1115,
+     1049
+    ],
+    "r10c6": [
+     1114,
+     987,
+     1179,
+     1049
+    ],
+    "r10c7": [
+     1179,
+     987,
+     1244,
+     1049
+    ],
+    "r10c8": [
+     1243,
+     986,
+     1308,
+     1049
+    ],
+    "r10c9": [
+     1308,
+     986,
+     1372,
+     1049
+    ],
+    "r10c10": [
+     1372,
+     986,
+     1437,
+     1048
+    ],
+    "r10c11": [
+     1436,
+     986,
+     1501,
+     1048
+    ],
+    "r11c1": [
+     792,
+     1050,
+     857,
+     1112
+    ],
+    "r11c2": [
+     857,
+     1049,
+     922,
+     1112
+    ],
+    "r11c3": [
+     921,
+     1049,
+     986,
+     1112
+    ],
+    "r11c4": [
+     986,
+     1049,
+     1051,
+     1112
+    ],
+    "r11c5": [
+     1050,
+     1049,
+     1115,
+     1111
+    ],
+    "r11c6": [
+     1115,
+     1049,
+     1180,
+     1111
+    ],
+    "r11c7": [
+     1179,
+     1049,
+     1244,
+     1111
+    ],
+    "r11c8": [
+     1244,
+     1049,
+     1309,
+     1111
+    ],
+    "r11c9": [
+     1308,
+     1048,
+     1373,
+     1111
+    ],
+    "r11c10": [
+     1372,
+     1048,
+     1437,
+     1110
+    ],
+    "r11c11": [
+     1437,
+     1048,
+     1501,
+     1110
+    ]
+   }
+  },
+  "solution": {
+   "tightness": "tight",
+   "page": {
+    "scan": "pittsburgh-courier-1925-02-28",
+    "leaf": 0
+   },
+   "black_mismatches": 0,
+   "from": "the grid finder (answer-layout stage layout/10 859618332c0f): grid 11x11, every black square where the readings have one",
+   "cells": {
+    "r1c1": [
+     853,
+     1762,
+     884,
+     1793
+    ],
+    "r1c2": [
+     884,
+     1762,
+     915,
+     1792
+    ],
+    "r1c3": [
+     915,
+     1761,
+     946,
+     1792
+    ],
+    "r1c4": [
+     946,
+     1761,
+     977,
+     1791
+    ],
+    "r1c5": [
+     977,
+     1760,
+     1008,
+     1791
+    ],
+    "r1c6": [
+     1007,
+     1760,
+     1039,
+     1790
+    ],
+    "r1c7": [
+     1038,
+     1759,
+     1069,
+     1790
+    ],
+    "r1c8": [
+     1069,
+     1759,
+     1100,
+     1789
+    ],
+    "r1c9": [
+     1100,
+     1758,
+     1131,
+     1789
+    ],
+    "r1c10": [
+     1131,
+     1758,
+     1162,
+     1788
+    ],
+    "r1c11": [
+     1162,
+     1757,
+     1193,
+     1788
+    ],
+    "r2c1": [
+     854,
+     1792,
+     885,
+     1822
+    ],
+    "r2c2": [
+     884,
+     1792,
+     915,
+     1822
+    ],
+    "r2c3": [
+     915,
+     1791,
+     946,
+     1821
+    ],
+    "r2c4": [
+     946,
+     1791,
+     977,
+     1821
+    ],
+    "r2c5": [
+     977,
+     1790,
+     1008,
+     1820
+    ],
+    "r2c6": [
+     1008,
+     1790,
+     1039,
+     1820
+    ],
+    "r2c7": [
+     1039,
+     1789,
+     1070,
+     1819
+    ],
+    "r2c8": [
+     1069,
+     1789,
+     1101,
+     1819
+    ],
+    "r2c9": [
+     1100,
+     1788,
+     1132,
+     1818
+    ],
+    "r2c10": [
+     1131,
+     1788,
+     1163,
+     1818
+    ],
+    "r2c11": [
+     1162,
+     1787,
+     1194,
+     1817
+    ],
+    "r3c1": [
+     854,
+     1822,
+     885,
+     1852
+    ],
+    "r3c2": [
+     885,
+     1821,
+     916,
+     1852
+    ],
+    "r3c3": [
+     915,
+     1821,
+     947,
+     1851
+    ],
+    "r3c4": [
+     946,
+     1820,
+     977,
+     1851
+    ],
+    "r3c5": [
+     977,
+     1820,
+     1008,
+     1850
+    ],
+    "r3c6": [
+     1008,
+     1819,
+     1039,
+     1850
+    ],
+    "r3c7": [
+     1039,
+     1819,
+     1070,
+     1849
+    ],
+    "r3c8": [
+     1070,
+     1818,
+     1101,
+     1849
+    ],
+    "r3c9": [
+     1101,
+     1818,
+     1132,
+     1848
+    ],
+    "r3c10": [
+     1132,
+     1817,
+     1163,
+     1848
+    ],
+    "r3c11": [
+     1163,
+     1817,
+     1194,
+     1847
+    ],
+    "r4c1": [
+     854,
+     1852,
+     885,
+     1882
+    ],
+    "r4c2": [
+     885,
+     1851,
+     916,
+     1882
+    ],
+    "r4c3": [
+     916,
+     1851,
+     947,
+     1881
+    ],
+    "r4c4": [
+     947,
+     1850,
+     978,
+     1881
+    ],
+    "r4c5": [
+     977,
+     1850,
+     1009,
+     1880
+    ],
+    "r4c6": [
+     1008,
+     1849,
+     1040,
+     1880
+    ],
+    "r4c7": [
+     1039,
+     1849,
+     1071,
+     1879
+    ],
+    "r4c8": [
+     1070,
+     1848,
+     1102,
+     1879
+    ],
+    "r4c9": [
+     1101,
+     1848,
+     1133,
+     1878
+    ],
+    "r4c10": [
+     1132,
+     1847,
+     1164,
+     1878
+    ],
+    "r4c11": [
+     1163,
+     1847,
+     1195,
+     1877
+    ],
+    "r5c1": [
+     854,
+     1882,
+     885,
+     1912
+    ],
+    "r5c2": [
+     885,
+     1881,
+     916,
+     1912
+    ],
+    "r5c3": [
+     916,
+     1881,
+     947,
+     1911
+    ],
+    "r5c4": [
+     947,
+     1880,
+     978,
+     1911
+    ],
+    "r5c5": [
+     978,
+     1880,
+     1009,
+     1910
+    ],
+    "r5c6": [
+     1009,
+     1879,
+     1040,
+     1910
+    ],
+    "r5c7": [
+     1040,
+     1879,
+     1071,
+     1909
+    ],
+    "r5c8": [
+     1071,
+     1878,
+     1102,
+     1909
+    ],
+    "r5c9": [
+     1102,
+     1878,
+     1133,
+     1908
+    ],
+    "r5c10": [
+     1133,
+     1877,
+     1164,
+     1908
+    ],
+    "r5c11": [
+     1164,
+     1877,
+     1195,
+     1907
+    ],
+    "r6c1": [
+     855,
+     1912,
+     886,
+     1942
+    ],
+    "r6c2": [
+     885,
+     1911,
+     917,
+     1941
+    ],
+    "r6c3": [
+     916,
+     1911,
+     947,
+     1941
+    ],
+    "r6c4": [
+     947,
+     1910,
+     978,
+     1941
+    ],
+    "r6c5": [
+     978,
+     1910,
+     1009,
+     1940
+    ],
+    "r6c6": [
+     1009,
+     1909,
+     1040,
+     1940
+    ],
+    "r6c7": [
+     1040,
+     1909,
+     1071,
+     1939
+    ],
+    "r6c8": [
+     1071,
+     1908,
+     1102,
+     1939
+    ],
+    "r6c9": [
+     1102,
+     1908,
+     1133,
+     1938
+    ],
+    "r6c10": [
+     1133,
+     1907,
+     1164,
+     1938
+    ],
+    "r6c11": [
+     1164,
+     1907,
+     1195,
+     1937
+    ],
+    "r7c1": [
+     855,
+     1941,
+     886,
+     1972
+    ],
+    "r7c2": [
+     886,
+     1941,
+     917,
+     1971
+    ],
+    "r7c3": [
+     917,
+     1941,
+     948,
+     1971
+    ],
+    "r7c4": [
+     947,
+     1940,
+     979,
+     1971
+    ],
+    "r7c5": [
+     978,
+     1940,
+     1010,
+     1970
+    ],
+    "r7c6": [
+     1009,
+     1939,
+     1041,
+     1970
+    ],
+    "r7c7": [
+     1040,
+     1939,
+     1072,
+     1969
+    ],
+    "r7c8": [
+     1071,
+     1938,
+     1103,
+     1969
+    ],
+    "r7c9": [
+     1102,
+     1938,
+     1134,
+     1968
+    ],
+    "r7c10": [
+     1133,
+     1937,
+     1165,
+     1968
+    ],
+    "r7c11": [
+     1164,
+     1937,
+     1196,
+     1967
+    ],
+    "r8c1": [
+     855,
+     1971,
+     886,
+     2002
+    ],
+    "r8c2": [
+     886,
+     1971,
+     917,
+     2001
+    ],
+    "r8c3": [
+     917,
+     1971,
+     948,
+     2001
+    ],
+    "r8c4": [
+     948,
+     1970,
+     979,
+     2001
+    ],
+    "r8c5": [
+     979,
+     1970,
+     1010,
+     2000
+    ],
+    "r8c6": [
+     1010,
+     1969,
+     1041,
+     2000
+    ],
+    "r8c7": [
+     1041,
+     1969,
+     1072,
+     1999
+    ],
+    "r8c8": [
+     1072,
+     1968,
+     1103,
+     1999
+    ],
+    "r8c9": [
+     1103,
+     1968,
+     1134,
+     1998
+    ],
+    "r8c10": [
+     1134,
+     1967,
+     1165,
+     1998
+    ],
+    "r8c11": [
+     1165,
+     1967,
+     1196,
+     1997
+    ],
+    "r9c1": [
+     855,
+     2001,
+     887,
+     2032
+    ],
+    "r9c2": [
+     886,
+     2001,
+     917,
+     2031
+    ],
+    "r9c3": [
+     917,
+     2001,
+     948,
+     2031
+    ],
+    "r9c4": [
+     948,
+     2000,
+     979,
+     2031
+    ],
+    "r9c5": [
+     979,
+     2000,
+     1010,
+     2030
+    ],
+    "r9c6": [
+     1010,
+     1999,
+     1041,
+     2030
+    ],
+    "r9c7": [
+     1041,
+     1999,
+     1072,
+     2029
+    ],
+    "r9c8": [
+     1072,
+     1998,
+     1103,
+     2029
+    ],
+    "r9c9": [
+     1103,
+     1998,
+     1135,
+     2028
+    ],
+    "r9c10": [
+     1134,
+     1997,
+     1166,
+     2028
+    ],
+    "r9c11": [
+     1165,
+     1997,
+     1197,
+     2028
+    ],
+    "r10c1": [
+     856,
+     2031,
+     887,
+     2062
+    ],
+    "r10c2": [
+     887,
+     2031,
+     918,
+     2061
+    ],
+    "r10c3": [
+     917,
+     2031,
+     949,
+     2061
+    ],
+    "r10c4": [
+     948,
+     2030,
+     980,
+     2061
+    ],
+    "r10c5": [
+     979,
+     2030,
+     1011,
+     2060
+    ],
+    "r10c6": [
+     1010,
+     2029,
+     1042,
+     2060
+    ],
+    "r10c7": [
+     1041,
+     2029,
+     1073,
+     2059
+    ],
+    "r10c8": [
+     1072,
+     2028,
+     1104,
+     2059
+    ],
+    "r10c9": [
+     1103,
+     2028,
+     1135,
+     2059
+    ],
+    "r10c10": [
+     1135,
+     2028,
+     1166,
+     2058
+    ],
+    "r10c11": [
+     1166,
+     2027,
+     1197,
+     2058
+    ],
+    "r11c1": [
+     856,
+     2061,
+     887,
+     2092
+    ],
+    "r11c2": [
+     887,
+     2061,
+     918,
+     2092
+    ],
+    "r11c3": [
+     918,
+     2061,
+     949,
+     2091
+    ],
+    "r11c4": [
+     949,
+     2060,
+     980,
+     2091
+    ],
+    "r11c5": [
+     980,
+     2060,
+     1011,
+     2090
+    ],
+    "r11c6": [
+     1011,
+     2059,
+     1042,
+     2090
+    ],
+    "r11c7": [
+     1042,
+     2059,
+     1073,
+     2090
+    ],
+    "r11c8": [
+     1073,
+     2059,
+     1104,
+     2089
+    ],
+    "r11c9": [
+     1104,
+     2058,
+     1135,
+     2089
+    ],
+    "r11c10": [
+     1135,
+     2058,
+     1166,
+     2088
+    ],
+    "r11c11": [
+     1166,
+     2057,
+     1198,
+     2088
+    ]
+   }
+  }
+ }
+}

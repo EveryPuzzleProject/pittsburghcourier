@@ -1,0 +1,91 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:12:50Z",
+ "inputs": {
+  "readings/1.xd": "sha256:2ee30d0affd0ebf2a25ed81ab4f08d0aff0ef36ab970f50882e6b8341a12d7b5",
+  "readings/2.xd": "sha256:2ee30d0affd0ebf2a25ed81ab4f08d0aff0ef36ab970f50882e6b8341a12d7b5",
+  "compare.json": "sha256:9bb0494835852b238c0acb560382edb324ce0e10ebc5dc3a7e329e1ce91d2648",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:48029cc6b2eadeee0f7b114df3c8fe03a3c86d65a8236b5cd42ee2a99f69f371",
+  "trace.json": "sha256:d3ab861d6bed4ac520fa7126ad6159f48dff7270b870f65adfde2afbf5bf41ea"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 6,
+ "failed": 2,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x8"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "24 clues for 23 slots; no slot for A1"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "24 clues for 23 slots; no slot for A1"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "24 clues for 23 slots; no slot for A1"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

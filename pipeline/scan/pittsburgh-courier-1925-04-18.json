@@ -1,0 +1,77 @@
+{
+ "scan:pittsburgh-courier-1925-04-18/0000": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-13T19:27:12+00:00",
+   "output": "sha256:d5ab5331f3408a314c4c0785c1a62549d20dd430485ecb5f349bb809f1ab565e",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d5ab5331f3408a314c4c0785c1a62549d20dd430485ecb5f349bb809f1ab565e"
+   },
+   "made": "2026-12-13T19:27:12+00:00",
+   "output": "sha256:1814375bacd496c9d3f584e6048b757e509fbcf6b250630b7b06e11bbdb89dc1",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d5ab5331f3408a314c4c0785c1a62549d20dd430485ecb5f349bb809f1ab565e"
+   },
+   "made": "2026-12-13T19:27:21+00:00",
+   "output": "sha256:4ee0fa27c460f414303c5ef4eca133d8bc0a09f2ac96d07f4b90241012fc59a6",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:pittsburgh-courier-1925-04-18/0000#fit-67db40cc73a88d74": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:391244d59351e85168864b58be68bd301bfebdceb6b4ec44da74354472988216",
+    "image": "sha256:d5ab5331f3408a314c4c0785c1a62549d20dd430485ecb5f349bb809f1ab565e"
+   },
+   "made": "2026-12-13T19:47:36+00:00",
+   "output": "sha256:4d68169c3562e8cbf6ecbc81b7eb3155bfd710921be8379b34cbfa3a73cf0b4d",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 20.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:pittsburgh-courier-1925-04-18/0000#fit-f412c561b2f9a07f": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:573dea530d35425b38413bd5b346173d85d41d84e4d3a3e70402da7a4ee5a20a",
+    "image": "sha256:d5ab5331f3408a314c4c0785c1a62549d20dd430485ecb5f349bb809f1ab565e"
+   },
+   "made": "2026-12-13T19:47:36+00:00",
+   "output": "sha256:b82c72b73b9c2cc0b3a41051ced528b7ed495e3d2f85d0a14d0ca6c3dc0062e8",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 20.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-01-24",
+ "made": "2026-12-13T19:47:38Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "courier1925-01-24",
+   "title": "CROSS WORD PUZZLE—NO. 2",
+   "size": "15x15",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-01-24",
+    "1925-02-07",
+    "1925-02-14"
+   ],
+   "candidates": [],
+   "decision": "none"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "choose": 0,
+  "none": 1
+ },
+ "inputs": {
+  "1925-01-24/count.json": "sha256:f7b4e0874d8f7b67a8ac2af27cbfca0f847159273e2f608676e478c42c120a8c",
+  "1925-02-07/count.json": "sha256:405059dc44bc75771000c31e0923f80e5b5b1f14431d67d08ede8c1f9daa8a50",
+  "1925-02-14/count.json": "sha256:c45326de267780c99a34f7d53019a607f936d5d1331e1c7e35bc2ff71632c52b",
+  "1925-01-24/pages.json": "sha256:8329ef7762e01835f7b7e4e5958d14f33585f1eb67c130c6d14d155e1865b249",
+  "1925-02-07/pages.json": "sha256:f4bb581ea4d5116d9d52029a12270db586a25db7a4ba595addb506d559731752",
+  "1925-02-14/pages.json": "sha256:8fba5d60866f34e09b31a0c26182c74ebf5a39ef866444c039c01db6877a3527",
+  "rules/harvest.json": "sha256:582276ec795c7070187956347f6390620b53222e2284e80a59cb7433242b0e55",
+  "rules/pins.tsv": "none"
+ }
+}

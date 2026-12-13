@@ -1,0 +1,952 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-07-11",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-07-11",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:f8b28b25123b0fd142eaba3fef34e1848bc379820f3050d12910c14468e5f010",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-07-11",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3019,
+    3948
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:e72de2a0c98feb4507f5f28d9f38818838f190950bed678f37155c67ef70d400"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:683edbb78e088adde6f5b1ff47c611e8994b9304e8e6dd8156ffeaf3d783ed5e"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:14436de69b5bcf696c1c056dc811f2c8722b91ad4edffd8931005a92270a9327"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      1095,
+      3121,
+      1416,
+      3506
+     ],
+     "quad": [
+      [
+       1094.9,
+       3123.4
+      ],
+      [
+       1412.1,
+       3121.4
+      ],
+      [
+       1416.0,
+       3505.3
+      ],
+      [
+       1096.1,
+       3506.3
+      ]
+     ],
+     "rows": 10,
+     "cols": 8,
+     "filled": false,
+     "cells": [
+      "........",
+      "...#....",
+      "..###...",
+      "...#....",
+      "........",
+      "........",
+      "...#....",
+      ".......#",
+      ".......#",
+      "........"
+     ],
+     "pitch": 37.3,
+     "from": "layout"
+    }
+   ],
+   "lines": 633,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      65,
+      226,
+      857,
+      3834
+     ],
+     "clue_lines": 1,
+     "heading": "ACROS",
+     "numbers": [
+      1
+     ],
+     "first": "EIGHT",
+     "n": 350
+    },
+    {
+     "id": "b2",
+     "box": [
+      108,
+      3305,
+      170,
+      3381
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "my",
+     "n": 2
+    },
+    {
+     "id": "b3",
+     "box": [
+      842,
+      163,
+      3005,
+      971
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JULY 11,",
+     "n": 55
+    },
+    {
+     "id": "b4",
+     "box": [
+      842,
+      729,
+      1071,
+      924
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BECAUSE",
+     "n": 6
+    },
+    {
+     "id": "b5",
+     "box": [
+      900,
+      1003,
+      1574,
+      1429
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OUYB BEL- DOTS",
+     "n": 25
+    },
+    {
+     "id": "b6",
+     "box": [
+      864,
+      1896,
+      1196,
+      2108
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PLACE THE BOOK",
+     "n": 7
+    },
+    {
+     "id": "b7",
+     "box": [
+      898,
+      3011,
+      1209,
+      3104
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE PIRATE SHIP",
+     "n": 2
+    },
+    {
+     "id": "b8",
+     "box": [
+      882,
+      3512,
+      1208,
+      3745
+     ],
+     "clue_lines": 9,
+     "heading": "UP AN",
+     "numbers": [
+      1,
+      2,
+      4,
+      16,
+      18,
+      19,
+      20
+     ],
+     "first": "Up and Down",
+     "n": 14
+    },
+    {
+     "id": "b9",
+     "box": [
+      914,
+      1614,
+      1205,
+      1701
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "lowing a Big Book",
+     "n": 2
+    },
+    {
+     "id": "b10",
+     "box": [
+      957,
+      1733,
+      1024,
+      1785
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TIONAD",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      1249,
+      1841,
+      1368,
+      1886
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Makes",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      903,
+      2598,
+      1128,
+      2863
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DosLion",
+     "n": 5
+    },
+    {
+     "id": "b13",
+     "box": [
+      1225,
+      3512,
+      1468,
+      3748
+     ],
+     "clue_lines": 6,
+     "heading": "ACROS",
+     "numbers": [
+      6,
+      8,
+      9,
+      11,
+      13,
+      14
+     ],
+     "first": "ta)",
+     "n": 15
+    },
+    {
+     "id": "b14",
+     "box": [
+      1388,
+      850,
+      1477,
+      891
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MAN",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1604,
+      939,
+      1966,
+      1216
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      4,
+      9
+     ],
+     "first": "It'is",
+     "n": 8
+    },
+    {
+     "id": "b16",
+     "box": [
+      1617,
+      1321,
+      1799,
+      1534
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "U.",
+     "n": 6
+    },
+    {
+     "id": "b17",
+     "box": [
+      1376,
+      1614,
+      1592,
+      1701
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The Magio",
+     "n": 2
+    },
+    {
+     "id": "b18",
+     "box": [
+      1362,
+      1936,
+      1488,
+      2030
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Diawing",
+     "n": 2
+    },
+    {
+     "id": "b19",
+     "box": [
+      1525,
+      2167,
+      1582,
+      2215
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C058",
+     "n": 2
+    },
+    {
+     "id": "b20",
+     "box": [
+      1649,
+      846,
+      1813,
+      889
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ÍCKNESS",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1903,
+      1137,
+      1977,
+      1310
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "29",
+     "n": 5
+    },
+    {
+     "id": "b22",
+     "box": [
+      1800,
+      1265,
+      1914,
+      1383
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "23",
+     "n": 3
+    },
+    {
+     "id": "b23",
+     "box": [
+      1671,
+      1679,
+      1995,
+      1737
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WHAT SHALL I WRITE ABOUT",
+     "n": 2
+    },
+    {
+     "id": "b24",
+     "box": [
+      1726,
+      3017,
+      2885,
+      3211
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AKE YOUR PENCIL AND BLOT-OUT ALL THE UNNECESSARY",
+     "n": 8
+    },
+    {
+     "id": "b25",
+     "box": [
+      1777,
+      3417,
+      2080,
+      3569
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CODB 0INN",
+     "n": 3
+    },
+    {
+     "id": "b26",
+     "box": [
+      1914,
+      3731,
+      2076,
+      3785
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "checked",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      2146,
+      551,
+      2248,
+      596
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MONDAY",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      2037,
+      724,
+      2087,
+      744
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "3SIN N",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      1992,
+      728,
+      2031,
+      746
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C-90",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      2007,
+      828,
+      2085,
+      880
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "IHE",
+     "n": 1
+    },
+    {
+     "id": "b31",
+     "box": [
+      2099,
+      828,
+      2415,
+      1081
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ALENDAR",
+     "n": 4
+    },
+    {
+     "id": "b32",
+     "box": [
+      2330,
+      1129,
+      2473,
+      1251
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "6.33",
+     "n": 4
+    },
+    {
+     "id": "b33",
+     "box": [
+      2067,
+      1546,
+      2476,
+      1626
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "A Dog and Cat Fight",
+     "n": 2
+    },
+    {
+     "id": "b34",
+     "box": [
+      2019,
+      1678,
+      2359,
+      1755
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WRITE ME A SHORT COMPOSITION",
+     "n": 3
+    },
+    {
+     "id": "b35",
+     "box": [
+      2205,
+      2489,
+      2648,
+      2879
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HowMany",
+     "n": 6
+    },
+    {
+     "id": "b36",
+     "box": [
+      2192,
+      3358,
+      2283,
+      3455
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": ".20",
+     "n": 3
+    },
+    {
+     "id": "b37",
+     "box": [
+      2019,
+      3621,
+      2099,
+      3657
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1615",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      2124,
+      3791,
+      2237,
+      3817
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C088 SHINNY",
+     "n": 1
+    },
+    {
+     "id": "b39",
+     "box": [
+      2529,
+      937,
+      2574,
+      996
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "16",
+     "n": 2
+    },
+    {
+     "id": "b40",
+     "box": [
+      2554,
+      971,
+      2698,
+      1258
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "19",
+     "n": 10
+    },
+    {
+     "id": "b41",
+     "box": [
+      2459,
+      1048,
+      2571,
+      1135
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "31..30",
+     "n": 2
+    },
+    {
+     "id": "b42",
+     "box": [
+      2443,
+      1214,
+      2543,
+      1251
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "26",
+     "n": 1
+    },
+    {
+     "id": "b43",
+     "box": [
+      2544,
+      1235,
+      2588,
+      1259
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C059",
+     "n": 1
+    },
+    {
+     "id": "b44",
+     "box": [
+      2628,
+      1610,
+      2679,
+      1632
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "an：新N",
+     "n": 1
+    },
+    {
+     "id": "b45",
+     "box": [
+      2577,
+      1614,
+      2617,
+      1634
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C088",
+     "n": 1
+    },
+    {
+     "id": "b46",
+     "box": [
+      2388,
+      1675,
+      2507,
+      1730
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WHAT!",
+     "n": 2
+    },
+    {
+     "id": "b47",
+     "box": [
+      2447,
+      1766,
+      2573,
+      1869
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RAIN",
+     "n": 3
+    },
+    {
+     "id": "b48",
+     "box": [
+      2643,
+      1803,
+      2696,
+      1854
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TEE",
+     "n": 2
+    },
+    {
+     "id": "b49",
+     "box": [
+      2669,
+      3150,
+      2740,
+      3180
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TTLE",
+     "n": 1
+    },
+    {
+     "id": "b50",
+     "box": [
+      2507,
+      3156,
+      2609,
+      3399
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      1
+     ],
+     "first": "SEN",
+     "n": 6
+    },
+    {
+     "id": "b51",
+     "box": [
+      2652,
+      3240,
+      2738,
+      3382
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "APE",
+     "n": 4
+    },
+    {
+     "id": "b52",
+     "box": [
+      2467,
+      3694,
+      2520,
+      3718
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WN",
+     "n": 1
+    },
+    {
+     "id": "b53",
+     "box": [
+      2394,
+      3790,
+      2482,
+      3812
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "COOS SHINN",
+     "n": 1
+    },
+    {
+     "id": "b54",
+     "box": [
+      2762,
+      816,
+      2981,
+      879
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "VERYHUSBAND",
+     "n": 1
+    },
+    {
+     "id": "b55",
+     "box": [
+      2881,
+      948,
+      2982,
+      1029
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THEM",
+     "n": 2
+    },
+    {
+     "id": "b56",
+     "box": [
+      2755,
+      1013,
+      2829,
+      1285
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ASK",
+     "n": 9
+    },
+    {
+     "id": "b57",
+     "box": [
+      2754,
+      1676,
+      2826,
+      1725
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TAKE",
+     "n": 2
+    },
+    {
+     "id": "b58",
+     "box": [
+      2769,
+      3755,
+      2882,
+      3834
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Whst thet",
+     "n": 5
+    }
+   ],
+   "pointers": []
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ }
+}

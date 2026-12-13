@@ -1,0 +1,920 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-02-14",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-02-14",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:13f9d11b1d5bfbb6430b6c89e706ab90e963472be8861cd536ed13378b5cc942",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-02-14",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3166,
+    3990
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:d69ada451c07b1e8857175a0b8a0d4368c32f59e57e777eb5a75695d0ba2a4f1"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:d7440f775febd9c56620b9708d1f0948729a52ea1549d87eab37ae446375a259"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:0a857090f4d4fd7b3f1275a0f90d509272cf62806f0bce95671aa56284aff00b"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:0a857090f4d4fd7b3f1275a0f90d509272cf62806f0bce95671aa56284aff00b"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      804,
+      376,
+      1516,
+      1060
+     ],
+     "quad": [
+      [
+       803.5,
+       375.6
+      ],
+      [
+       1514.1,
+       378.5
+      ],
+      [
+       1515.9,
+       1060.2
+      ],
+      [
+       807.6,
+       1057.7
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      "#.......#......",
+      ".#.......#.....",
+      "..##......#....",
+      "...#...#...#...",
+      "....#.#.....#..",
+      ".....#...#...#.",
+      "....#...#......",
+      "#..#...#...#..#",
+      "......#...#....",
+      ".#...#...#.....",
+      "..#.....#.#....",
+      "...#...#...#...",
+      "....#......##..",
+      ".....#.......#.",
+      "......#.......#"
+     ],
+     "pitch": 45.2,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      799,
+      2004,
+      1147,
+      2340
+     ],
+     "quad": [
+      [
+       799.4,
+       2007.9
+      ],
+      [
+       1143.4,
+       2003.6
+      ],
+      [
+       1147.2,
+       2336.9
+      ],
+      [
+       798.9,
+       2340.2
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": true,
+     "cells": [
+      "____.....____",
+      "_.....#....._",
+      "_.#.......#._",
+      "_...##.##..._",
+      ".....#.......",
+      "...#.....#...",
+      ".#..#...#..#.",
+      "...#.....#...",
+      ".......#.....",
+      "_...##.##..._",
+      "_.#.......#._",
+      "_.....#....._",
+      "____.....____"
+     ],
+     "pitch": 26.6,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 1178,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      82,
+      126,
+      782,
+      3309
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      8,
+      225
+     ],
+     "first": "TURDAY, FEBRUARY 14, 1925",
+     "n": 251
+    },
+    {
+     "id": "b2",
+     "box": [
+      0,
+      136,
+      67,
+      652
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4,10",
+     "n": 7
+    },
+    {
+     "id": "b3",
+     "box": [
+      0,
+      709,
+      54,
+      774
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAIR",
+     "n": 2
+    },
+    {
+     "id": "b4",
+     "box": [
+      0,
+      822,
+      65,
+      1219
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      8,
+      108
+     ],
+     "first": "world",
+     "n": 14
+    },
+    {
+     "id": "b5",
+     "box": [
+      6,
+      1285,
+      63,
+      1307
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hther w",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      0,
+      1545,
+      67,
+      1674
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ane",
+     "n": 6
+    },
+    {
+     "id": "b7",
+     "box": [
+      0,
+      1743,
+      56,
+      1788
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Vires",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      0,
+      1847,
+      50,
+      1962
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "X",
+     "n": 3
+    },
+    {
+     "id": "b9",
+     "box": [
+      0,
+      2647,
+      58,
+      2757
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "fine.",
+     "n": 4
+    },
+    {
+     "id": "b10",
+     "box": [
+      95,
+      2701,
+      382,
+      3161
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RANGE POWER!",
+     "n": 15
+    },
+    {
+     "id": "b11",
+     "box": [
+      6,
+      2818,
+      53,
+      2848
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "GA",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      0,
+      2936,
+      72,
+      3070
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JP",
+     "n": 2
+    },
+    {
+     "id": "b13",
+     "box": [
+      93,
+      3210,
+      347,
+      3283
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PEX PRODUCTS",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      25,
+      3214,
+      72,
+      3238
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "D",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      0,
+      3630,
+      64,
+      3670
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ASTLEPA",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      392,
+      3364,
+      748,
+      3801
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      210
+     ],
+     "first": "FREE HOROSCOPE FREE",
+     "n": 20
+    },
+    {
+     "id": "b17",
+     "box": [
+      793,
+      214,
+      967,
+      294
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CROSS",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      998,
+      1060,
+      1526,
+      1928
+     ],
+     "clue_lines": 41,
+     "heading": null,
+     "numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      21,
+      24,
+      27,
+      30,
+      31,
+      32,
+      35,
+      37,
+      39,
+      40,
+      41,
+      43,
+      47,
+      48,
+      49,
+      50,
+      52,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      67,
+      69,
+      72,
+      74
+     ],
+     "first": "(© by Western Newspaper Union.)",
+     "n": 48
+    },
+    {
+     "id": "b19",
+     "box": [
+      916,
+      1074,
+      1035,
+      1106
+     ],
+     "clue_lines": 0,
+     "heading": "HORIZ",
+     "numbers": [],
+     "first": "Horizontal.",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      794,
+      1095,
+      1158,
+      1894
+     ],
+     "clue_lines": 36,
+     "heading": null,
+     "numbers": [
+      1,
+      8,
+      17,
+      18,
+      20,
+      22,
+      23,
+      26,
+      28,
+      29,
+      36,
+      39,
+      40,
+      42,
+      44,
+      45,
+      46,
+      48,
+      49,
+      51,
+      52,
+      53,
+      59,
+      60,
+      62,
+      63,
+      65,
+      66,
+      68,
+      70,
+      71,
+      73,
+      76,
+      81
+     ],
+     "first": "1-Flapjack",
+     "n": 47
+    },
+    {
+     "id": "b21",
+     "box": [
+      794,
+      1950,
+      1141,
+      1997
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Answer to Puzzle No. 4",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      767,
+      2359,
+      1165,
+      3310
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "To Examine",
+     "n": 45
+    },
+    {
+     "id": "b23",
+     "box": [
+      773,
+      3334,
+      1144,
+      3779
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Our Advertisers",
+     "n": 11
+    },
+    {
+     "id": "b24",
+     "box": [
+      1301,
+      1078,
+      1393,
+      1107
+     ],
+     "clue_lines": 0,
+     "heading": "VERTI",
+     "numbers": [],
+     "first": "Vertical.",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      1175,
+      1984,
+      1525,
+      2220
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      655
+     ],
+     "first": "One Hundred and Fifty Thousand",
+     "n": 15
+    },
+    {
+     "id": "b26",
+     "box": [
+      1155,
+      2278,
+      1550,
+      2516
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Save the",
+     "n": 4
+    },
+    {
+     "id": "b27",
+     "box": [
+      1155,
+      2891,
+      1537,
+      3765
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ved her",
+     "n": 55
+    },
+    {
+     "id": "b28",
+     "box": [
+      1456,
+      145,
+      2370,
+      432
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TSBURGH COURIER",
+     "n": 3
+    },
+    {
+     "id": "b29",
+     "box": [
+      1456,
+      235,
+      1530,
+      345
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "5",
+     "n": 2
+    },
+    {
+     "id": "b30",
+     "box": [
+      1537,
+      555,
+      1937,
+      2561
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      16,
+      18
+     ],
+     "first": "Prominent",
+     "n": 79
+    },
+    {
+     "id": "b31",
+     "box": [
+      1456,
+      1869,
+      1523,
+      1891
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "sphere",
+     "n": 1
+    },
+    {
+     "id": "b32",
+     "box": [
+      1538,
+      2584,
+      1925,
+      3796
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "STAUN",
+     "n": 140
+    },
+    {
+     "id": "b33",
+     "box": [
+      1931,
+      555,
+      2314,
+      2151
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "(Continued From Last Week)",
+     "n": 83
+    },
+    {
+     "id": "b34",
+     "box": [
+      1985,
+      554,
+      3049,
+      2753
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "vacated, bowing her head on her",
+     "n": 96
+    },
+    {
+     "id": "b35",
+     "box": [
+      2020,
+      2745,
+      3000,
+      3383
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WALTER F. WHITE",
+     "n": 29
+    },
+    {
+     "id": "b36",
+     "box": [
+      2048,
+      3453,
+      2342,
+      3711
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "A",
+     "n": 13
+    },
+    {
+     "id": "b37",
+     "box": [
+      2478,
+      213,
+      2639,
+      309
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OF",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      2451,
+      359,
+      2977,
+      481
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BY",
+     "n": 2
+    },
+    {
+     "id": "b39",
+     "box": [
+      2390,
+      3443,
+      2644,
+      3756
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Special Offer",
+     "n": 12
+    },
+    {
+     "id": "b40",
+     "box": [
+      2652,
+      215,
+      2973,
+      387
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "LAW",
+     "n": 1
+    },
+    {
+     "id": "b41",
+     "box": [
+      2699,
+      553,
+      3082,
+      1052
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "in her room. She slowly opened her",
+     "n": 22
+    },
+    {
+     "id": "b42",
+     "box": [
+      2717,
+      1101,
+      3068,
+      1456
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "YOUTH VIGOR",
+     "n": 12
+    },
+    {
+     "id": "b43",
+     "box": [
+      2728,
+      1497,
+      2818,
+      1575
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "VITAL",
+     "n": 4
+    },
+    {
+     "id": "b44",
+     "box": [
+      2717,
+      1825,
+      3068,
+      2139
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RESULTSOR NO CUST",
+     "n": 22
+    },
+    {
+     "id": "b45",
+     "box": [
+      2655,
+      3449,
+      3004,
+      3754
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ORDERTODAY",
+     "n": 12
+    },
+    {
+     "id": "b46",
+     "box": [
+      2900,
+      138,
+      3046,
+      183
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FIFTEEN",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Answer to Puzzle",
+     "line": "Answer to Puzzle No. 4",
+     "box": [
+      794,
+      1950,
+      1141,
+      1997
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

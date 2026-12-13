@@ -1,0 +1,450 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "courier1925-04-04",
+ "publication": "courier",
+ "issue": "1925-04-04",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 8
+ },
+ "title_printed": "Village Church",
+ "pages": [
+  {
+   "source": "scan:pittsburgh-courier-1925-04-04",
+   "scan": "pittsburgh-courier-1925-04-04",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    227,
+    2228,
+    777,
+    2525
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:46a8b2091da5): its quad's bounding box, grid s0-L000-g1 8x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-04-04",
+   "scan": "pittsburgh-courier-1925-04-04",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    148,
+    2599,
+    819,
+    2816
+   ],
+   "area_from": "OCR text blocks b6, b18 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b6",
+    "b18"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-04-11",
+   "scan": "pittsburgh-courier-1925-04-11",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    148,
+    3577,
+    412,
+    3723
+   ],
+   "area_from": "the grid finder (s0-L000-g2): 9 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:996a36d605db43d8d08c2eacc90911a0a1687ab7de88714ffe427a4405bfcf58",
+  "map_json": "sha256:02f55f10734f06a73269b6fe3d7f422d8d429199d43a0e13c7783929968c6bb4",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-04-04/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:47:23Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:55:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-04-11 leaf 0",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-13T20:12:20Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:12:21Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:12:48Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "130 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:12:50Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 15, loose 9, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:12:50Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:12:50Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T20:14:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there"
+  ],
+  "waits": [
+   "check labels-match: 24 clues for 23 slots; no slot for A1"
+  ],
+  "solved_not_read": [
+   "cell:r5c6",
+   "cell:r6c10",
+   "cell:r7c5",
+   "clue:A14",
+   "clue:A7"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r5c6",
+    "printed": "A",
+    "meant": "N",
+    "by": "reading 1",
+    "why": "tiny blurred key letter looks like A; CONVENTIONAL / HONKED"
+   },
+   {
+    "value": "cell:r6c10",
+    "printed": "S",
+    "meant": "E",
+    "by": "reading 1",
+    "why": "tiny blurred key letter looks like S; NEAR (Not far)"
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r5c6",
+    "reading": 1,
+    "where": "cell r5c6",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A",
+    "why": "tiny blurred key letter looks like A; CONVENTIONAL / HONKED"
+   },
+   {
+    "value": "cell:r6c10",
+    "reading": 1,
+    "where": "cell r6c10",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "tiny blurred key letter looks like S; NEAR (Not far)"
+   },
+   {
+    "value": "cell:r7c5",
+    "reading": 1,
+    "where": "cell r7c5",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter very faint; MEDITATE / ESTEEM"
+   },
+   {
+    "value": "clue:A7",
+    "reading": 1,
+    "where": "A7",
+    "wrote": "Going toward.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Going forward.",
+    "why": "smudge/ink mark over the second word"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "A nick-name for Edward.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A nickname for Edward.",
+    "why": "letters smudged; hyphen seems printed"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 1,
+    "where": "A1",
+    "wrote": "Sixth letter of the alphabet.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sixth letter of the alphabet",
+    "why": "final period blurred into the t"
+   },
+   {
+    "value": "clue:D16",
+    "reading": 1,
+    "where": "D16",
+    "wrote": "Women's auxiliary to Knights of Columbus (abbreviation.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(abbreviation).",
+    "why": "period position inside parenthesis unclear"
+   },
+   {
+    "value": "clue:D18",
+    "reading": 1,
+    "where": "D18",
+    "wrote": "Initials of America's greatest inventor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last letters blurred (looks like inventon)"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "A1 = F (one-letter across)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there"
+   },
+   {
+    "value": "cell:r7c5",
+    "reading": 2,
+    "where": "cell r7c5",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square faint, mark over it; MEDITATE from clue"
+   },
+   {
+    "value": "cell:r8c1",
+    "reading": 2,
+    "where": "cell r8c1",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint key letter"
+   },
+   {
+    "value": "cell:r8c2",
+    "reading": 2,
+    "where": "cell r8c2",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint key letter, smudge"
+   },
+   {
+    "value": "cell:r7c10",
+    "reading": 2,
+    "where": "cell r7c10",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "K",
+    "why": "faint key letter"
+   },
+   {
+    "value": "cell:r6c10",
+    "reading": 2,
+    "where": "cell r6c10",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint key letter"
+   },
+   {
+    "value": "clue:A7",
+    "reading": 2,
+    "where": "A7",
+    "wrote": "Going toward.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "word toward smudged by a mark"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 2,
+    "where": "A12",
+    "wrote": "To be in debt.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint type"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 2,
+    "where": "A13",
+    "wrote": "One syllable of the word eking.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "syllable faint"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 2,
+    "where": "A14",
+    "wrote": "A nick-name for Edward.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A nickname for Edward.",
+    "why": "nick-name faint; hyphen uncertain"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 2,
+    "where": "A15",
+    "wrote": "To muse or ponder.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint type"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 2,
+    "where": "A1",
+    "wrote": "Sixth letter of the alphabet.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sixth letter of the alphabet",
+    "why": "final period faint; one-square across slot"
+   },
+   {
+    "value": "clue:D16",
+    "reading": 2,
+    "where": "D16",
+    "wrote": "Women's auxiliary to Knights of Columbus (abbreviation.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(abbreviation).",
+    "why": "period placement"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c4": 1,
+   "r2c3": 2,
+   "r2c5": 3,
+   "r3c2": 4,
+   "r3c6": 5,
+   "r4c2": 6,
+   "r4c5": 7,
+   "r4c12": 8,
+   "r5c1": 9,
+   "r5c8": 10,
+   "r5c10": 11,
+   "r6c1": 12,
+   "r6c5": 13,
+   "r7c1": 14,
+   "r7c5": 15,
+   "r7c7": 16,
+   "r7c9": 17,
+   "r7c11": 18,
+   "r8c1": 19,
+   "r8c6": 20
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
+    "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
+   }
+  ],
+  "transcription": "sha256:675c05d2b4685011994172f98eb1abc42fe5a23415667322b12bbd10be148107",
+  "inputs": {
+   "readings/1.xd": "sha256:2ee30d0affd0ebf2a25ed81ab4f08d0aff0ef36ab970f50882e6b8341a12d7b5",
+   "readings/1.doubts.tsv": "sha256:b99fe23d9b7fd3fd96f93b905cd891761ea9ca71a00dc94474aef18c51662ce9",
+   "readings/2.xd": "sha256:2ee30d0affd0ebf2a25ed81ab4f08d0aff0ef36ab970f50882e6b8341a12d7b5",
+   "readings/2.doubts.tsv": "sha256:6392558e7d1207e8a77f7cceb7f3376869049c906e2dd171815c4b5528791174",
+   "compare.json": "sha256:9bb0494835852b238c0acb560382edb324ce0e10ebc5dc3a7e329e1ce91d2648",
+   "trace.json": "sha256:d3ab861d6bed4ac520fa7126ad6159f48dff7270b870f65adfde2afbf5bf41ea",
+   "checks.json": "sha256:a8d31f67063cb7ea50323612a846c180fd2f2723c63f32343e46a4595aa5c552",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+  }
+ }
+}

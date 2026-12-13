@@ -1,0 +1,557 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-01-17",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:48Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-01-17",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:b48ec863fde065deed4a8e8710a21de7165e8c84bf0067a3b4e5730a9bc4947e",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-01-17",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3046,
+    3952
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:2f67a0d1500018fb3059693e0f9be94f66eb231be2f4bfcb84502c8f87d545ae"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:bc064a0476b5d5d2a471250bf3f353fccbb1f3d7d30ac56ce58b634c19a279dc"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:b4d51fd065cb0b6c3834a30bce424f4d4318709daf3d21aecb4c98fb7cb71b0c"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      1856,
+      596,
+      2563,
+      1242
+     ],
+     "quad": [
+      [
+       1855.6,
+       598.6
+      ],
+      [
+       2560.3,
+       595.6
+      ],
+      [
+       2563.4,
+       1237.3
+      ],
+      [
+       1857.0,
+       1242.5
+      ]
+     ],
+     "rows": 14,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      "..#.........#..",
+      "...#.......#...",
+      "....#..#..#....",
+      "...#...#...#...",
+      ".#....#.#....#.",
+      "#....#...#....#",
+      "....#.....#....",
+      "...#.......#...",
+      "#...#.....#...#",
+      ".#...#...#...#.",
+      "...#..#.#..#...",
+      "....#..#..#....",
+      "...#...#...#...",
+      "..#.........#.."
+     ],
+     "pitch": 44.7,
+     "from": "layout"
+    }
+   ],
+   "lines": 1009,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      0,
+      127,
+      522,
+      1543
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      1
+     ],
+     "first": "PART TWO",
+     "n": 38
+    },
+    {
+     "id": "b2",
+     "box": [
+      0,
+      1286,
+      1041,
+      3742
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      0,
+      33
+     ],
+     "first": "Rear row, left to right-Richard Rivers, first tenor; O. C. W",
+     "n": 94
+    },
+    {
+     "id": "b3",
+     "box": [
+      0,
+      2255,
+      266,
+      2350
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Hall Addresses",
+     "n": 2
+    },
+    {
+     "id": "b4",
+     "box": [
+      316,
+      431,
+      1000,
+      485
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TO SING SPIRITUALS OVER RADIO",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      227,
+      1585,
+      256,
+      1600
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "the",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      195,
+      1924,
+      260,
+      1945
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "appear",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      287,
+      3031,
+      324,
+      3046
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Dept.",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      640,
+      1424,
+      1055,
+      3767
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MUSIC",
+     "n": 107
+    },
+    {
+     "id": "b9",
+     "box": [
+      812,
+      139,
+      1643,
+      303
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PittsburahCou",
+     "n": 2
+    },
+    {
+     "id": "b10",
+     "box": [
+      1047,
+      742,
+      1822,
+      3755
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HN FISHER",
+     "n": 294
+    },
+    {
+     "id": "b11",
+     "box": [
+      1051,
+      1370,
+      1283,
+      1396
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ris, of 36 Vine street.",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      1051,
+      2359,
+      1100,
+      2382
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "nue.",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      1401,
+      160,
+      1906,
+      279
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Courier",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      1401,
+      369,
+      1856,
+      408
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "URDAY, JANUARY 17, 1925",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1143,
+      458,
+      1512,
+      607
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ToWN",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      1838,
+      438,
+      2539,
+      560
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CROSS WORD PUZZLE—NO.",
+     "n": 2
+    },
+    {
+     "id": "b17",
+     "box": [
+      1818,
+      1257,
+      2212,
+      3753
+     ],
+     "clue_lines": 27,
+     "heading": "HORIZ",
+     "numbers": [
+      1,
+      3,
+      11,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      31,
+      32,
+      41,
+      42,
+      43,
+      44,
+      49,
+      51,
+      52,
+      54,
+      59,
+      62,
+      64,
+      67,
+      70,
+      71,
+      73
+     ],
+     "first": "HORIZONTAL",
+     "n": 111
+    },
+    {
+     "id": "b18",
+     "box": [
+      2298,
+      137,
+      2988,
+      2133
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      4
+     ],
+     "first": "PART TWO",
+     "n": 66
+    },
+    {
+     "id": "b19",
+     "box": [
+      2229,
+      1255,
+      2593,
+      2168
+     ],
+     "clue_lines": 35,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      24,
+      27,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      38,
+      40,
+      45,
+      47,
+      48,
+      50,
+      52,
+      53,
+      55,
+      57,
+      60,
+      63,
+      64,
+      67,
+      69
+     ],
+     "first": "VERTICAL.",
+     "n": 46
+    },
+    {
+     "id": "b20",
+     "box": [
+      2235,
+      2215,
+      2959,
+      3722
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "From Headquarters",
+     "n": 149
+    },
+    {
+     "id": "b21",
+     "box": [
+      2247,
+      2712,
+      2300,
+      3099
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "8178",
+     "n": 8
+    },
+    {
+     "id": "b22",
+     "box": [
+      2246,
+      3174,
+      2304,
+      3417
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "8180",
+     "n": 5
+    },
+    {
+     "id": "b23",
+     "box": [
+      2509,
+      364,
+      2730,
+      400
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PAGES NINE",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      2493,
+      1482,
+      2596,
+      1510
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "defer to",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      2605,
+      2932,
+      2657,
+      3004
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "12236",
+     "n": 2
+    },
+    {
+     "id": "b26",
+     "box": [
+      2913,
+      2940,
+      2959,
+      3123
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "750",
+     "n": 4
+    }
+   ],
+   "pointers": []
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ }
+}

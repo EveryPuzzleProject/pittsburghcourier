@@ -1,0 +1,102 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "courier1925-04-18",
+ "publication": "courier",
+ "issue": "1925-04-18",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 9,
+  "rows": 11
+ },
+ "title_printed": "Peter Rabbit Cross Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:pittsburgh-courier-1925-04-18",
+   "scan": "pittsburgh-courier-1925-04-18",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    245,
+    2742,
+    631,
+    3155
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:1814375bacd4): its quad's bounding box, grid s0-L000-g1 11x9",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-04-18",
+   "scan": "pittsburgh-courier-1925-04-18",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    107,
+    3211,
+    715,
+    3452
+   ],
+   "area_from": "OCR text blocks b8, b16 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b8",
+    "b16"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-04-25",
+   "scan": "pittsburgh-courier-1925-04-25",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2010,
+    207,
+    2436,
+    727
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:e3b85cb2500b): 5 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:15fa5c40b98ff14336d135accf238a5e1c60b05c9a43f52d51d9e2049ff439ca",
+  "map_json": "sha256:2b354ef1dbbf7a6170ada73f02da17d500687e59c8a6a71f01cde265b3e1a430",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "numbers-fit: 8 of the grid's 28 clue numbers start OCR lines in the areas named (29%, at least 40%); 8 of the 8 numbers read are start squares of the grid (100%, at least 90%)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-04-18/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-13T19:47:23Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 8 of the grid's 28 clue numbers start OCR lines in the areas named (29%, at least 40%); 8 of the 8 numbers read are start squares of the grid (100%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-04-25 leaf 0"
+  }
+ ]
+}

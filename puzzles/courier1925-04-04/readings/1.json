@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:d6d7537b04ee5903c21c5a994836949015c4f6e352e46ab9de7156823f7c3f38",
+  "s2-leaf0000": "sha256:0d08b9d7a809397d7e890e51634efe4791e7fb83f3f5885f9a3801a3affd0bb4"
+ },
+ "tokens": 1224796,
+ "seconds": 108.0,
+ "made": "2026-12-13T20:12:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2ee30d0affd0ebf2a25ed81ab4f08d0aff0ef36ab970f50882e6b8341a12d7b5",
+ "doubts": "sha256:b99fe23d9b7fd3fd96f93b905cd891761ea9ca71a00dc94474aef18c51662ce9",
+ "notes": "GRID: 13x8 (across by down), an irregular church-shaped figure: a one-square steeple (row 1, col 4), widening rows 2-4, a one-square tower at col 12 rows 4-8, main body rows 5-8 cols 1-12, and row 8 extending one more square to col 13. Positions outside the outline are `_`.\n\nSolution used: the small \"Village Church\" key at the lower left of s2-leaf0000 (outlined in s2-leaf0000_where.jpg); same title and same figure as the puzzle grid. Its print is tiny and blurred; a few letters were settled with crossings (see doubts).\n\nUnclued slots: one-letter runs only. A1 is a printed one-letter across clue (F). Row 8 col 5 is black in the puzzle grid (key faint there).\n\nNo circled or shaded letter squares. Title \"Village Church\" with subtitle \"CROSS-WORD PUZZLE\" (generic, not recorded). Clue headings printed \"Across\" and \"Up and Down\".\n\nSELF-CHECK: script over out.xd: 23 of 24 answers match slot lengths and standard numbering; A1 (F) is a printed one-letter across at square 1, which standard numbering does not make an across slot (flagged as a shape doubt). 12 across + 12 down clues; every slot of length >=2 has a clue.\n",
+ "usage": {
+  "input": 30,
+  "output": 10393,
+  "cache_read": 1158103,
+  "cache_write": 56270
+ },
+ "dollars": 0.721,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a504086b9723f7474.jsonl): every model call's usage, at list prices"
+}

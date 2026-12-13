@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:d69ada451c07b1e8857175a0b8a0d4368c32f59e57e777eb5a75695d0ba2a4f1",
+  "s2-leaf0000": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+ },
+ "tokens": 1253292,
+ "seconds": 91.4,
+ "made": "2026-12-13T20:12:16Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:1c343b7577745306ce3c11586bcecd44b07dfacf3d64854f18a8a6c6718e042d",
+ "doubts": "sha256:c10b6cf5ad167427b3894380f9fa81df8c6dcc8e74bc832ca30dd4a3d0373fb9",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0000, Pittsburgh Courier 1925-02-14, \"CROSS WORD PUZZLE--NO. 5\").\n\n- Solution used: \"Answer to Puzzle No. 5\" on s2-leaf0000 (1925-02-21), the box outlined in s2-leaf0000_where.jpg. Heading reads No. 5, and its black-square pattern matches the puzzle grid square for square.\n- No byline. Under the grid: \"(© by Western Newspaper Union.)\" (a copyright line, so no Author/Byline header). Under the clues: \"Solution will appear in next issue.\"\n- No circled or shaded squares. Every slot has a printed clue.\n- Key letters that were smudged or blotted (r11c4 G, r12c15 G, r13c2 I, r5c8 M, r10c7 I) are listed in doubts.tsv.\n- D55 \"political\" is damaged in print (it looks like \"poNtical\"). The last letter of \"scale\" in D9 is broken.\n\nSELF-CHECK: script over out.xd: 44 across and 44 down slots, all numbered as printed, every clue matches a slot, no slot without a clue, answer lengths match their slots. OK.\n",
+ "usage": {
+  "input": 30,
+  "output": 9121,
+  "cache_read": 1182116,
+  "cache_write": 62025
+ },
+ "dollars": 0.7291,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8e21502ab684ea26.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,108 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-21",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 295294,
+ "seconds": 15.7,
+ "usage": {
+  "input": 8,
+  "output": 1327,
+  "cache_read": 250847,
+  "cache_write": 43112
+ },
+ "dollars": 0.2923,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae859d0e0b265b612.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:5cd4467b2af9601fc6c93869a47b1030080e509691e19debb8e4dac26faf24d0"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40394,
+   "source": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "Answer to Puzzle No. 5",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answer to Puzzle No. 5",
+    "title": "CROSS WORD PUZZLE—NO. 5"
+   },
+   "notes": "Solved grid of last week's puzzle No. 5, below the Ft. Smith column.",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "CROSS WORD PUZZLE—NO. 6",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b17",
+      "b18"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Solution will appear in next issue",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Heading also says '(The Key to This Puzzle Will Appear Next Week)'; marked (© by Western Newspaper Union.). b17 Horizontal, b18 Vertical.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "38 of 49 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.756,
+     "share_valid": 0.912,
+     "says": "31 of the grid's 41 clue numbers start OCR lines in the areas named (76%, at least 40%); 31 of the 34 numbers read are start squares of the grid (91%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One page: puzzle No. 6 with its clues, and the answer grid to No. 5.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

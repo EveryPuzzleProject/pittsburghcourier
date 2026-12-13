@@ -1,0 +1,383 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "courier1925-02-07",
+ "publication": "courier",
+ "issue": "1925-02-07",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "CROSS WORD PUZZLE—NO. 4",
+ "pages": [
+  {
+   "source": "scan:pittsburgh-courier-1925-02-07",
+   "scan": "pittsburgh-courier-1925-02-07",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1279,
+    560,
+    1994,
+    1257
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:11bcb64c6b82): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-02-07",
+   "scan": "pittsburgh-courier-1925-02-07",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1252,
+    1258,
+    1998,
+    2071
+   ],
+   "area_from": "OCR text blocks b11, b12 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b11",
+    "b12"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-02-14",
+   "scan": "pittsburgh-courier-1925-02-14",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    799,
+    2004,
+    1147,
+    2340
+   ],
+   "area_from": "the grid finder (s0-L000-g2): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:f4bb581ea4d5116d9d52029a12270db586a25db7a4ba595addb506d559731752",
+  "map_json": "sha256:877f33f4a4452dd3db072e2f983c4c7c3ca08e9d0316dc2f9f231575f49ec21c",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "(The Key to This Puzzle Will Appear Next Week)",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-02-07/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:47:23Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-02-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:12:15Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:12:15Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:12:26Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "221 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:12:29Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 29, loose 23, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:12:29Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:12:30Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:12:50Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:13:27Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:13:28Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:13:28Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:14:07Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D19: the readings differ (the text's box is loose)",
+   "check labels-match: 53 clues for 52 slots; no slot for D18",
+   "check no-text-twice: text twice: “Wood of the agalloch” (not every reading has it in the same slots)",
+   "no box on the page for 1 clue(s): D45",
+   "clue:D18: reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D19: reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D34",
+   "clue:D8"
+  ],
+  "settled_by_model": [
+   "clue:A26",
+   "clue:D18"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D18",
+    "printed": "Wood of the agalloch",
+    "meant": "label D19",
+    "by": "reading 2",
+    "why": "misprint? printed number reads 18 but ALOE starts at square 19 (18 is SAWYERS across, no down slot)",
+    "class": "a space removed, other: '1', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D19",
+    "printed": "Wood of the agalloch",
+    "meant": "printed number may read 18",
+    "by": "reading 1",
+    "why": "number printed looks like 18 (grid gives 19); misprint? or blurred 9",
+    "class": "other: '1', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D19"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D19",
+    "reading": 1,
+    "where": "D19",
+    "wrote": "Wood of the agalloch",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "printed number may read 18",
+    "why": "number printed looks like 18 (grid gives 19); misprint? or blurred 9"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 1,
+    "where": "A26",
+    "wrote": "Not you,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Not you.",
+    "why": "trailing mark blurred: comma or period"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 1,
+    "where": "D8",
+    "wrote": "Hideous",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Hideons",
+    "why": "worn type: u reads like n; last letter smudged"
+   },
+   {
+    "value": "clue:D34",
+    "reading": 1,
+    "where": "D34",
+    "wrote": "Relating to",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Reinting to",
+    "why": "worn type: a reads like n"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE--NO. 4",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "generic series heading with number; may belong in Feature"
+   },
+   {
+    "value": "clue:D18",
+    "reading": 2,
+    "where": "D18",
+    "wrote": "Wood of the agalloch",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "label D19",
+    "why": "misprint? printed number reads 18 but ALOE starts at square 19 (18 is SAWYERS across, no down slot)"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE--NO. 4",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "omit (generic series heading); title case",
+    "why": "only heading printed is the series heading with number, all caps"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D19",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:D45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D18",
+    "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D19",
+    "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c5": 1,
+   "r1c6": 2,
+   "r1c8": 3,
+   "r1c9": 4,
+   "r2c2": 5,
+   "r2c4": 6,
+   "r2c8": 7,
+   "r2c10": 8,
+   "r2c12": 9,
+   "r3c4": 10,
+   "r3c7": 11,
+   "r4c2": 12,
+   "r4c3": 13,
+   "r4c10": 14,
+   "r4c11": 15,
+   "r5c1": 16,
+   "r5c5": 17,
+   "r5c7": 18,
+   "r5c8": 19,
+   "r5c9": 20,
+   "r5c13": 21,
+   "r6c1": 22,
+   "r6c5": 23,
+   "r6c6": 24,
+   "r6c11": 25,
+   "r7c3": 26,
+   "r7c6": 27,
+   "r7c10": 28,
+   "r8c1": 29,
+   "r8c2": 30,
+   "r8c5": 31,
+   "r8c9": 32,
+   "r8c11": 33,
+   "r8c12": 34,
+   "r9c1": 35,
+   "r9c4": 36,
+   "r9c9": 37,
+   "r9c10": 38,
+   "r10c2": 39,
+   "r10c10": 40,
+   "r11c4": 41,
+   "r11c5": 42,
+   "r11c6": 43,
+   "r11c8": 44,
+   "r11c9": 45,
+   "r12c2": 46,
+   "r12c8": 47,
+   "r13c5": 48
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
+    "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
+   }
+  ],
+  "transcription": "sha256:6dc62bf0cdd3dc4b16b4b65aac89325d9357cd1e35bf1803427a2ec28123506b",
+  "inputs": {
+   "readings/1.xd": "sha256:56a132189d040036a000d741b55327e774a145988170d731ecf0477639114b7c",
+   "readings/1.doubts.tsv": "sha256:0f86a39b238ca28979b35d47bdede8357fe0b76cdd8f06e74a7c690f58daea18",
+   "readings/2.xd": "sha256:89d32b11a70b1230996090ac63d75c1083d7d44239385da8f5624b1332e8d203",
+   "readings/2.doubts.tsv": "sha256:a9a6df1fbaed070a9c1a973a8edf89623e5b83cb195a81ac75105d53e327b217",
+   "compare.json": "sha256:8c20d9928dc114336a057c7e973b404415a4b1719080b14179868b229fbd636f",
+   "trace.json": "sha256:fe9a246bbd14f08c6b151845b2b2e76847d8933690392fa8b0b6e04acf242c61",
+   "checks.json": "sha256:5b850f4adb2ca560c00c26b3869f17d7c6d01d9e3b7cf2909cc9b39acac0e314",
+   "calls.jsonl": "sha256:ec71d7e0bf1e6e74aef81a5e95da960b9b59b6b75560030cfc20ebe40ea23c8e",
+   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+  }
+ }
+}

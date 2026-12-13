@@ -1,0 +1,650 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-03-07",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-03-07",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:7d7b960b76632bba5a6117f3579678b0aefbd4cf81c0e7a898a54f9254df076f",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-03-07",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3137,
+    3947
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:26b24911e584255079c44abcc9731b22e0ff2000dffac5fb7daf3c3b984c606b"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:befe1a06eb142729fa8cb8f96073da8467853e590245318fc8c64b1efa3a17e5"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:46c54086b3c0cb16c2ae63dcd561a6346eb7fc6ff3af6b67ced8ac0141280ba2"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      906,
+      428,
+      1613,
+      1117
+     ],
+     "quad": [
+      [
+       910.5,
+       429.2
+      ],
+      [
+       1612.8,
+       428.3
+      ],
+      [
+       1611.2,
+       1116.6
+      ],
+      [
+       906.4,
+       1115.5
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      "##....###....##",
+      "#......#......#",
+      ".......#.......",
+      "...#.......#...",
+      "....#.....#....",
+      ".....#...#.....",
+      "#.....#.#.....#",
+      "###....#....###",
+      "#.....#.#.....#",
+      ".....#...#.....",
+      "....#.....#....",
+      "...#.......#...",
+      ".......#.......",
+      "#......#......#",
+      "##....###....##"
+     ],
+     "pitch": 44.7,
+     "from": "layout"
+    }
+   ],
+   "lines": 1352,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      107,
+      202,
+      884,
+      2783
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      11,
+      50
+     ],
+     "first": "TEN",
+     "n": 247
+    },
+    {
+     "id": "b2",
+     "box": [
+      134,
+      3041,
+      254,
+      3102
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This Brautifui",
+     "n": 4
+    },
+    {
+     "id": "b3",
+     "box": [
+      136,
+      3203,
+      831,
+      3437
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Co-Operate in",
+     "n": 12
+    },
+    {
+     "id": "b4",
+     "box": [
+      131,
+      3504,
+      833,
+      3822
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Colored Women; Earn Big Money!",
+     "n": 11
+    },
+    {
+     "id": "b5",
+     "box": [
+      415,
+      2646,
+      805,
+      2785
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The Safety Razór that",
+     "n": 4
+    },
+    {
+     "id": "b6",
+     "box": [
+      325,
+      2855,
+      820,
+      3113
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      23
+     ],
+     "first": "STYLE",
+     "n": 18
+    },
+    {
+     "id": "b7",
+     "box": [
+      243,
+      3044,
+      311,
+      3106
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Bobbed",
+     "n": 3
+    },
+    {
+     "id": "b8",
+     "box": [
+      418,
+      3163,
+      549,
+      3201
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JOIN THE",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      895,
+      271,
+      1640,
+      396
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CROSS WORD PUZZLE—NO. 8",
+     "n": 2
+    },
+    {
+     "id": "b10",
+     "box": [
+      892,
+      1131,
+      1255,
+      1886
+     ],
+     "clue_lines": 32,
+     "heading": "HORIZ",
+     "numbers": [
+      1,
+      9,
+      11,
+      14,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      36,
+      39,
+      40,
+      42,
+      44,
+      45,
+      47,
+      48,
+      49,
+      51,
+      52,
+      54,
+      56,
+      57,
+      59
+     ],
+     "first": "Horizontal.",
+     "n": 44
+    },
+    {
+     "id": "b11",
+     "box": [
+      861,
+      1927,
+      1252,
+      3850
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      94
+     ],
+     "first": "with about 300 others, among whom",
+     "n": 98
+    },
+    {
+     "id": "b12",
+     "box": [
+      1085,
+      579,
+      2025,
+      3622
+     ],
+     "clue_lines": 23,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      2,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      21,
+      25,
+      29,
+      33,
+      35,
+      37,
+      39,
+      40,
+      41,
+      43,
+      45,
+      46,
+      49,
+      50,
+      76
+     ],
+     "first": "N",
+     "n": 303
+    },
+    {
+     "id": "b13",
+     "box": [
+      1319,
+      2272,
+      1408,
+      2322
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MO",
+     "n": 2
+    },
+    {
+     "id": "b14",
+     "box": [
+      1253,
+      3503,
+      1619,
+      3822
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Love It",
+     "n": 9
+    },
+    {
+     "id": "b15",
+     "box": [
+      1443,
+      200,
+      2046,
+      562
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HE PITTSBURGH COURIER",
+     "n": 4
+    },
+    {
+     "id": "b16",
+     "box": [
+      1443,
+      1678,
+      1622,
+      1702
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "retribution (the-",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      1628,
+      3647,
+      2012,
+      3850
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "LOOK FOR THE BEST",
+     "n": 9
+    },
+    {
+     "id": "b18",
+     "box": [
+      2017,
+      237,
+      2803,
+      2831
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Newark, N. J.",
+     "n": 342
+    },
+    {
+     "id": "b19",
+     "box": [
+      2074,
+      2907,
+      3072,
+      3460
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ThePrideofNewarkLodge,No.93.I.B.P.O.E.ofW.",
+     "n": 6
+    },
+    {
+     "id": "b20",
+     "box": [
+      2070,
+      3440,
+      3076,
+      3822
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TWO HALLS",
+     "n": 7
+    },
+    {
+     "id": "b21",
+     "box": [
+      2415,
+      2147,
+      2777,
+      2791
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      452
+     ],
+     "first": "THE NEGERIA",
+     "n": 28
+    },
+    {
+     "id": "b22",
+     "box": [
+      2672,
+      164,
+      3040,
+      566
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SATURDAY, MARCH 7",
+     "n": 22
+    },
+    {
+     "id": "b23",
+     "box": [
+      2806,
+      579,
+      3029,
+      1351
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "STAUNTO",
+     "n": 46
+    },
+    {
+     "id": "b24",
+     "box": [
+      2802,
+      1368,
+      3054,
+      1822
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Our Advertisen",
+     "n": 11
+    },
+    {
+     "id": "b25",
+     "box": [
+      2794,
+      2348,
+      3062,
+      2817
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mrs. C. Gates,",
+     "n": 23
+    },
+    {
+     "id": "b26",
+     "box": [
+      3098,
+      186,
+      3136,
+      223
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RD",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      3097,
+      327,
+      3136,
+      514
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ti",
+     "n": 6
+    },
+    {
+     "id": "b28",
+     "box": [
+      3099,
+      784,
+      3136,
+      1169
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "EL",
+     "n": 14
+    },
+    {
+     "id": "b29",
+     "box": [
+      3106,
+      1418,
+      3136,
+      1572
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ne",
+     "n": 5
+    },
+    {
+     "id": "b30",
+     "box": [
+      3111,
+      1973,
+      3136,
+      2253
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "sie",
+     "n": 15
+    },
+    {
+     "id": "b31",
+     "box": [
+      3107,
+      2712,
+      3136,
+      2886
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "0",
+     "n": 4
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Answer to Puzzle",
+     "line": "Answer to Puzzle No. 7",
+     "box": [
+      1255,
+      1922,
+      1637,
+      1981
+     ],
+     "folios": [],
+     "leaves": []
+    },
+    {
+     "kind": "answers-elsewhere",
+     "quote": "Solution will appear in next issue",
+     "line": "Solution will appear in next issue.",
+     "box": [
+      1085,
+      1882,
+      1442,
+      1909
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 2,
+  "duplicates": 0
+ }
+}

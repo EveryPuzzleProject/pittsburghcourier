@@ -1,0 +1,63 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-06-20",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:8adac42bdec917f2dd2adb4377e52f19f1c2367a520a3d20f2eb621e1bc54013",
+  "map.json": "sha256:94cab652f6938e138e08aae43b1db3fb0f996d5f6636b35681d4aef0873f28f1"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1925-06-20",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "The Scarecrow Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "7x8",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 6 of the grid's 18 clue numbers start OCR lines in the areas named (33%, at least 40%); 6 of the 6 numbers read are start squares of the grid (100%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Children's picture crossword shaped like a scarecrow, on the comics page; clues headed 'Across' (b14) and 'Up and Down' (b24). The grid box covers the letter squares; the black 'legs' below it hold no letters. No solved picture of last week's puzzle is visible on this page.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

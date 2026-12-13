@@ -1,0 +1,87 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-06-20",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:22Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 452065,
+ "seconds": 22.3,
+ "usage": {
+  "input": 12,
+  "output": 1617,
+  "cache_read": 406129,
+  "cache_write": 44307
+ },
+ "dollars": 0.3351,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae3d9db19a721792e.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:8adac42bdec917f2dd2adb4377e52f19f1c2367a520a3d20f2eb621e1bc54013"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40568,
+   "source": "sha256:4360dff70f48c87091cd3f81ef4cca1feac8e76aa663d91c847ec3947909b467"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "The Scarecrow Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b14",
+      "b24"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Children's picture crossword shaped like a scarecrow, on the comics page; clues headed 'Across' (b14) and 'Up and Down' (b24). The grid box covers the letter squares; the black 'legs' below it hold no letters. No solved picture of last week's puzzle is visible on this page.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "6 of 19 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.333,
+     "share_valid": 1.0,
+     "says": "6 of the grid's 18 clue numbers start OCR lines in the areas named (33%, at least 40%); 6 of the 6 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One page, 'Comics for the Kiddies'; other puzzles on the page (dot-to-dot, number code, hidden pictures) have no letter grids.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

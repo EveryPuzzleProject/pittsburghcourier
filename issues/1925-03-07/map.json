@@ -1,0 +1,99 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-03-07",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:19Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 293682,
+ "seconds": 15.2,
+ "usage": {
+  "input": 8,
+  "output": 1109,
+  "cache_read": 250027,
+  "cache_write": 42538
+ },
+ "dollars": 0.2849,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a03d02ef8585e67d9.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:2d5b3173c15d120f1a5f99119f84b9d0c436b0242515816e3e057371589c3506"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40537,
+   "source": "sha256:26b24911e584255079c44abcc9731b22e0ff2000dffac5fb7daf3c3b984c606b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "CROSS WORD PUZZLE—NO. 8",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b10",
+      "b12"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Solution will appear in next issue",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Horizontal clues in b10; Vertical clues are the left column of b12, a wide block that also takes in the neighbouring news column. Heading also says '(The Key to This Puzzle Will Appear Next Week)'. (c) Western Newspaper Union.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "55 of 347 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.797,
+     "share_valid": 0.979,
+     "says": "47 of the grid's 59 clue numbers start OCR lines in the areas named (80%, at least 40%); 47 of the 48 numbers read are start squares of the grid (98%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "'Answer to Puzzle No. 7', a filled 15x15 answer grid (key of last week's puzzle), printed below the No. 8 clues in the second column, about mid-page (inside b12's area); not in the grid list."
+  }
+ ],
+ "notes": "One crossword (No. 8) and the answer grid to No. 7 on page 10; the answer grid was not found by the grid finder.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

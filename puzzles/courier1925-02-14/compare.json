@@ -1,0 +1,65 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T20:12:30Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:1c343b7577745306ce3c11586bcecd44b07dfacf3d64854f18a8a6c6718e042d",
+  "readings/2.xd": "sha256:c4ab7324ebd0e2286e6a8646349ed477d1c01acb7ed3f2282f87394c6f64c0ab"
+ },
+ "counts": {
+  "values": 316,
+  "agreed": 314,
+  "differ": 2,
+  "agreement": 0.9937,
+  "by_kind": {
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 88,
+    "agreed": 88
+   },
+   "header": {
+    "values": 2,
+    "agreed": 0
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "CROSS WORD PUZZLE--NO. 5",
+    "2": null
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  },
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": null,
+    "2": "CROSS WORD PUZZLE--NO. 5"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  }
+ ]
+}

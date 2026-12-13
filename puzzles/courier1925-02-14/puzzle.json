@@ -1,0 +1,464 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "courier1925-02-14",
+ "publication": "courier",
+ "issue": "1925-02-14",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "CROSS WORD PUZZLE—NO. 5",
+ "pages": [
+  {
+   "source": "scan:pittsburgh-courier-1925-02-14",
+   "scan": "pittsburgh-courier-1925-02-14",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    804,
+    376,
+    1516,
+    1060
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:0a857090f4d4): its quad's bounding box, grid s0-L000-g1 15x15",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-02-14",
+   "scan": "pittsburgh-courier-1925-02-14",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    794,
+    1060,
+    1526,
+    1928
+   ],
+   "area_from": "OCR text blocks b20, b18 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b20",
+    "b18"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-02-21",
+   "scan": "pittsburgh-courier-1925-02-21",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    1179,
+    1694,
+    1525,
+    2024
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 1 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:8fba5d60866f34e09b31a0c26182c74ebf5a39ef866444c039c01db6877a3527",
+  "map_json": "sha256:07c4fa1d9f1fc91318c0b4daa64c3774ee10f25d5c91dd6e49eb33564bdf7476",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "(The Key to This Puzzle Will Appear Next Week)",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L000 (best 0.49)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-02-14/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:47:23Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L000 (best 0.49)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-02-21 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:12:16Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:12:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:12:30Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "314 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:12:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 8, page only 2; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:12:34Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:12:34Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:12:50Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:14:16Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:14:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Title: the readings differ (a header one reader did not write: which line is which header is a person's call)",
+   "header:Feature: the readings differ (a header one reader did not write: which line is which header is a person's call)",
+   "no box on the page for 2 clue(s): D2, D75"
+  ],
+  "solved_not_read": [
+   "clue:A34"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Feature"
+  ],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE--NO. 5",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Feature: Cross Word Puzzle (no title of its own)",
+    "why": "generic numbered series heading; may be a feature name rather than a title"
+   },
+   {
+    "value": "cell:r12c15",
+    "reading": 1,
+    "where": "cell r12c15",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Q",
+    "why": "key letter blotted; G/Q shape (DAG)"
+   },
+   {
+    "value": "cell:r11c4",
+    "reading": 1,
+    "where": "cell r11c4",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "key letter smudged/broken (GNOME)"
+   },
+   {
+    "value": "cell:r13c2",
+    "reading": 1,
+    "where": "cell r13c2",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter faint and smudged (PIED)"
+   },
+   {
+    "value": "cell:r5c8",
+    "reading": 1,
+    "where": "cell r5c8",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "ink blot over left of key square (MERIT)"
+   },
+   {
+    "value": "cell:r10c7",
+    "reading": 1,
+    "where": "cell r10c7",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter faint (ION)"
+   },
+   {
+    "value": "clue:D55",
+    "reading": 1,
+    "where": "D55",
+    "wrote": "American political and deistical writer (1737-1809)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "poNtical",
+    "why": "letters \"li\" in political damaged in print"
+   },
+   {
+    "value": "clue:D9",
+    "reading": 1,
+    "where": "D9",
+    "wrote": "Note of musical scale",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last letter of scale cut/damaged"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "CROSS WORD PUZZLE--NO. 5",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Title: CROSS WORD PUZZLE--NO. 5",
+    "why": "series heading with number, no title of its own; unsure whether Feature or Title"
+   },
+   {
+    "value": "cell:r11c4",
+    "reading": 2,
+    "where": "cell r11c4",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "6",
+    "why": "broken letter in key, looks like a 6"
+   },
+   {
+    "value": "cell:r12c15",
+    "reading": 2,
+    "where": "cell r12c15",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Q",
+    "why": "blotted letter in key"
+   },
+   {
+    "value": "cell:r13c2",
+    "reading": 2,
+    "where": "cell r13c2",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged letter in key"
+   },
+   {
+    "value": "cell:r9c14",
+    "reading": 2,
+    "where": "cell r9c14",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "smudged letter in key"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 2,
+    "where": "A34",
+    "wrote": "Official decree",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Ofcial decree",
+    "why": "\"ffi\" blotted to a black mass"
+   },
+   {
+    "value": "clue:D55",
+    "reading": 2,
+    "where": "D55",
+    "wrote": "American political and deistical writer (1737-1809)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "poNtical",
+    "why": "\"li\" printed broken, looks like N"
+   },
+   {
+    "value": "clue:D9",
+    "reading": 2,
+    "where": "D9",
+    "wrote": "Note of musical scale",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "final e cut off / faint at column edge"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+   },
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D75",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c3": 15,
+   "r2c9": 16,
+   "r2c11": 17,
+   "r3c1": 18,
+   "r3c2": 19,
+   "r3c5": 20,
+   "r3c10": 21,
+   "r3c12": 22,
+   "r4c1": 23,
+   "r4c3": 24,
+   "r4c5": 25,
+   "r4c9": 26,
+   "r4c11": 27,
+   "r4c13": 28,
+   "r5c1": 29,
+   "r5c4": 30,
+   "r5c8": 31,
+   "r5c12": 32,
+   "r5c14": 33,
+   "r6c1": 34,
+   "r6c7": 35,
+   "r6c11": 36,
+   "r6c13": 37,
+   "r7c1": 38,
+   "r7c6": 39,
+   "r7c10": 40,
+   "r7c14": 41,
+   "r8c2": 42,
+   "r8c5": 43,
+   "r8c9": 44,
+   "r8c13": 45,
+   "r9c1": 46,
+   "r9c4": 47,
+   "r9c8": 48,
+   "r9c12": 49,
+   "r9c15": 50,
+   "r10c3": 51,
+   "r10c7": 52,
+   "r10c11": 53,
+   "r11c1": 54,
+   "r11c2": 55,
+   "r11c4": 56,
+   "r11c6": 57,
+   "r11c10": 58,
+   "r11c12": 59,
+   "r12c1": 60,
+   "r12c3": 61,
+   "r12c5": 62,
+   "r12c9": 63,
+   "r12c11": 64,
+   "r12c13": 65,
+   "r13c1": 66,
+   "r13c4": 67,
+   "r13c6": 68,
+   "r13c8": 69,
+   "r13c14": 70,
+   "r14c1": 71,
+   "r14c5": 72,
+   "r14c7": 73,
+   "r14c12": 74,
+   "r14c13": 75,
+   "r15c1": 76,
+   "r15c8": 77
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
+    "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
+   }
+  ],
+  "transcription": "sha256:2acfc3c5c7c3bbcec31231ecfe00220d3d3399178b9ad130e9b2621fc44937d6",
+  "inputs": {
+   "readings/1.xd": "sha256:1c343b7577745306ce3c11586bcecd44b07dfacf3d64854f18a8a6c6718e042d",
+   "readings/1.doubts.tsv": "sha256:c10b6cf5ad167427b3894380f9fa81df8c6dcc8e74bc832ca30dd4a3d0373fb9",
+   "readings/2.xd": "sha256:c4ab7324ebd0e2286e6a8646349ed477d1c01acb7ed3f2282f87394c6f64c0ab",
+   "readings/2.doubts.tsv": "sha256:8f8b051ccd4995d4e367fdfd3184d881d557c9ee5c4f24dab529c495a4174ab5",
+   "compare.json": "sha256:6c76730ac17550bfe327daa45e2b5db397746de1411df89928fd2ed8071e569f",
+   "trace.json": "sha256:28ca689534a2042a8573ff876827a0eeee6ed3d44a11b7d77d36f78d278ead44",
+   "checks.json": "sha256:536340b36cecb86ad5f856f2dbe12441492c0f781090f266f1fd6c148e767b4e",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+  }
+ }
+}

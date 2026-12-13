@@ -1,0 +1,1655 @@
+{
+ "format": "run-results/1",
+ "publication": "courier",
+ "made": "2026-12-13T20:14:29Z",
+ "tool": "blitz 0.1.0",
+ "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
+ "batches": [
+  {
+   "batch": "courier-1925-27",
+   "puzzles": 15,
+   "missing": [],
+   "began": "2026-12-13",
+   "issues": [
+    {
+     "issue": "1925-01-17",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 291341,
+     "map_seconds": 12.9,
+     "map_dollars": 0.2763,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-01-24",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 295091,
+     "map_seconds": 20.8,
+     "map_dollars": 0.301,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-02-07",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 294085,
+     "map_seconds": 16.1,
+     "map_dollars": 0.2866,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-02-14",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 293996,
+     "map_seconds": 13.1,
+     "map_dollars": 0.2844,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-02-21",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 295294,
+     "map_seconds": 15.7,
+     "map_dollars": 0.2923,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-02-28",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 294130,
+     "map_seconds": 15.0,
+     "map_dollars": 0.2876,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-03-07",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 293682,
+     "map_seconds": 15.2,
+     "map_dollars": 0.2849,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-03-14",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 294366,
+     "map_seconds": 16.9,
+     "map_dollars": 0.2917,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-04-04",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 293906,
+     "map_seconds": 12.7,
+     "map_dollars": 0.281,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-04-11",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 537947,
+     "map_seconds": 24.8,
+     "map_dollars": 0.3747,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-04-18",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 295377,
+     "map_seconds": 16.1,
+     "map_dollars": 0.2877,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-04-25",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 528572,
+     "map_seconds": 25.6,
+     "map_dollars": 0.35,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-06-20",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 452065,
+     "map_seconds": 22.3,
+     "map_dollars": 0.3351,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-07-11",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 451082,
+     "map_seconds": 24.1,
+     "map_dollars": 0.3343,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1927-11-05",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 292130,
+     "map_seconds": 13.5,
+     "map_dollars": 0.28,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    }
+   ],
+   "printed": {
+    "issues": 15,
+    "printed": 15,
+    "in_scope": 15,
+    "out": 0
+   },
+   "states": {
+    "counted": 4,
+    "located": 0,
+    "read": 0,
+    "settled": 0,
+    "shipped": 1,
+    "waiting": 4,
+    "held": 6,
+    "out": 0
+   },
+   "shipped_by_grade": {
+    "clean": 1
+   },
+   "held_by_reason": {
+    "pages (solution)": 4,
+    "shape": 2
+   },
+   "reopened": [],
+   "accuracy": {
+    "audited_values": 0,
+    "wrong": 0,
+    "puzzles": 0,
+    "says": "no audit yet"
+   },
+   "cost": {
+    "model": {
+     "tokens": 16421579,
+     "seconds": 1275.8,
+     "readings": 14,
+     "adjudicator_tokens": 279680,
+     "dollars": 10.03,
+     "measured": 15,
+     "hours": 0.35,
+     "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
+    },
+    "harvest_map": {
+     "tokens": 5203064,
+     "seconds": 264.8,
+     "hours": 0.07,
+     "dollars": 4.55,
+     "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
+    },
+    "operating": {
+     "tokens": 0,
+     "hours": 0.02,
+     "owner_messages": 0,
+     "rows": [
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "courier 1925-01-17 1925-01-24 1925-02-07 1925-02-14 1925-02-21 1925-02-28 1925-03-07 1925-03-14 1925-04-04 1925-04-11 1925-04-18 1925-04-25 1925-06-20 1925-07-11 1927-11-05: blitz drive, stages harvest, map, pair, batch",
+       "tokens": "0",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 15 map the session ran as subagents ($4.52 from their transcripts, counted in their records, not here); wall clock 0.4 min; 0 exception(s); summary courier-1925-27-20261213T144738.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "courier 1925-01-17 1925-01-24 1925-02-07 1925-02-14 1925-02-21 1925-02-28 1925-03-07 1925-03-14 1925-04-04 1925-04-11 1925-04-18 1925-04-25 1925-06-20 1925-07-11 1927-11-05: blitz drive, stages harvest, map, pair, batch",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 1 map the session ran as subagents ($0.37 from their transcripts, counted in their records, not here); wall clock 0.2 min; 0 exception(s); summary courier-1925-27-20261213T145514.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "courier 1925-01-17 1925-01-24 1925-02-07 1925-02-14 1925-02-21 1925-02-28 1925-03-07 1925-03-14 1925-04-04 1925-04-11 1925-04-18 1925-04-25 1925-06-20 1925-07-11 1927-11-05: blitz drive, stages read, settle, adjudicate",
+       "tokens": "0",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 14 read the session ran as subagents ($9.78 from their transcripts, counted in their records, not here); wall clock 0.6 min; 0 exception(s); summary courier-1925-27-20261213T151250.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "courier 1925-01-17 1925-01-24 1925-02-07 1925-02-14 1925-02-21 1925-02-28 1925-03-07 1925-03-14 1925-04-04 1925-04-11 1925-04-18 1925-04-25 1925-06-20 1925-07-11 1927-11-05: blitz drive, stages settle, adjudicate, results",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 1 adjudicate the session ran as subagents ($0.25 from their transcripts, counted in their records, not here); wall clock 0.0 min; 0 exception(s); summary courier-1925-27-20261213T151329.json"
+      }
+     ],
+     "dollars": 0.0,
+     "from": "batches/courier-1925-27.cost.tsv"
+    },
+    "development": {
+     "tokens": 0,
+     "hours": 0,
+     "owner_messages": 0,
+     "dollars": 0,
+     "rows": [],
+     "from": "no development rows"
+    },
+    "tokens": 21624643,
+    "hours": 0.45,
+    "owner_messages": 0,
+    "dollars": 14.58,
+    "measured": {
+     "tasks": 30,
+     "measured": 30,
+     "unmeasured_attempts": 0,
+     "floor": false,
+     "says": "dollars measured for all 30 model tasks (from each task's own usage)"
+    },
+    "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
+    "per_shipped": {
+     "tokens": 21624643.0,
+     "hours": 0.45,
+     "owner_messages": 0.0,
+     "dollars": 14.58
+    }
+   },
+   "boxes": {
+    "puzzles": 7,
+    "values": {
+     "clues": {
+      "tight": 358,
+      "loose": 70,
+      "page": 5
+     },
+     "headers": {
+      "tight": 5,
+      "loose": 2,
+      "page": 1
+     }
+    },
+    "tight": 363,
+    "of": 441,
+    "share": 0.8231,
+    "squares": {
+     "grid": {
+      "tight": 6,
+      "loose": 1
+     },
+     "solution": {
+      "tight": 3,
+      "loose": 4
+     }
+    },
+    "difficulty": {
+     "tight": 0,
+     "loose": 0,
+     "page": 0,
+     "not traced": 0
+    },
+    "from": "each puzzle's trace.json counts (clue lines and headers) and its squares; Difficulty from the value itself, for each transcription that has one"
+   },
+   "waits": [
+    {
+     "pid": "courier1925-01-24",
+     "title": "CROSS WORD PUZZLE—NO. 2",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
+     "link": "/review/puzzle/?p=courier1925-01-24",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-01-24",
+      "leaf": 0,
+      "area": [
+       694,
+       522,
+       1404,
+       1208
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:59013425ff2b): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "courier1925-02-07",
+     "title": "CROSS WORD PUZZLE--NO. 4",
+     "value": "clue:D19",
+     "why": "the readings differ (the text's box is loose)",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1279,
+       560,
+       1994,
+       1257
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:11bcb64c6b82): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-07&v=clue:D19",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "courier1925-02-07",
+     "title": "CROSS WORD PUZZLE--NO. 4",
+     "value": "clue:D45",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1279,
+       560,
+       1994,
+       1257
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:11bcb64c6b82): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-07&v=clue:D45",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "courier1925-02-07",
+     "title": "CROSS WORD PUZZLE--NO. 4",
+     "value": "clue:D18",
+     "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1279,
+       560,
+       1994,
+       1257
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:11bcb64c6b82): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-07&v=clue:D18",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "courier1925-02-07",
+     "title": "CROSS WORD PUZZLE--NO. 4",
+     "value": "clue:D19",
+     "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1279,
+       560,
+       1994,
+       1257
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:11bcb64c6b82): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-07&v=clue:D19",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "courier1925-02-07",
+     "title": "CROSS WORD PUZZLE--NO. 4",
+     "value": "",
+     "why": "check labels-match: 53 clues for 52 slots; no slot for D18",
+     "link": "/review/puzzle/?p=courier1925-02-07",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1279,
+       560,
+       1994,
+       1257
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:11bcb64c6b82): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
+    },
+    {
+     "pid": "courier1925-02-07",
+     "title": "CROSS WORD PUZZLE--NO. 4",
+     "value": "",
+     "why": "check no-text-twice: text twice: “Wood of the agalloch” (not every reading has it in the same slots)",
+     "link": "/review/puzzle/?p=courier1925-02-07",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1279,
+       560,
+       1994,
+       1257
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:11bcb64c6b82): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
+    },
+    {
+     "pid": "courier1925-02-14",
+     "title": "CROSS WORD PUZZLE--NO. 5",
+     "value": "header:Title",
+     "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-14",
+      "leaf": 0,
+      "area": [
+       804,
+       376,
+       1516,
+       1060
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:0a857090f4d4): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-14&v=header:Title",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "courier1925-02-14",
+     "title": "CROSS WORD PUZZLE--NO. 5",
+     "value": "header:Feature",
+     "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-14",
+      "leaf": 0,
+      "area": [
+       804,
+       376,
+       1516,
+       1060
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:0a857090f4d4): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-14&v=header:Feature",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "courier1925-02-14",
+     "title": "CROSS WORD PUZZLE--NO. 5",
+     "value": "clue:D2",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-14",
+      "leaf": 0,
+      "area": [
+       804,
+       376,
+       1516,
+       1060
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:0a857090f4d4): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-14&v=clue:D2",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "courier1925-02-14",
+     "title": "CROSS WORD PUZZLE--NO. 5",
+     "value": "clue:D75",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-14",
+      "leaf": 0,
+      "area": [
+       804,
+       376,
+       1516,
+       1060
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:0a857090f4d4): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-14&v=clue:D75",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "courier1925-02-21",
+     "title": "CROSS WORD PUZZLE--NO. 6",
+     "value": "",
+     "why": "held: shape: reading 1: printed number 38 sits on r10c4, which starts no slot (1-letter down run); standard numbering gives 38-41 for the printed 39-42; no 38 clue printed; reading 2: grid prints a number 38 in r10c4, which starts no word and has no clue; usual numbering would give 38-41 where 39-42 are printed",
+     "link": "/review/puzzle/?p=courier1925-02-21",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-21",
+      "leaf": 0,
+      "area": [
+       786,
+       423,
+       1500,
+       1112
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:21482679bede): its quad's bounding box, grid s0-L000-g2 11x11"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "courier1925-02-28",
+     "title": "CROSS WORD PUZZLE--NO. 7",
+     "value": "clue:D3",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-28",
+      "leaf": 0,
+      "area": [
+       844,
+       338,
+       1553,
+       1029
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:859618332c0f): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=courier1925-02-28&v=clue:D3",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "courier1925-03-07",
+     "title": "CROSS WORD PUZZLE--NO. 8",
+     "value": "clue:D53",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-03-07",
+      "leaf": 0,
+      "area": [
+       906,
+       428,
+       1613,
+       1117
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:46c54086b3c0): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=courier1925-03-07&v=clue:D53",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "courier1925-03-14",
+     "title": "CROSS WORD PUZZLE—NO. 9",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
+     "link": "/review/puzzle/?p=courier1925-03-14",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-03-14",
+      "leaf": 0,
+      "area": [
+       789,
+       423,
+       1499,
+       1115
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:4ced73d5f749): its quad's bounding box, grid s0-L000-g2 9x9"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "courier1925-04-04",
+     "title": "Village Church",
+     "value": "",
+     "why": "held: shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
+     "link": "/review/puzzle/?p=courier1925-04-04",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-04",
+      "leaf": 0,
+      "area": [
+       227,
+       2228,
+       777,
+       2525
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:46a8b2091da5): its quad's bounding box, grid s0-L000-g1 8x13"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "courier1925-04-11",
+     "title": "The Grizzly-Bear Cross-Word Puzzle",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 6 of the grid's 13 clue numbers start OCR lines in the areas named (46%, at least 40%); 6 of the 10 numbers read are start squares of the grid (60%, at least 90%)",
+     "link": "/review/count/?pub=courier&issue=1925-04-11&page=s0-L000",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-11",
+      "leaf": 0,
+      "area": [
+       172,
+       2914,
+       566,
+       3224
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:936b4ba3f7f0): its quad's bounding box, grid s0-L000-g1 8x10"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "courier1925-04-18",
+     "title": "Peter Rabbit Cross Word Puzzle",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 8 of the grid's 28 clue numbers start OCR lines in the areas named (29%, at least 40%); 8 of the 8 numbers read are start squares of the grid (100%, at least 90%)",
+     "link": "/review/count/?pub=courier&issue=1925-04-18&page=s0-L000",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-18",
+      "leaf": 0,
+      "area": [
+       245,
+       2742,
+       631,
+       3155
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1814375bacd4): its quad's bounding box, grid s0-L000-g1 11x9"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "courier1925-04-25",
+     "title": "The Apple Tree Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
+     "link": "/review/puzzle/?p=courier1925-04-25",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-25",
+      "leaf": 0,
+      "area": [
+       1781,
+       3141,
+       2036,
+       3548
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:247218445df7): its quad's bounding box, grid s0-L000-g1 10x6"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "courier1925-06-20",
+     "title": "The Scarecrow Cross-Word Puzzle",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 6 of the grid's 18 clue numbers start OCR lines in the areas named (33%, at least 40%); 6 of the 6 numbers read are start squares of the grid (100%, at least 90%)",
+     "link": "/review/count/?pub=courier&issue=1925-06-20&page=s0-L000",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-06-20",
+      "leaf": 0,
+      "area": [
+       1061,
+       2797,
+       1420,
+       3070
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1c234a26f193): its quad's bounding box, grid s0-L000-g1 7x8"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "courier1925-07-11",
+     "title": "THE PIRATE SHIP CROSS-WORD PUZZLE",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
+     "link": "/review/puzzle/?p=courier1925-07-11",
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-07-11",
+      "leaf": 0,
+      "area": [
+       1095,
+       3121,
+       1416,
+       3506
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:14436de69b5b): its quad's bounding box, grid s0-L000-g1 10x8"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "courier1927-11-05",
+     "title": "Red, White and Blue",
+     "value": "",
+     "why": "counted, not located: clues-text: 2 of 29 OCR lines start with a clue number",
+     "link": "/review/count/?pub=courier&issue=1927-11-05&page=s0-L000",
+     "thumb": {
+      "scan": "pittsburgh-courier-1927-11-05",
+      "leaf": 0,
+      "area": [
+       170,
+       2669,
+       738,
+       3352
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:36cb87590c0f): its quad's bounding box, grid s0-L000-g1 13x10"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "courier1927-11-05",
+     "title": "Red, White and Blue",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 2 of the grid's 42 clue numbers start OCR lines in the areas named (5%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)",
+     "link": "/review/count/?pub=courier&issue=1927-11-05&page=s0-L000",
+     "thumb": {
+      "scan": "pittsburgh-courier-1927-11-05",
+      "leaf": 0,
+      "area": [
+       170,
+       2669,
+       738,
+       3352
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:36cb87590c0f): its quad's bounding box, grid s0-L000-g1 13x10"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    }
+   ],
+   "rows": [
+    {
+     "pid": "courier1925-01-17",
+     "issue": "1925-01-17",
+     "title": "CROSS WORD PUZZLE--NO. 1",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "courier1925-01-17",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3352384,
+      "seconds": 232.5,
+      "adjudicator_tokens": 0,
+      "dollars": 1.7444,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-01-17",
+      "leaf": 0,
+      "area": [
+       1856,
+       596,
+       2563,
+       1242
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b4d51fd065cb): its quad's bounding box, grid s0-L000-g1 14x15"
+     }
+    },
+    {
+     "pid": "courier1925-01-24",
+     "issue": "1925-01-24",
+     "title": "CROSS WORD PUZZLE—NO. 2",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-01-24",
+      "leaf": 0,
+      "area": [
+       694,
+       522,
+       1404,
+       1208
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:59013425ff2b): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "courier1925-02-07",
+     "issue": "1925-02-07",
+     "title": "CROSS WORD PUZZLE--NO. 4",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D19",
+       "why": "the readings differ (the text's box is loose)"
+      },
+      {
+       "value": "clue:D45",
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:D18",
+       "why": "reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+      },
+      {
+       "value": "clue:D19",
+       "why": "reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D19: the readings differ (the text's box is loose)",
+      "check labels-match: 53 clues for 52 slots; no slot for D18",
+      "check no-text-twice: text twice: “Wood of the agalloch” (not every reading has it in the same slots)",
+      "no box on the page for 1 clue(s): D45",
+      "clue:D18: reading 2 proposes 'Wood of the agalloch' be corrected to 'label D19' (a space removed, other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+      "clue:D19: reading 1 proposes 'Wood of the agalloch' be corrected to 'printed number may read 18' (other: '1', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2347681,
+      "seconds": 188.2,
+      "adjudicator_tokens": 279680,
+      "dollars": 1.581,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-07",
+      "leaf": 0,
+      "area": [
+       1279,
+       560,
+       1994,
+       1257
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:11bcb64c6b82): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "courier1925-02-14",
+     "issue": "1925-02-14",
+     "title": "CROSS WORD PUZZLE--NO. 5",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+      },
+      {
+       "value": "header:Feature",
+       "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+      },
+      {
+       "value": "clue:D2",
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:D75",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "header:Title: the readings differ (a header one reader did not write: which line is which header is a person's call)",
+      "header:Feature: the readings differ (a header one reader did not write: which line is which header is a person's call)",
+      "no box on the page for 2 clue(s): D2, D75"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2695545,
+      "seconds": 199.6,
+      "adjudicator_tokens": 0,
+      "dollars": 1.5427,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-14",
+      "leaf": 0,
+      "area": [
+       804,
+       376,
+       1516,
+       1060
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:0a857090f4d4): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "courier1925-02-21",
+     "issue": "1925-02-21",
+     "title": "CROSS WORD PUZZLE--NO. 6",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: printed number 38 sits on r10c4, which starts no slot (1-letter down run); standard numbering gives 38-41 for the printed 39-42; no 38 clue printed; reading 2: grid prints a number 38 in r10c4, which starts no word and has no clue; usual numbering would give 38-41 where 39-42 are printed"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2023117,
+      "seconds": 146.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.2329,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-21",
+      "leaf": 0,
+      "area": [
+       786,
+       423,
+       1500,
+       1112
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:21482679bede): its quad's bounding box, grid s0-L000-g2 11x11"
+     }
+    },
+    {
+     "pid": "courier1925-02-28",
+     "issue": "1925-02-28",
+     "title": "CROSS WORD PUZZLE--NO. 7",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D3",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "no box on the page for 1 clue(s): D3"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1893444,
+      "seconds": 141.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.2439,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-02-28",
+      "leaf": 0,
+      "area": [
+       844,
+       338,
+       1553,
+       1029
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:859618332c0f): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "courier1925-03-07",
+     "issue": "1925-03-07",
+     "title": "CROSS WORD PUZZLE--NO. 8",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D53",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "no box on the page for 1 clue(s): D53"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2058989,
+      "seconds": 168.0,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3359,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-03-07",
+      "leaf": 0,
+      "area": [
+       906,
+       428,
+       1613,
+       1117
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:46c54086b3c0): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "courier1925-03-14",
+     "issue": "1925-03-14",
+     "title": "CROSS WORD PUZZLE—NO. 9",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-03-14",
+      "leaf": 0,
+      "area": [
+       789,
+       423,
+       1499,
+       1115
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:4ced73d5f749): its quad's bounding box, grid s0-L000-g2 9x9"
+     }
+    },
+    {
+     "pid": "courier1925-04-04",
+     "issue": "1925-04-04",
+     "title": "Village Church",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2050419,
+      "seconds": 200.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3475,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-04",
+      "leaf": 0,
+      "area": [
+       227,
+       2228,
+       777,
+       2525
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:46a8b2091da5): its quad's bounding box, grid s0-L000-g1 8x13"
+     }
+    },
+    {
+     "pid": "courier1925-04-11",
+     "issue": "1925-04-11",
+     "title": "The Grizzly-Bear Cross-Word Puzzle",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-11",
+      "leaf": 0,
+      "area": [
+       172,
+       2914,
+       566,
+       3224
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:936b4ba3f7f0): its quad's bounding box, grid s0-L000-g1 8x10"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 6 of the grid's 13 clue numbers start OCR lines in the areas named (46%, at least 40%); 6 of the 10 numbers read are start squares of the grid (60%, at least 90%)"
+      ],
+      "grid": "s0-L000-g1",
+      "page": "s0-L000",
+      "link": "/review/count/?pub=courier&issue=1925-04-11&page=s0-L000"
+     }
+    },
+    {
+     "pid": "courier1925-04-18",
+     "issue": "1925-04-18",
+     "title": "Peter Rabbit Cross Word Puzzle",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-18",
+      "leaf": 0,
+      "area": [
+       245,
+       2742,
+       631,
+       3155
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1814375bacd4): its quad's bounding box, grid s0-L000-g1 11x9"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 8 of the grid's 28 clue numbers start OCR lines in the areas named (29%, at least 40%); 8 of the 8 numbers read are start squares of the grid (100%, at least 90%)"
+      ],
+      "grid": "s0-L000-g1",
+      "page": "s0-L000",
+      "link": "/review/count/?pub=courier&issue=1925-04-18&page=s0-L000"
+     }
+    },
+    {
+     "pid": "courier1925-04-25",
+     "issue": "1925-04-25",
+     "title": "The Apple Tree Cross-Word Puzzle",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-04-25",
+      "leaf": 0,
+      "area": [
+       1781,
+       3141,
+       2036,
+       3548
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:247218445df7): its quad's bounding box, grid s0-L000-g1 10x6"
+     }
+    },
+    {
+     "pid": "courier1925-06-20",
+     "issue": "1925-06-20",
+     "title": "The Scarecrow Cross-Word Puzzle",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-06-20",
+      "leaf": 0,
+      "area": [
+       1061,
+       2797,
+       1420,
+       3070
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1c234a26f193): its quad's bounding box, grid s0-L000-g1 7x8"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 6 of the grid's 18 clue numbers start OCR lines in the areas named (33%, at least 40%); 6 of the 6 numbers read are start squares of the grid (100%, at least 90%)"
+      ],
+      "grid": "s0-L000-g1",
+      "page": "s0-L000",
+      "link": "/review/count/?pub=courier&issue=1925-06-20&page=s0-L000"
+     }
+    },
+    {
+     "pid": "courier1925-07-11",
+     "issue": "1925-07-11",
+     "title": "THE PIRATE SHIP CROSS-WORD PUZZLE",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1925-07-11",
+      "leaf": 0,
+      "area": [
+       1095,
+       3121,
+       1416,
+       3506
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:14436de69b5b): its quad's bounding box, grid s0-L000-g1 10x8"
+     }
+    },
+    {
+     "pid": "courier1927-11-05",
+     "issue": "1927-11-05",
+     "title": "Red, White and Blue",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "pittsburgh-courier-1927-11-05",
+      "leaf": 0,
+      "area": [
+       170,
+       2669,
+       738,
+       3352
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:36cb87590c0f): its quad's bounding box, grid s0-L000-g1 13x10"
+     },
+     "not_located": {
+      "doubts": [
+       "clues-text: 2 of 29 OCR lines start with a clue number",
+       "numbers-fit: 2 of the grid's 42 clue numbers start OCR lines in the areas named (5%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)"
+      ],
+      "grid": "s0-L000-g1",
+      "page": "s0-L000",
+      "link": "/review/count/?pub=courier&issue=1927-11-05&page=s0-L000"
+     }
+    }
+   ],
+   "line": "15 puzzles: 1 shipped (1 clean), 4 waiting, 6 held, $14.58 and 21,624,643 tokens per shipped puzzle",
+   "repeats_out": [],
+   "parts_out": [],
+   "audit": null,
+   "stop_rules": [
+    {
+     "rule": "any grid error in the audit",
+     "value": "no audit drawn",
+     "threshold": "0 grids wrong",
+     "met": null,
+     "on": "no audit sample"
+    },
+    {
+     "rule": "an error bound clearly worse than about 1 in 70 (clue lines and headers, scored as B section 2)",
+     "value": "no audit drawn",
+     "threshold": "the bound's low end above 1 in 70",
+     "met": null,
+     "on": "no audit sample"
+    },
+    {
+     "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
+     "value": "4 of 13 = 31%",
+     "threshold": "4 in 5 (80%)",
+     "met": true,
+     "on": "1 shipped + 3 waiting on at most 3 calls, of 15 counted less 2 held for shape; waiting on more than 3: courier1925-02-07"
+    },
+    {
+     "rule": "tight boxes under 90% of the clues",
+     "value": "82.3%",
+     "threshold": "90%",
+     "met": true,
+     "on": "363 tight of 441 clue lines and headers, as the traces recorded them"
+    },
+    {
+     "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
+     "value": "$14.58",
+     "threshold": "$15",
+     "met": false,
+     "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
+    },
+    {
+     "rule": "more than one owner message per five shipped puzzles",
+     "value": "0 for 1 shipped: 0.00 per five",
+     "threshold": "1 per five",
+     "met": false,
+     "on": "the operating rows' owner_messages"
+    }
+   ],
+   "unconfirmed": [],
+   "editions": {
+    "published": null,
+    "rows": {
+     "held": 1
+    },
+    "shipped_in": [
+     "courier-1925-27"
+    ],
+    "shipped_in_published": {
+     "courier-1925-27": null
+    }
+   }
+  }
+ ],
+ "over_time": [
+  {
+   "batch": "courier-1925-27",
+   "began": "2026-12-13",
+   "puzzles": 15,
+   "shipped": 1,
+   "waiting": 4,
+   "held": 6,
+   "tokens": 21624643,
+   "dollars": 14.58,
+   "dollars_per_shipped": 14.58,
+   "dollars_floor": false,
+   "owner_messages": 0,
+   "accuracy": "no audit yet"
+  }
+ ],
+ "whole": {
+  "puzzles": 15,
+  "states": {
+   "counted": 4,
+   "located": 0,
+   "read": 0,
+   "settled": 0,
+   "shipped": 1,
+   "waiting": 4,
+   "held": 6,
+   "out": 0
+  },
+  "shipped_by_grade": {
+   "clean": 1
+  },
+  "held_by_reason": {
+   "pages (solution)": 4,
+   "shape": 2
+  },
+  "reopened": [],
+  "accuracy": {
+   "audited_values": 0,
+   "wrong": 0,
+   "puzzles": 0,
+   "says": "no audit yet"
+  },
+  "line": "15 puzzles: 1 shipped (1 clean), 4 waiting, 6 held, $14.58 and 21,624,643 tokens per shipped puzzle",
+  "cost": {
+   "tokens": 21624643,
+   "hours": 0.43,
+   "dollars": 14.58,
+   "per_shipped": {
+    "tokens": 21624643.0,
+    "hours": 0.43,
+    "owner_messages": 0.0,
+    "dollars": 14.58
+   },
+   "measured": {
+    "tasks": 30,
+    "measured": 30,
+    "unmeasured_attempts": 0,
+    "floor": false,
+    "says": "dollars measured for all 30 model tasks (from each task's own usage)"
+   }
+  }
+ }
+}

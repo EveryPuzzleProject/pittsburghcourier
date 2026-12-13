@@ -1,0 +1,35 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1927-11-05",
+ "made": "2026-12-13T19:47:38Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "courier1927-11-05",
+   "title": "Red, White and Blue",
+   "size": "13x10",
+   "rule": [
+    "same issue"
+   ],
+   "window": [
+    "1927-11-05"
+   ],
+   "candidates": [],
+   "decision": "none"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "choose": 0,
+  "none": 1
+ },
+ "inputs": {
+  "1927-11-05/count.json": "sha256:4b701538a54b23845a85864378c25ecd25fcf77a528f9a324b7710b1ea56aaca",
+  "1927-11-05/pages.json": "sha256:3c3fd6f2974bc532c2e1fd0a10f15424b06daacd88ac5c3d0fcc8e47d9452886",
+  "rules/harvest.json": "sha256:582276ec795c7070187956347f6390620b53222e2284e80a59cb7433242b0e55",
+  "rules/pins.tsv": "none"
+ }
+}

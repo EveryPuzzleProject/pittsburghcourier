@@ -1,0 +1,102 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-04-11",
+ "publication": "courier",
+ "made": "2026-12-13T19:55:07Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 537947,
+ "seconds": 24.8,
+ "usage": {
+  "input": 14,
+  "output": 2084,
+  "cache_read": 488805,
+  "cache_write": 47044
+ },
+ "dollars": 0.3747,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0c90ffbff6df0f27.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:e65a2855ca59ece9649e056c329044720c9bd4a6ae1ff4faacf340cd9063157a"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40754,
+   "source": "sha256:0d08b9d7a809397d7e890e51634efe4791e7fb83f3f5885f9a3801a3affd0bb4"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "The Grizzly-Bear Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b6",
+      "b12"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Children's picture crossword on the comics page; clues headed Across (b6, last Across clue at top of b12) and Up and Down (b12). b12 also holds unrelated proverbs below the clues. The grid's squares seem to run a little past the finder box on the right (picture-shaped grid). Solved picture expected in the next issue.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "11 of 36 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.462,
+     "share_valid": 0.6,
+     "says": "6 of the grid's 13 clue numbers start OCR lines in the areas named (46%, at least 40%); 6 of the 10 numbers read are start squares of the grid (60%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Village Church Cross-Word Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Village Church Cross-Word Puzzle",
+    "title": "Village Church"
+   },
+   "notes": "Solved picture of the previous week's (1925-04-04) church puzzle; letters faint at this scan resolution.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One page: COURIER COMICS FOR THE KIDDIES, Pittsburgh Courier 1925-04-11, page eight. One new picture crossword plus last week's answer.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

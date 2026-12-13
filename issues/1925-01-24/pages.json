@@ -1,0 +1,732 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-01-24",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:48Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-01-24",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:f34bfb4d2ed20f3acc76cc0933e8450ed7570e1909b9707a196d127576e341df",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-01-24",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3057,
+    3940
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:4f3f5938a3f98fb2c73605f578cc3d9cbcfd3206c84afbd8c8f88dc19d4e0608"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:9ebd5fbe8b43b8e05f46423a77d3906cf3e04d1d570fe45a6ef4924214a51ad7"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:59013425ff2b0520d9c8babe2c448647f5cfaaeb6dc9d585868ed3276522d973"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:59013425ff2b0520d9c8babe2c448647f5cfaaeb6dc9d585868ed3276522d973"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      694,
+      522,
+      1404,
+      1208
+     ],
+     "quad": [
+      [
+       693.8,
+       524.7
+      ],
+      [
+       1398.5,
+       522.5
+      ],
+      [
+       1404.2,
+       1203.4
+      ],
+      [
+       699.9,
+       1207.6
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      ".......#.......",
+      ".#.....#.....#.",
+      "..#....##...#..",
+      "...#.......#...",
+      "....#.....#....",
+      ".....#...#.....",
+      "..#...#.#......",
+      "###....#....###",
+      "......#.#...#..",
+      ".....#...#.....",
+      "....#.....#....",
+      "...#.......#...",
+      "..#...##....#..",
+      ".#.....#.....#.",
+      ".......#......."
+     ],
+     "pitch": 44.6,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      283,
+      423,
+      648,
+      756
+     ],
+     "quad": [
+      [
+       282.6,
+       423.4
+      ],
+      [
+       647.9,
+       426.5
+      ],
+      [
+       648.2,
+       755.7
+      ],
+      [
+       283.6,
+       751.5
+      ]
+     ],
+     "rows": 14,
+     "cols": 15,
+     "filled": true,
+     "cells": [
+      "..#.........#..",
+      "...#.......#...",
+      "....#..#..#....",
+      "...#...#...#...",
+      ".#....#.#....#.",
+      "#....#...#....#",
+      "....#.....#....",
+      "...#.......#...",
+      "#...#.....#...#",
+      ".#...#...#...#.",
+      "...#..#.#..#...",
+      "....#..#..#....",
+      "...#...#...#...",
+      "..#.........#.."
+     ],
+     "pitch": 23.3,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 1014,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      0,
+      58,
+      920,
+      814
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "d",
+     "n": 15
+    },
+    {
+     "id": "b2",
+     "box": [
+      43,
+      146,
+      1829,
+      3810
+     ],
+     "clue_lines": 36,
+     "heading": null,
+     "numbers": [
+      1,
+      7,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      25,
+      26,
+      32,
+      33,
+      34,
+      38,
+      39,
+      40,
+      45,
+      47,
+      48,
+      50,
+      52,
+      53,
+      55,
+      56,
+      57,
+      60,
+      61,
+      64,
+      65,
+      67,
+      70,
+      80,
+      87,
+      110
+     ],
+     "first": "JRGH COURIER",
+     "n": 375
+    },
+    {
+     "id": "b3",
+     "box": [
+      130,
+      837,
+      271,
+      1013
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "p. C., Jan.",
+     "n": 7
+    },
+    {
+     "id": "b4",
+     "box": [
+      14,
+      1587,
+      260,
+      1677
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "You Buy Your Furniture",
+     "n": 3
+    },
+    {
+     "id": "b5",
+     "box": [
+      119,
+      1723,
+      189,
+      1745
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Credit",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      20,
+      1724,
+      71,
+      1747
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Cash",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      3,
+      1827,
+      264,
+      1877
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AYTON ROSE",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      274,
+      783,
+      663,
+      1774
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "mittee, introduced an identical bill",
+     "n": 48
+    },
+    {
+     "id": "b9",
+     "box": [
+      223,
+      1509,
+      254,
+      1524
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "l'a.",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      171,
+      1698,
+      233,
+      1716
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Money",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      173,
+      1829,
+      632,
+      1970
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FUNERAL DIRECTOR",
+     "n": 8
+    },
+    {
+     "id": "b12",
+     "box": [
+      671,
+      2309,
+      1296,
+      3816
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Continued From First Page.",
+     "n": 99
+    },
+    {
+     "id": "b13",
+     "box": [
+      921,
+      1223,
+      1420,
+      2103
+     ],
+     "clue_lines": 30,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      12,
+      16,
+      19,
+      21,
+      23,
+      24,
+      25,
+      27,
+      29,
+      31,
+      33,
+      36,
+      37,
+      40,
+      41,
+      43,
+      45,
+      46,
+      51,
+      53,
+      57,
+      61,
+      63
+     ],
+     "first": "(© by Western Newspaper Union.)",
+     "n": 50
+    },
+    {
+     "id": "b14",
+     "box": [
+      813,
+      1239,
+      929,
+      1267
+     ],
+     "clue_lines": 0,
+     "heading": "HORIZ",
+     "numbers": [],
+     "first": "Horizontal.",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1067,
+      2862,
+      1435,
+      2986
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "YOUNG BLOOD",
+     "n": 2
+    },
+    {
+     "id": "b16",
+     "box": [
+      1059,
+      3229,
+      1447,
+      3789
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "How I Keep Feeling Young and",
+     "n": 29
+    },
+    {
+     "id": "b17",
+     "box": [
+      1236,
+      2357,
+      1377,
+      2383
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "of startling",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      1298,
+      3682,
+      1399,
+      3722
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "postpaid",
+     "n": 3
+    },
+    {
+     "id": "b19",
+     "box": [
+      1685,
+      196,
+      1924,
+      317
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BILL",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      1992,
+      193,
+      2391,
+      315
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BEFORE",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1856,
+      363,
+      2942,
+      1228
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FRIEND'S",
+     "n": 20
+    },
+    {
+     "id": "b22",
+     "box": [
+      1825,
+      1216,
+      2213,
+      2534
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "10",
+     "n": 55
+    },
+    {
+     "id": "b23",
+     "box": [
+      1921,
+      2838,
+      2330,
+      3537
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "If You are\"Choosy\"",
+     "n": 17
+    },
+    {
+     "id": "b24",
+     "box": [
+      1870,
+      3674,
+      2889,
+      3745
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Black and White Cans 40¢-Big Green Cans25",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      2163,
+      1247,
+      2754,
+      1386
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "You must see these bedroom suites to appreciate",
+     "n": 8
+    },
+    {
+     "id": "b26",
+     "box": [
+      2211,
+      1455,
+      2595,
+      1987
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ducted by Dr O. L. Fraser, between",
+     "n": 23
+    },
+    {
+     "id": "b27",
+     "box": [
+      2451,
+      140,
+      2975,
+      316
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THREE",
+     "n": 2
+    },
+    {
+     "id": "b28",
+     "box": [
+      2600,
+      1655,
+      2988,
+      2510
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "About to Lose Farm,",
+     "n": 24
+    },
+    {
+     "id": "b29",
+     "box": [
+      2465,
+      2092,
+      2594,
+      2125
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "young",
+     "n": 2
+    },
+    {
+     "id": "b30",
+     "box": [
+      2523,
+      2468,
+      2596,
+      2530
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Friday",
+     "n": 4
+    },
+    {
+     "id": "b31",
+     "box": [
+      2352,
+      2711,
+      2868,
+      3123
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PRICE40CENTS",
+     "n": 5
+    },
+    {
+     "id": "b32",
+     "box": [
+      2406,
+      3175,
+      2844,
+      3627
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Makes the Hair Grow Long",
+     "n": 19
+    },
+    {
+     "id": "b33",
+     "box": [
+      2941,
+      1960,
+      2976,
+      1976
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "had",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Answer to Puzzle",
+     "line": "Answer to Puzzle No. 1",
+     "box": [
+      288,
+      345,
+      639,
+      398
+     ],
+     "folios": [],
+     "leaves": []
+    },
+    {
+     "kind": "answers-elsewhere",
+     "quote": "Solution will appenr in next issue",
+     "line": "Solution will appenr in next issue",
+     "box": [
+      1069,
+      2075,
+      1419,
+      2103
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 2,
+  "duplicates": 0
+ }
+}

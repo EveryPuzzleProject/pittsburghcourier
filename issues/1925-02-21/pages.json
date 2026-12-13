@@ -1,0 +1,868 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-02-21",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-02-21",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:76e5755db9c3491e64923a9ede36b629aa3450f7496e66e9b82e2bbef5ab7f7d",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-02-21",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3122,
+    3961
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:ca4fa6c994d519743a495a95c2cdbc84384738a6f2710a0029d0b1a888c79235"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:21482679bedec38e9bb85fb57e7509ccbe1cb23a8f7ac3fc2ea5eb8df7538c98"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:21482679bedec38e9bb85fb57e7509ccbe1cb23a8f7ac3fc2ea5eb8df7538c98"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      1179,
+      1694,
+      1525,
+      2024
+     ],
+     "quad": [
+      [
+       1181.6,
+       1695.0
+      ],
+      [
+       1524.9,
+       1694.1
+      ],
+      [
+       1524.9,
+       2024.0
+      ],
+      [
+       1178.6,
+       2023.0
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": true,
+     "cells": [
+      "#.......#......",
+      ".#.......#.....",
+      "..##......#....",
+      "...#...#...#...",
+      "....#.#.....#..",
+      ".....#...#...#.",
+      "....#...#......",
+      "#..#...#...#..#",
+      "......#...#.#..",
+      ".#...#...#.....",
+      "..#.....#.#....",
+      "...#...#...#...",
+      "....#......##..",
+      ".....#.......#.",
+      "......#.......#"
+     ],
+     "pitch": 22.1,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      786,
+      423,
+      1500,
+      1112
+     ],
+     "quad": [
+      [
+       786.4,
+       423.3
+      ],
+      [
+       1495.9,
+       424.7
+      ],
+      [
+       1499.8,
+       1110.1
+      ],
+      [
+       792.3,
+       1112.1
+      ]
+     ],
+     "rows": 11,
+     "cols": 11,
+     "filled": false,
+     "cells": [
+      "...#...#...",
+      ".....#.....",
+      "...#...#...",
+      "#.#.....#.#",
+      "....#......",
+      ".#..###..#.",
+      "......#....",
+      "#.#.....#.#",
+      "...#...#...",
+      ".....#.....",
+      "...#...#..."
+     ],
+     "pitch": 57.0,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 1332,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      32,
+      166,
+      781,
+      1610
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      2
+     ],
+     "first": "SATURDAY, FEBRUARY 21, 1925",
+     "n": 110
+    },
+    {
+     "id": "b2",
+     "box": [
+      0,
+      692,
+      39,
+      1013
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "g",
+     "n": 15
+    },
+    {
+     "id": "b3",
+     "box": [
+      0,
+      1070,
+      42,
+      1252
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      0
+     ],
+     "first": "the",
+     "n": 11
+    },
+    {
+     "id": "b4",
+     "box": [
+      0,
+      1318,
+      45,
+      1571
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "S",
+     "n": 4
+    },
+    {
+     "id": "b5",
+     "box": [
+      0,
+      1639,
+      51,
+      2336
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      23
+     ],
+     "first": "are",
+     "n": 25
+    },
+    {
+     "id": "b6",
+     "box": [
+      74,
+      1746,
+      762,
+      2913
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      21,
+      316
+     ],
+     "first": "Li your Hab",
+     "n": 56
+    },
+    {
+     "id": "b7",
+     "box": [
+      0,
+      2681,
+      56,
+      2946
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "y foin",
+     "n": 9
+    },
+    {
+     "id": "b8",
+     "box": [
+      110,
+      2993,
+      360,
+      3039
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"TRIED AND TRUE\"",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      0,
+      3022,
+      58,
+      3161
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "EAC",
+     "n": 2
+    },
+    {
+     "id": "b10",
+     "box": [
+      58,
+      3152,
+      730,
+      3851
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Auto",
+     "n": 24
+    },
+    {
+     "id": "b11",
+     "box": [
+      0,
+      3256,
+      24,
+      3284
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "2",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      391,
+      1871,
+      749,
+      2240
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      210
+     ],
+     "first": "FREE HOROSCOPE FREE",
+     "n": 18
+    },
+    {
+     "id": "b13",
+     "box": [
+      416,
+      2980,
+      1121,
+      3358
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "UP",
+     "n": 10
+    },
+    {
+     "id": "b14",
+     "box": [
+      438,
+      3411,
+      762,
+      3522
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FREE",
+     "n": 4
+    },
+    {
+     "id": "b15",
+     "box": [
+      662,
+      2828,
+      760,
+      2869
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "$6.50",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      811,
+      337,
+      1480,
+      394
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "(The Key to This Puzzle Will AppearNext Week)",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      780,
+      1128,
+      1040,
+      1563
+     ],
+     "clue_lines": 17,
+     "heading": "HORIZ",
+     "numbers": [
+      9,
+      11,
+      12,
+      14,
+      15,
+      17,
+      20,
+      22,
+      24,
+      28,
+      37,
+      40,
+      41,
+      42,
+      82,
+      85
+     ],
+     "first": "Horizontal.",
+     "n": 23
+    },
+    {
+     "id": "b18",
+     "box": [
+      982,
+      1147,
+      1512,
+      1619
+     ],
+     "clue_lines": 21,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      17,
+      18,
+      20,
+      21,
+      25,
+      26,
+      27,
+      29,
+      31,
+      32,
+      33,
+      35,
+      36
+     ],
+     "first": "1-Sack",
+     "n": 26
+    },
+    {
+     "id": "b19",
+     "box": [
+      765,
+      1637,
+      1152,
+      2931
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FT. SMITH, ARK.",
+     "n": 106
+    },
+    {
+     "id": "b20",
+     "box": [
+      794,
+      3506,
+      1105,
+      3721
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BEAUTY CLAY",
+     "n": 5
+    },
+    {
+     "id": "b21",
+     "box": [
+      827,
+      3796,
+      1077,
+      3826
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Supreme for the Complexion.",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      1290,
+      1130,
+      1381,
+      1160
+     ],
+     "clue_lines": 0,
+     "heading": "VERTI",
+     "numbers": [],
+     "first": "Vertical.",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      1238,
+      2043,
+      1258,
+      2056
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "2",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      1148,
+      2048,
+      1538,
+      3870
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "resides in",
+     "n": 203
+    },
+    {
+     "id": "b25",
+     "box": [
+      1115,
+      2514,
+      1145,
+      2528
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "the",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      1157,
+      2625,
+      1217,
+      2663
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Phila",
+     "n": 2
+    },
+    {
+     "id": "b27",
+     "box": [
+      1153,
+      3194,
+      1219,
+      3226
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Plam.",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      1436,
+      192,
+      2310,
+      3494
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "TSBURGH COURIER",
+     "n": 150
+    },
+    {
+     "id": "b29",
+     "box": [
+      1458,
+      279,
+      1516,
+      337
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "6",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      1530,
+      596,
+      1923,
+      2131
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JACKS",
+     "n": 87
+    },
+    {
+     "id": "b31",
+     "box": [
+      1439,
+      1176,
+      1458,
+      1217
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "5",
+     "n": 2
+    },
+    {
+     "id": "b32",
+     "box": [
+      1436,
+      1636,
+      1536,
+      1686
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "No.5",
+     "n": 1
+    },
+    {
+     "id": "b33",
+     "box": [
+      1553,
+      2178,
+      1911,
+      2777
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      243
+     ],
+     "first": "PROF. ARCHIBONG",
+     "n": 46
+    },
+    {
+     "id": "b34",
+     "box": [
+      1559,
+      3093,
+      1903,
+      3813
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Beau",
+     "n": 33
+    },
+    {
+     "id": "b35",
+     "box": [
+      1939,
+      3524,
+      2290,
+      3835
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "take",
+     "n": 11
+    },
+    {
+     "id": "b36",
+     "box": [
+      1652,
+      3807,
+      1807,
+      3834
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Write For Particalsce",
+     "n": 1
+    },
+    {
+     "id": "b37",
+     "box": [
+      2464,
+      252,
+      2634,
+      349
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OF",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      2437,
+      399,
+      2962,
+      519
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BY",
+     "n": 2
+    },
+    {
+     "id": "b39",
+     "box": [
+      2299,
+      589,
+      3052,
+      2603
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"Oh, God, to think that it would",
+     "n": 103
+    },
+    {
+     "id": "b40",
+     "box": [
+      2429,
+      2478,
+      2590,
+      2555
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SPECIAL PRICES",
+     "n": 3
+    },
+    {
+     "id": "b41",
+     "box": [
+      2318,
+      2678,
+      3051,
+      3837
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OKch",
+     "n": 116
+    },
+    {
+     "id": "b42",
+     "box": [
+      2636,
+      182,
+      3028,
+      424
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FIFTEEN",
+     "n": 2
+    },
+    {
+     "id": "b43",
+     "box": [
+      2684,
+      589,
+      3064,
+      1063
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "For a long time she lay tossing in",
+     "n": 16
+    },
+    {
+     "id": "b44",
+     "box": [
+      2710,
+      1391,
+      3065,
+      1911
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Old men report startling rejuvenatiom.",
+     "n": 27
+    },
+    {
+     "id": "b45",
+     "box": [
+      3001,
+      3793,
+      3040,
+      3815
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PA",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answers-elsewhere",
+     "quote": "Solution will appear in next issue",
+     "line": "Solution will appear in next issue.",
+     "box": [
+      982,
+      1597,
+      1339,
+      1619
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-04-25",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:21Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 528572,
+ "seconds": 25.6,
+ "usage": {
+  "input": 14,
+  "output": 1632,
+  "cache_read": 482782,
+  "cache_write": 44144
+ },
+ "dollars": 0.35,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4936be993847fb51.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:a43b80465ba1f294edde20eb3069c8cbeda537e8b4d5b01bf69a176fb54d9a64"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40547,
+   "source": "sha256:20101cf9d9ccfcdeb4386befda66d2c2ff7204c020cc5aa0127329a5415b94e2"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "The Apple Tree Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b25",
+      "b27"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Children's picture crossword shaped like a tree on 'COURIER COMICS FOR THE KIDDIES'; clues headed 'Across' (b25) and 'Up and Down' (b27). Grid box looks too narrow: squares of the tree's crown extend left and right beyond the red box (rows with 7, 10, 12, 13). Solution presumably as a solved picture next week; no pointer printed.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "11 of 18 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.588,
+     "share_valid": 1.0,
+     "says": "10 of the grid's 17 clue numbers start OCR lines in the areas named (59%, at least 40%); 10 of the 10 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Solved picture of last week's puzzle (Peter Rabbit, headed 'Cross Word Puzzle', b46) at lower right of the comics page, below the lumber text column, letters filled in: an answer grid the finder did not list."
+  }
+ ],
+ "notes": "One page, one puzzle plus last week's answer grid (not in the grid list).",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

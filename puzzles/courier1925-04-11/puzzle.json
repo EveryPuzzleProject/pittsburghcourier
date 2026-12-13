@@ -1,0 +1,101 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "courier1925-04-11",
+ "publication": "courier",
+ "issue": "1925-04-11",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 10,
+  "rows": 8
+ },
+ "title_printed": "The Grizzly-Bear Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:pittsburgh-courier-1925-04-11",
+   "scan": "pittsburgh-courier-1925-04-11",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    172,
+    2914,
+    566,
+    3224
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:936b4ba3f7f0): its quad's bounding box, grid s0-L000-g1 8x10",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-04-11",
+   "scan": "pittsburgh-courier-1925-04-11",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    114,
+    3246,
+    845,
+    3767
+   ],
+   "area_from": "OCR text blocks b6, b12 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b6",
+    "b12"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:e65a2855ca59ece9649e056c329044720c9bd4a6ae1ff4faacf340cd9063157a",
+  "map_json": "sha256:3a73fad3b5fa233e189a59e4f3399304c037d20423f7b3ec324b73813c67df81",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "numbers-fit: 6 of the grid's 13 clue numbers start OCR lines in the areas named (46%, at least 40%); 6 of the 10 numbers read are start squares of the grid (60%, at least 90%)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1925-04-11/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-13T19:47:23Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 6 of the grid's 13 clue numbers start OCR lines in the areas named (46%, at least 40%); 6 of the 10 numbers read are start squares of the grid (60%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T19:55:07Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 6 of the grid's 13 clue numbers start OCR lines in the areas named (46%, at least 40%); 6 of the 10 numbers read are start squares of the grid (60%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:55:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

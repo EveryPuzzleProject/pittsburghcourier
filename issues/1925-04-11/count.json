@@ -1,0 +1,86 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-04-11",
+ "publication": "courier",
+ "made": "2026-12-13T19:55:07Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:e65a2855ca59ece9649e056c329044720c9bd4a6ae1ff4faacf340cd9063157a",
+  "map.json": "sha256:3a73fad3b5fa233e189a59e4f3399304c037d20423f7b3ec324b73813c67df81"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1925-04-11",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "The Grizzly-Bear Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "8x10",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 6 of the grid's 13 clue numbers start OCR lines in the areas named (46%, at least 40%); 6 of the 10 numbers read are start squares of the grid (60%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Children's picture crossword on the comics page; clues headed Across (b6, last Across clue at top of b12) and Up and Down (b12). b12 also holds unrelated proverbs below the clues. The grid's squares seem to run a little past the finder box on the right (picture-shaped grid). Solved picture expected in the next issue.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g2",
+   "page": "s0-L000",
+   "scan": "pittsburgh-courier-1925-04-11",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    148,
+    3577,
+    412,
+    3723
+   ],
+   "rows": 8,
+   "cols": 13,
+   "filled": true,
+   "title": "Village Church Cross-Word Puzzle",
+   "answers": {
+    "quote": "Village Church Cross-Word Puzzle",
+    "title": "Village Church"
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

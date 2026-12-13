@@ -1,0 +1,108 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-14",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:17Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 293996,
+ "seconds": 13.1,
+ "usage": {
+  "input": 8,
+  "output": 1052,
+  "cache_read": 250275,
+  "cache_write": 42661
+ },
+ "dollars": 0.2844,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a400d52ccc91dba76.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:8fba5d60866f34e09b31a0c26182c74ebf5a39ef866444c039c01db6877a3527"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.401,
+   "source": "sha256:d69ada451c07b1e8857175a0b8a0d4368c32f59e57e777eb5a75695d0ba2a4f1"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "CROSS WORD PUZZLE—NO. 5",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b20",
+      "b18"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(The Key to This Puzzle Will Appear Next Week)",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "b20 holds Horizontal, b18 Vertical (starts with the WNU copyright line). A line under the clues also says the solution appears in the next issue.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "77 of 95 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.857,
+     "share_valid": 0.985,
+     "says": "66 of the grid's 77 clue numbers start OCR lines in the areas named (86%, at least 40%); 66 of the 67 numbers read are start squares of the grid (99%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "not found in the OCR of s0-L000 (best 0.49)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Answer to Puzzle No. 4",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answer to Puzzle No. 4",
+    "title": "CROSS WORD PUZZLE—NO. 4"
+   },
+   "notes": "Key to the previous week's No. 4 (1925-02-07).",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One page: Cross Word Puzzle No. 5 with its clues, and the answer grid for No. 4 beneath it.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

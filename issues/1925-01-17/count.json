@@ -1,0 +1,61 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-01-17",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:e83414847417601f61df65b30b35ca958e12d1f250b2e94429ef9915e0e8610f",
+  "map.json": "sha256:3b8e45ace6c471f6b379f1e303f2a6a58205946cbfb5b6b0003309f1bfca7364"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1925-01-17",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "CROSS WORD PUZZLE—NO. 1",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "14x15",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "(The Key to This Puzzle Will Appear Next Week)",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "No. 1: grid numbers hand-written. HORIZONTAL in b17, VERTICAL in b19.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

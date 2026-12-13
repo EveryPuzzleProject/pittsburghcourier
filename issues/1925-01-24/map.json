@@ -1,0 +1,108 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-01-24",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:16Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 295091,
+ "seconds": 20.8,
+ "usage": {
+  "input": 8,
+  "output": 1780,
+  "cache_read": 250231,
+  "cache_write": 43072
+ },
+ "dollars": 0.301,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aecf2a100c8188c15.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:8329ef7762e01835f7b7e4e5958d14f33585f1eb67c130c6d14d155e1865b249"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40609,
+   "source": "sha256:4f3f5938a3f98fb2c73605f578cc3d9cbcfd3206c84afbd8c8f88dc19d4e0608"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "CROSS WORD PUZZLE—NO. 2",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b13",
+      "b2"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Solution will appenr in next issue",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Clues headed Horizontal and Vertical below the grid. b13 holds the Vertical column (and part of Horizontal); the Horizontal column falls in b2, an oversized OCR block spanning the left of the page. Also printed under the title: '(The Key to This Puzzle Will Appear Next Week)'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "66 of 425 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.771,
+     "share_valid": 0.947,
+     "says": "54 of the grid's 70 clue numbers start OCR lines in the areas named (77%, at least 40%); 54 of the 57 numbers read are start squares of the grid (95%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Answer to Puzzle No. 1",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answer to Puzzle No. 1",
+    "title": "CROSS WORD PUZZLE—NO. 1"
+   },
+   "notes": "Solved grid of the 1925-01-17 puzzle; finder reports 14x15, so a row or column may be cut off.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One puzzle (No. 2) and the answer to No. 1 on page THREE.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}
