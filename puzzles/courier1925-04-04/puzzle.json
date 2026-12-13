@@ -80,7 +80,7 @@
    "pairing_json": "issues/1925-04-04/pairing.json"
   },
   "held": [
-   "pages (solution): the key is a drawn grid (drawn by a person (rules/grids.tsv, Claude for the owner: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing"
+   "pages (solution): the key is a drawn grid (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)); 9 squares disagree with the puzzle's: a person checks the pairing"
   ]
  },
  "batches": [],
@@ -176,6 +176,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: A1 is a printed clue for a one-letter across slot (square 1, the steeple); usual numbering gives no across slot there",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:17:55Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-04-11 leaf 0"
   }
  ],
  "decision": {

@@ -2,7 +2,7 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1925-03-14",
- "made": "2026-12-13T20:44:25Z",
+ "made": "2026-12-13T21:17:55Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -34,7 +34,11 @@
     "mismatches": 18,
     "limit": 10,
     "from": "answer-layout"
-   }
+   },
+   "not_saved": [
+    "1925-03-21",
+    "1925-03-28"
+   ]
   }
  ],
  "counts": {
@@ -51,6 +55,7 @@
   "1925-03-14/pages.json": "sha256:74e4d3fc5c1910ae4af99a8a30674dbf387b79fbfb1def0ee5e6131b6740fe02",
   "1925-04-04/pages.json": "sha256:996a36d605db43d8d08c2eacc90911a0a1687ab7de88714ffe427a4405bfcf58",
   "1925-04-11/pages.json": "sha256:e65a2855ca59ece9649e056c329044720c9bd4a6ae1ff4faacf340cd9063157a",
+  "drawn": "sha256:4414e390259220d077b9dc308c5160e6c5d35712f1b59e20d1f0ed30167c2cd4",
   "rules/harvest.json": "sha256:44bcde6b73ba8e797578934a0ca4410098ae605bd94edb78612e50b039e260c7",
   "rules/pins.tsv": "none"
  }
