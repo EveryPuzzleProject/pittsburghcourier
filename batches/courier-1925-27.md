@@ -88,7 +88,7 @@ time, alongside the Planet's.
 2. **Shape**: 02-21 (the misplaced 38) and 04-04 (the one-letter 1 Across). Use the same answer as for the
    Afro-American's printed numbering.
 3. **The picture puzzles** (04-11, 04-18, 06-20): confirm each map's link on the count page (as for the Afro-American's
-   hand-ruled grids), or leave them counted. Confirm-link is in blitz #175, not yet merged. 04-11's key is on the 04-18 page
+   hand-ruled grids), or leave them counted. `blitz harvest confirm-link` (blitz #175) does it. 04-11's key is on the 04-18 page
    (puzzles.tsv), but neither the grid finder nor the map saw it; draw it once the link is confirmed.
 4. **1927-11-05**: a C. M. Brown "Two in One" puzzle, a different kind (one definitions list, three shades of square).
    Leave it out of scope, or count it as a variant.
