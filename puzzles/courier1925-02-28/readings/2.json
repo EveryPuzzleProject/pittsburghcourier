@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:ddbcfd0054835d2da39f49fdc5b58e2cc548400b8b8497faddca31ff7d421683",
+  "s2-leaf0000": "sha256:26b24911e584255079c44abcc9731b22e0ff2000dffac5fb7daf3c3b984c606b"
+ },
+ "tokens": 1084392,
+ "seconds": 77.0,
+ "made": "2026-12-13T20:12:19Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ef27e36a50426896808725cb7bdd1b383b9556929776d222e69277b3ecf6b744",
+ "doubts": "sha256:a787135e2d926563d25737b628f99266ff6cb8ee9fe421c1d040c118a3346455",
+ "notes": "GRID: 13x13 (across by down), counted on the puzzle grid on leaf0000 (\"CROSS WORD PUZZLE--NO. 7\").\n\n- Solution: the grid headed \"Answer to Puzzle No. 7\" on s2-leaf0000 (the one outlined); its number matches the puzzle's heading and its black squares match the puzzle grid square for square.\n- Heading \"CROSS WORD PUZZLE--NO. 7\" with subtitle \"(The Key to This Puzzle Will Appear Next Week)\"; no constructor named. Credit under the grid: \"(© by Western Newspaper Union.)\" -- a copyright line, not a byline, so no Author/Byline header.\n- Clue lists headed \"Horizontal.\" and \"Vertical.\"; footer \"Solution will appear in next issue.\"\n- No circled or shaded squares. Squares r1c2 (W) and r1c12 (R) are unchecked (no down word); no unclued words of 2+ letters.\n- A25 has an ink blot over the end of \"rubidium\"; A43's number is smudged but sits between 42 and 44.\n\nSELF-CHECK: script over out.xd: 31 across slots / 31 across clues, 31 down slots / 31 down clues, all clue numbers match the grid numbering, all answer lengths and letters match their slots; 0 mismatches.\n",
+ "usage": {
+  "input": 26,
+  "output": 8212,
+  "cache_read": 1015187,
+  "cache_write": 60967
+ },
+ "dollars": 0.6722,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa63b142082d4e5eb.jsonl): every model call's usage, at list prices"
+}

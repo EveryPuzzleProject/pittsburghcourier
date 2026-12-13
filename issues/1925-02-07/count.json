@@ -1,0 +1,67 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-02-07",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:f4bb581ea4d5116d9d52029a12270db586a25db7a4ba595addb506d559731752",
+  "map.json": "sha256:877f33f4a4452dd3db072e2f983c4c7c3ca08e9d0316dc2f9f231575f49ec21c"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1925-02-07",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "CROSS WORD PUZZLE—NO. 4",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x13",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "(The Key to This Puzzle Will Appear Next Week)",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Clues headed Horizontal (b12) and Vertical (b11; b11's box spans both columns). '(© by Western Newspaper Union.)' under the grid; 'Solution will appear in next issue.' under the clues.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Answer grid headed 'Answer to Puzzle No. 3' (solved grid, top of the second column, above b4/left of b8, roughly x 820-1250, y 240-500) is not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "courier1925-02-28",
+ "publication": "courier",
+ "issue": "1925-02-28",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "CROSS WORD PUZZLE—NO. 7",
+ "pages": [
+  {
+   "source": "scan:pittsburgh-courier-1925-02-28",
+   "scan": "pittsburgh-courier-1925-02-28",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    844,
+    338,
+    1553,
+    1029
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:859618332c0f): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-02-28",
+   "scan": "pittsburgh-courier-1925-02-28",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    839,
+    1025,
+    1992,
+    3756
+   ],
+   "area_from": "OCR text blocks b13, b12 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b13",
+    "b12"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-03-07",
+   "scan": "pittsburgh-courier-1925-03-07",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    1281,
+    1987,
+    1620,
+    2326
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:307a94cde0bf): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:2c8e7d580b2a03961c73a020f863d0546844da7546ee73657e88fd1afe2a397d",
+  "map_json": "sha256:c8ddddee6403110c05a79fa097056e28b275188542af1708bfed092fdfecad40",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Solution will appear in next issue",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-02-28/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:47:23Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-03-07 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:12:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:12:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:12:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "233 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:12:43Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 52, loose 9, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:12:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:12:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:14:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 1 clue(s): D3"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE--NO. 7",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Feature: Cross Word Puzzle (no title)",
+    "why": "series heading with number; unsure it counts as the title"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "Symbol for rubidium",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "rübidium",
+    "why": "speck over the u looks like an accent; probably dirt"
+   },
+   {
+    "value": "clue:A43",
+    "reading": 1,
+    "where": "A43",
+    "wrote": "Preposition",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "42",
+    "why": "clue number 43 printed faintly, its 3 resembles 2"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE--NO. 7",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Feature: CROSS WORD PUZZLE with no Title",
+    "why": "series heading with a number; may be a feature name rather than a title"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 2,
+    "where": "A25",
+    "wrote": "Symbol for rubidium",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "rubidinm",
+    "why": "ink blot over the end of the word and a mark over the u"
+   },
+   {
+    "value": "clue:A43",
+    "reading": 2,
+    "where": "A43",
+    "wrote": "Preposition",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "clue number smudged (43 vs 42); placed by order and grid"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D3",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c9": 5,
+   "r1c10": 6,
+   "r1c11": 7,
+   "r2c1": 8,
+   "r2c3": 9,
+   "r2c6": 10,
+   "r2c8": 11,
+   "r2c13": 12,
+   "r3c1": 13,
+   "r3c2": 14,
+   "r3c4": 15,
+   "r3c8": 16,
+   "r3c12": 17,
+   "r4c1": 18,
+   "r4c3": 19,
+   "r4c9": 20,
+   "r4c11": 21,
+   "r5c1": 22,
+   "r5c6": 23,
+   "r5c8": 24,
+   "r6c2": 25,
+   "r6c5": 26,
+   "r6c7": 27,
+   "r6c11": 28,
+   "r7c6": 29,
+   "r8c2": 30,
+   "r8c3": 31,
+   "r8c5": 32,
+   "r8c9": 33,
+   "r8c11": 34,
+   "r8c12": 35,
+   "r9c1": 36,
+   "r9c4": 37,
+   "r9c8": 38,
+   "r9c10": 39,
+   "r9c13": 40,
+   "r10c1": 41,
+   "r10c9": 42,
+   "r11c1": 43,
+   "r11c4": 44,
+   "r11c6": 45,
+   "r11c8": 46,
+   "r11c12": 47,
+   "r12c3": 48,
+   "r12c8": 49,
+   "r12c11": 50,
+   "r13c2": 51,
+   "r13c9": 52
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
+    "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
+   }
+  ],
+  "transcription": "sha256:ebc2c03939ab6e0922ba7c89f05a5d7e0934cb79241662a691747c77526c9b6d",
+  "inputs": {
+   "readings/1.xd": "sha256:ef27e36a50426896808725cb7bdd1b383b9556929776d222e69277b3ecf6b744",
+   "readings/1.doubts.tsv": "sha256:382d153cac8be0125e917ac7340ef89b68190e79588ea8bcb1f83512237c0b51",
+   "readings/2.xd": "sha256:ef27e36a50426896808725cb7bdd1b383b9556929776d222e69277b3ecf6b744",
+   "readings/2.doubts.tsv": "sha256:a787135e2d926563d25737b628f99266ff6cb8ee9fe421c1d040c118a3346455",
+   "compare.json": "sha256:619ca87421b3d874d5bd0813d3e7ae336130121ac192e1bc22d7853060cabdcd",
+   "trace.json": "sha256:569e266156f3369b1c9d4d6852b4296d89db81ac143854390d704e50e886e95f",
+   "checks.json": "sha256:77e9c67cc335a7d54b61797464130401cf84bf48da629ebccf43a007f1307487",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+  }
+ }
+}

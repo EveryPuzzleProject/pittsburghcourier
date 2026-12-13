@@ -1,0 +1,91 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:14:16Z",
+ "inputs": {
+  "readings/1.xd": "sha256:1c343b7577745306ce3c11586bcecd44b07dfacf3d64854f18a8a6c6718e042d",
+  "readings/2.xd": "sha256:c4ab7324ebd0e2286e6a8646349ed477d1c01acb7ed3f2282f87394c6f64c0ab",
+  "compare.json": "sha256:6c76730ac17550bfe327daa45e2b5db397746de1411df89928fd2ed8071e569f",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:eeb74f550a7de108e1a749c8054a71c1fc77848666445640f08fe3ffe290b308",
+  "trace.json": "sha256:28ca689534a2042a8573ff876827a0eeee6ed3d44a11b7d77d36f78d278ead44"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "88 clues for 88 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Note of musical scale” at D9, D72"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Note of musical scale”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Note of musical scale”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title and no Author"
+   }
+  ]
+ }
+}

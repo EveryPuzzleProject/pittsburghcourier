@@ -1,0 +1,793 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-04-25",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-04-25",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:d4afe49fabbdd69c7dc8fe6df0318a35935705be697bc487f2800307a801750c",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-04-25",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3015,
+    3946
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:20101cf9d9ccfcdeb4386befda66d2c2ff7204c020cc5aa0127329a5415b94e2"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:9933a57b5060362baa8fa8ba81aef8998aa986e929daf7d7676fd4377668fc0d"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:247218445df7fee778e71343b24ebbb6358b8e306b1f1b3bb6ac105253dbfd88"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      1781,
+      3141,
+      2036,
+      3548
+     ],
+     "quad": [
+      [
+       1782.2,
+       3140.6
+      ],
+      [
+       2035.9,
+       3143.7
+      ],
+      [
+       2031.9,
+       3547.5
+      ],
+      [
+       1780.6,
+       3540.5
+      ]
+     ],
+     "rows": 10,
+     "cols": 6,
+     "filled": false,
+     "cells": [
+      "......",
+      "......",
+      "......",
+      "......",
+      "......",
+      "..#...",
+      "......",
+      "......",
+      "......",
+      ".....#"
+     ],
+     "pitch": 39.6,
+     "from": "layout"
+    }
+   ],
+   "lines": 520,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      87,
+      190,
+      196,
+      227
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "EIGHT",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      54,
+      221,
+      799,
+      1000
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SANCTION",
+     "n": 25
+    },
+    {
+     "id": "b3",
+     "box": [
+      85,
+      1046,
+      777,
+      1190
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FUNERAL DIRECTOR",
+     "n": 7
+    },
+    {
+     "id": "b4",
+     "box": [
+      112,
+      1255,
+      768,
+      1881
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Hair Seed Magic Wonder Hair Grower",
+     "n": 28
+    },
+    {
+     "id": "b5",
+     "box": [
+      94,
+      1764,
+      410,
+      1878
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Special Prices to Druggists and",
+     "n": 5
+    },
+    {
+     "id": "b6",
+     "box": [
+      80,
+      1955,
+      1160,
+      2936
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      3
+     ],
+     "first": "Friday—Doors Open 8:30 A. M.",
+     "n": 14
+    },
+    {
+     "id": "b7",
+     "box": [
+      89,
+      2587,
+      421,
+      2884
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Your Choice",
+     "n": 5
+    },
+    {
+     "id": "b8",
+     "box": [
+      69,
+      3208,
+      1149,
+      3773
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      110
+     ],
+     "first": "Every Machine Guaranteed  Delivery at Once",
+     "n": 11
+    },
+    {
+     "id": "b9",
+     "box": [
+      430,
+      565,
+      812,
+      997
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "of a path between the mass of hu-",
+     "n": 20
+    },
+    {
+     "id": "b10",
+     "box": [
+      805,
+      586,
+      1190,
+      1890
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "on each side grasped an arm firmly",
+     "n": 65
+    },
+    {
+     "id": "b11",
+     "box": [
+      807,
+      2588,
+      1146,
+      2861
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "An Extraordinary Spe-",
+     "n": 8
+    },
+    {
+     "id": "b12",
+     "box": [
+      1137,
+      251,
+      1574,
+      3807
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "LAW",
+     "n": 168
+    },
+    {
+     "id": "b13",
+     "box": [
+      974,
+      257,
+      1135,
+      352
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OF",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      1087,
+      400,
+      1174,
+      444
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BY",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1339,
+      187,
+      1808,
+      229
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE PITTSBURGH COURIER",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      1600,
+      261,
+      2006,
+      589
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "COURIER",
+     "n": 9
+    },
+    {
+     "id": "b17",
+     "box": [
+      1586,
+      736,
+      2204,
+      1102
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "COMMON SENSE",
+     "n": 9
+    },
+    {
+     "id": "b18",
+     "box": [
+      1825,
+      1069,
+      2291,
+      1398
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "2",
+     "n": 20
+    },
+    {
+     "id": "b19",
+     "box": [
+      1766,
+      1205,
+      1793,
+      1235
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "12",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      1678,
+      1476,
+      2295,
+      1563
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hat is that which you are always",
+     "n": 2
+    },
+    {
+     "id": "b21",
+     "box": [
+      1604,
+      1908,
+      2284,
+      1979
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "a",
+     "n": 3
+    },
+    {
+     "id": "b22",
+     "box": [
+      1606,
+      2051,
+      2122,
+      2357
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "H",
+     "n": 5
+    },
+    {
+     "id": "b23",
+     "box": [
+      1586,
+      3005,
+      2793,
+      3613
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "KE A PENCIL AND BLOT OUT ALL THE UNNECESSARY LINES",
+     "n": 29
+    },
+    {
+     "id": "b24",
+     "box": [
+      1743,
+      3346,
+      1769,
+      3404
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "7",
+     "n": 2
+    },
+    {
+     "id": "b25",
+     "box": [
+      1578,
+      3624,
+      1857,
+      3801
+     ],
+     "clue_lines": 7,
+     "heading": null,
+     "numbers": [
+      2,
+      5,
+      7,
+      10,
+      12,
+      13,
+      14
+     ],
+     "first": "Acroes",
+     "n": 10
+    },
+    {
+     "id": "b26",
+     "box": [
+      1969,
+      254,
+      2347,
+      564
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "COMICS",
+     "n": 8
+    },
+    {
+     "id": "b27",
+     "box": [
+      1927,
+      3643,
+      2231,
+      3795
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "first": "Up and- Down",
+     "n": 8
+    },
+    {
+     "id": "b28",
+     "box": [
+      2512,
+      157,
+      3002,
+      513
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SATURDAY, APRIL 25, 1925",
+     "n": 9
+    },
+    {
+     "id": "b29",
+     "box": [
+      2292,
+      254,
+      2510,
+      355
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FOR",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      2346,
+      402,
+      2564,
+      589
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OMDER WHERE",
+     "n": 8
+    },
+    {
+     "id": "b31",
+     "box": [
+      2352,
+      749,
+      2567,
+      820
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "F",
+     "n": 2
+    },
+    {
+     "id": "b32",
+     "box": [
+      2220,
+      798,
+      2307,
+      826
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ce99 a",
+     "n": 1
+    },
+    {
+     "id": "b33",
+     "box": [
+      2493,
+      887,
+      2707,
+      1016
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The Magic",
+     "n": 3
+    },
+    {
+     "id": "b34",
+     "box": [
+      2352,
+      1077,
+      2396,
+      1112
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "M",
+     "n": 1
+    },
+    {
+     "id": "b35",
+     "box": [
+      2401,
+      1177,
+      2565,
+      1225
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "rawine",
+     "n": 1
+    },
+    {
+     "id": "b36",
+     "box": [
+      2454,
+      1659,
+      2820,
+      1824
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ave you ever tried",
+     "n": 4
+    },
+    {
+     "id": "b37",
+     "box": [
+      2398,
+      1931,
+      2459,
+      1981
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WINN",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      2560,
+      400,
+      2644,
+      428
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FOLKS",
+     "n": 1
+    },
+    {
+     "id": "b39",
+     "box": [
+      2594,
+      730,
+      2686,
+      759
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "c080 57INN",
+     "n": 1
+    },
+    {
+     "id": "b40",
+     "box": [
+      2740,
+      773,
+      2951,
+      823
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "COOPERATION",
+     "n": 1
+    },
+    {
+     "id": "b41",
+     "box": [
+      2734,
+      1118,
+      2852,
+      1356
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "a3",
+     "n": 4
+    },
+    {
+     "id": "b42",
+     "box": [
+      2564,
+      1175,
+      2693,
+      1268
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Easy",
+     "n": 2
+    },
+    {
+     "id": "b43",
+     "box": [
+      2582,
+      1473,
+      2648,
+      1553
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "I†",
+     "n": 2
+    },
+    {
+     "id": "b44",
+     "box": [
+      2534,
+      1532,
+      2581,
+      1556
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "eDOn",
+     "n": 1
+    },
+    {
+     "id": "b45",
+     "box": [
+      2726,
+      1559,
+      2830,
+      1624
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Answer",
+     "n": 3
+    },
+    {
+     "id": "b46",
+     "box": [
+      2559,
+      3637,
+      2671,
+      3691
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Cross Woed",
+     "n": 2
+    },
+    {
+     "id": "b47",
+     "box": [
+      2912,
+      3026,
+      2962,
+      3078
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "0088",
+     "n": 2
+    }
+   ],
+   "pointers": []
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ }
+}

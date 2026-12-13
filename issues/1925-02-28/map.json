@@ -1,0 +1,108 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-28",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:18Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 294130,
+ "seconds": 15.0,
+ "usage": {
+  "input": 8,
+  "output": 1193,
+  "cache_read": 250193,
+  "cache_write": 42736
+ },
+ "dollars": 0.2876,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8f8c919231c025eb.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:2c8e7d580b2a03961c73a020f863d0546844da7546ee73657e88fd1afe2a397d"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40661,
+   "source": "sha256:ddbcfd0054835d2da39f49fdc5b58e2cc548400b8b8497faddca31ff7d421683"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "CROSS WORD PUZZLE—NO. 7",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b13",
+      "b12"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Solution will appear in next issue",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Horizontal list in b13, Vertical list in b12 (b12's box also spans other columns' text). Heading also says '(The Key to This Puzzle Will Appear Next Week)'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "51 of 236 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.808,
+     "share_valid": 1.0,
+     "says": "42 of the grid's 52 clue numbers start OCR lines in the areas named (81%, at least 40%); 42 of the 42 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Answer to Puzzle No. 6",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Answer to Puzzle No. 6",
+    "title": "CROSS WORD PUZZLE—NO. 6"
+   },
+   "notes": "Key to the previous week's puzzle (1925-02-21 issue).",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (No. 7) and the answer grid of No. 6 on the same page.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

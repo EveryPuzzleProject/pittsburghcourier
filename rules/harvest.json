@@ -1,0 +1,87 @@
+{
+  "format": "harvest-rules/1",
+  "publication": "courier",
+  "note": "The Pittsburgh Courier, samples of its crosswords 1925-27 (blitz formats/issue-folder.md, Rules). One page an issue, saved by hand into pittsburghcourier-scans (pages.tsv, xword-ocr's folder format; issue keys pittsburgh-courier-<date>).",
+  "scans": {
+    "from": "folder",
+    "key": "pittsburgh-courier-{issue}",
+    "folder": "~/Projects/pittsburghcourier-scans"
+  },
+  "issue_list": "rules/issues.tsv",
+  "pid": "{pub}{issue}",
+  "keys": [
+    {
+      "to": "1925-03-14",
+      "where": [
+        "later issue"
+      ],
+      "window": 2,
+      "note": "'CROSS WORD PUZZLE—NO. n', '(The Key to This Puzzle Will Appear Next Week)': 'Answer to Puzzle No. n' on the next week's page (puzzles.tsv answer_seen). The issue list has only the saved pages, so a window of 2 reaches over No. 3's missing week; the pattern fit decides"
+    },
+    {
+      "from": "1925-04-04",
+      "to": "1925-04-18",
+      "where": [
+        "later issue"
+      ],
+      "window": 1,
+      "note": "the children's picture crosswords on 'COURIER COMICS FOR THE KIDDIES': the solved picture the next week (puzzles.tsv answer_seen). 04-04 to 04-18: the next saved issue is the next week"
+    },
+    {
+      "from": "1925-04-25",
+      "to": "1925-07-11",
+      "where": [
+        "later issue"
+      ],
+      "window": 0,
+      "note": "the picture crosswords whose next week is not saved (04-25: 05-02; 06-20: 06-27; 07-11: 07-18). The window counts saved issues, not weeks, so a window of 1 reached 8 weeks to two years on and the pattern fit matched these small picture grids on unrelated pages; held with no key saved"
+    },
+    {
+      "from": "1927-11-05",
+      "where": [
+        "same issue"
+      ],
+      "window": 0,
+      "note": "C. M. Brown's 'Red, White and Blue' novelty: no answer seen"
+    }
+  ],
+  "key_pitch": [
+    20,
+    110
+  ],
+  "pattern_fit": "window",
+  "pattern_fit_note": "one page an issue: every page of the window is fitted (a few seconds a puzzle)",
+  "clue_number_dash": true,
+  "clue_number_dash_note": "the clues print '1-Flapjack': a number and a dash, no full stop, as the Afro-American's bought-in puzzles of 1925",
+  "clue_headings": [
+    "horizontal",
+    "vertical",
+    "up and down"
+  ],
+  "clue_headings_note": "the numbered puzzles' lists are headed Horizontal and Vertical; the children's, Across and 'Up and Down'",
+  "map_clue_pages": true,
+  "map_clue_pages_note": "No. 1's grid is hand-numbered and the children's grids are picture-shaped: a page whose grid the finder misses is still shown to the map model, which can say 'grid missed'",
+  "scope": {
+    "crossword": {
+      "in": true,
+      "why": "the paper's crossword"
+    },
+    "diagramless": {
+      "in": true,
+      "why": "counted, held for shape"
+    },
+    "cryptic": {
+      "in": true,
+      "why": "the weekly puzzle, whatever its style"
+    },
+    "variety": {
+      "in": false,
+      "why": "not a crossword"
+    }
+  },
+  "ocr": {
+    "tiles": 2,
+    "why": "the clue lists are small newspaper type on a whole newspaper page, as on the Afro-American's and the New York World's pages, where whole-page OCR missed most clue lines"
+  },
+  "map_note": "A Black weekly newspaper's pages, one an issue, each the page that carried a crossword. Three features. 1925-01-17 to 03-14: 'CROSS WORD PUZZLE—NO. n' with '(The Key to This Puzzle Will Appear Next Week)', from No. 2 marked '(© by Western Newspaper Union.)'; the same page has 'Answer to Puzzle No. n-1', a solved grid: an answer grid, the key of the puzzle printed a week before. No. 1 (1925-01-17) has hand-written numbers in its grid. No. 4 (02-07) has an outline with cut-off corners. 1925-04-04 to 07-11: a children's picture crossword on the comics page 'COURIER COMICS FOR THE KIDDIES' (a church, a bear, a rabbit, a tree, a scarecrow, a pirate ship), clues headed 'Across' and 'Up and Down', with the solved picture of the week before beside it: still a crossword (kind crossword), shaped like a picture. 1927-11-05: 'Red, White and Blue (CROSS WORD PUZZLES—Two in One), Diagram No. 15', a proprietary novelty with squares in three shades and one list headed 'DEFINITIONS': count it as a crossword. Other grids on these pages are rare: advertisements, tables."
+}

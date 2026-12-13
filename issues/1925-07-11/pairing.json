@@ -1,0 +1,35 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-07-11",
+ "made": "2026-12-13T19:51:41Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "courier1925-07-11",
+   "title": "THE PIRATE SHIP CROSS-WORD PUZZLE",
+   "size": "10x8",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-07-11"
+   ],
+   "candidates": [],
+   "decision": "none"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "choose": 0,
+  "none": 1
+ },
+ "inputs": {
+  "1925-07-11/count.json": "sha256:de6094c71f1dd2d28787fbbb9d2d025ed5e3475ae33734938c44857a65de1191",
+  "1925-07-11/pages.json": "sha256:5bcdf76a50ef6d75387f97b45dc76b2e48376ba64edbf8206eac56baa6ea175a",
+  "rules/harvest.json": "sha256:44bcde6b73ba8e797578934a0ca4410098ae605bd94edb78612e50b039e260c7",
+  "rules/pins.tsv": "none"
+ }
+}

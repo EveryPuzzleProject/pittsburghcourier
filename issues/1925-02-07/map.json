@@ -1,0 +1,99 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-07",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:16Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 294085,
+ "seconds": 16.1,
+ "usage": {
+  "input": 8,
+  "output": 1154,
+  "cache_read": 250237,
+  "cache_write": 42686
+ },
+ "dollars": 0.2866,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0e10694bc76b4136.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:f4bb581ea4d5116d9d52029a12270db586a25db7a4ba595addb506d559731752"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40221,
+   "source": "sha256:94dffe01b77d33c46fd3c1d84ec91623fdab964e96543f743ca1b970bbd0993b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "CROSS WORD PUZZLE—NO. 4",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b11",
+      "b12"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "(The Key to This Puzzle Will Appear Next Week)",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Clues headed Horizontal (b12) and Vertical (b11; b11's box spans both columns). '(© by Western Newspaper Union.)' under the grid; 'Solution will appear in next issue.' under the clues.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "38 of 65 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.729,
+     "share_valid": 1.0,
+     "says": "35 of the grid's 48 clue numbers start OCR lines in the areas named (73%, at least 40%); 35 of the 35 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Answer grid headed 'Answer to Puzzle No. 3' (solved grid, top of the second column, above b4/left of b8, roughly x 820-1250, y 240-500) is not in the grid list."
+  }
+ ],
+ "notes": "One crossword (No. 4) and the key to No. 3 on page eighteen; the key's grid was not found by the grid finder.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

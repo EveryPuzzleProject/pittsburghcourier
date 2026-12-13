@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:2f67a0d1500018fb3059693e0f9be94f66eb231be2f4bfcb84502c8f87d545ae",
+  "s2-leaf0000": "sha256:4f3f5938a3f98fb2c73605f578cc3d9cbcfd3206c84afbd8c8f88dc19d4e0608"
+ },
+ "tokens": 1661625,
+ "seconds": 127.9,
+ "made": "2026-12-13T20:12:14Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4f84ff83d73169543614f51b58baad365577a7eec588c52e9aaee78cd8753a33",
+ "doubts": "sha256:ddd4f051b38ad14bd3b578255fa9bb8b3c94de48beee6c200e50730e64c223b0",
+ "notes": "# Notes\n\nGRID: 15x14 (15 across, 14 down), counted on the puzzle grid on leaf0000 (Pittsburgh Courier, Jan 17, 1925, \"CROSS WORD PUZZLE--NO. 1\"); black squares in the puzzle grid match the key's.\n\nSolution used: \"Answer to Puzzle No. 1\" on s2-leaf0000 (Jan 24, 1925), top left, the box outlined in s2-leaf0000_where.jpg. Its heading names Puzzle No. 1 and its black-square pattern and size match this grid exactly.\n\n- Under the title is printed \"(The Key to This Puzzle Will Appear Next Week)\"; not a header.\n- Key r8c3 is printed as F (ORF / INCANDESCFNT as written); E would fit the clues (Native metal, Glowing). Written as printed, listed as a doubt.\n- Key column 1 letters (rows 2-4) are very faint but readable.\n- Single-letter runs (r5c8 N, r11c8 S) have no across clue, as expected.\n- No circled or shaded squares. No words without clues.\n- A59 prints \"preceeding\" with no final period; D4 has a small dot after \"In\", taken as a speck.\n\nSELF-CHECK: script over out.xd grid: 46 across slots / 46 across clues, 40 down slots / 40 down clues; clue numbers match the grid numbering exactly; every answer is taken from its slot so lengths match; all rows 15 wide.\n",
+ "usage": {
+  "input": 38,
+  "output": 12568,
+  "cache_read": 1582533,
+  "cache_write": 66486
+ },
+ "dollars": 0.9004,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a782f5ccde3c0da38.jsonl): every model call's usage, at list prices"
+}

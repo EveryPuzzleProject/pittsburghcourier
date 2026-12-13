@@ -1,0 +1,64 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1927-11-05",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:3c3fd6f2974bc532c2e1fd0a10f15424b06daacd88ac5c3d0fcc8e47d9452886",
+  "map.json": "sha256:010c23260ff4fba7415afa42115b976d7eb822fa3c9b56e18c2393e74854adaa"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1927-11-05",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "Red, White and Blue",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x10",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "clues-text: 2 of 29 OCR lines start with a clue number",
+    "numbers-fit: 2 of the grid's 42 clue numbers start OCR lines in the areas named (5%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Subtitle '(CROSS WORD PUZZLES—Two in One)', 'Diagram No. 15'; three-shade novelty with one definitions list (counted as a crossword per task). The red box starts right of the printed grid's left edge: the leftmost columns, at the scan's margin, look cut off from the box. Definitions are in b4/b5 (left, partly over the scan's edge) and b6; the 'DEFINITIONS' heading is not legible on this scan.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

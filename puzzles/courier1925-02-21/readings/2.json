@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25",
+  "s2-leaf0000": "sha256:ddbcfd0054835d2da39f49fdc5b58e2cc548400b8b8497faddca31ff7d421683"
+ },
+ "tokens": 970768,
+ "seconds": 76.2,
+ "made": "2026-12-13T20:12:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7d7984c4424873551afbf01e7b6d6b76f478656aea4570406b43732765283ebd",
+ "doubts": "sha256:7bc0ea5a0c816cbadba1b3b070d2994b638400990bdf49595992172a6beb127b",
+ "notes": "GRID: 11x11 (Pittsburgh Courier, Feb 21 1925, \"Cross Word Puzzle--No. 6\", (c) by Western Newspaper Union).\n\nKey: \"Answer to Puzzle No. 6\" on s2-leaf0000 (Feb 28 1925 page), the box outlined in red. Its black-square pattern matches the puzzle grid exactly, and its heading names No. 6.\n\nNumbering: the puzzle grid prints a number 38 in r10c4 (the L of IDOLS). That square starts no across or down word (r9c4 and r11c4 are black; the across word starts at 37), and the clue lists have no 38. Because of this extra number, the printed 39, 40, 41, 42 (OBESE, TEN, EAT, SET) are what standard numbering would call 38-41. Clue labels in out.xd use the printed numbers. Recorded as a shape doubt.\n\nNo circled or shaded squares. No title beyond the series heading; no author credit.\nClue text is heavy, blurry bold type; A6 \"Kind\" is inked over but readable in outline.\n\nSELF-CHECK: 48 slots, 24 across + 24 down clues; every answer's length and letters match its slot in grid order; numbers match standard numbering through A37/D36, then the four last across clues are offset by one (printed 39-42 = standard 38-41) because of the printed spurious 38.\n",
+ "usage": {
+  "input": 24,
+  "output": 7912,
+  "cache_read": 907116,
+  "cache_write": 55716
+ },
+ "dollars": 0.6183,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a318991d42b5ea2fb.jsonl): every model call's usage, at list prices"
+}

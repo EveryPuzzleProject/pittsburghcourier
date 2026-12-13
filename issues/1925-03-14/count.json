@@ -1,0 +1,84 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-03-14",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:74e4d3fc5c1910ae4af99a8a30674dbf387b79fbfb1def0ee5e6131b6740fe02",
+  "map.json": "sha256:225c75cd87ec33d3eb010531d8e54736ad11351b781da15384e52dc737ebaf3a"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1925-03-14",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "CROSS WORD PUZZLE—NO. 9",
+   "grid": "s0-L000-g2",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "9x9",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "Solution will appear im next issue",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Horizontal clues in b23 (block also runs on into unrelated news text below); Vertical clues in b24. Marked '(© by Western Newspaper Union.)'; heading also says the key will appear next week.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "pittsburgh-courier-1925-03-14",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    1182,
+    1649,
+    1526,
+    1963
+   ],
+   "rows": 14,
+   "cols": 15,
+   "filled": true,
+   "title": "Answer to Puzzle No. 8",
+   "answers": {
+    "quote": "Answer to Puzzle No. 8",
+    "title": "CROSS WORD PUZZLE—NO. 8"
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "format": "issue-map/1",
+ "issue": "1927-11-05",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 292130,
+ "seconds": 13.5,
+ "usage": {
+  "input": 8,
+  "output": 1014,
+  "cache_read": 249129,
+  "cache_write": 41979
+ },
+ "dollars": 0.28,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a3ca30878a11367e2.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:3c3fd6f2974bc532c2e1fd0a10f15424b06daacd88ac5c3d0fcc8e47d9452886"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40517,
+   "source": "sha256:afe990c1c4ba550d6d8890f367fa3b865f7d75ad23ded0550b89d02805a6a22b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Red, White and Blue",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b4",
+      "b5",
+      "b6"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Subtitle '(CROSS WORD PUZZLES—Two in One)', 'Diagram No. 15'; three-shade novelty with one definitions list (counted as a crossword per task). The red box starts right of the printed grid's left edge: the leftmost columns, at the scan's margin, look cut off from the box. Definitions are in b4/b5 (left, partly over the scan's edge) and b6; the 'DEFINITIONS' heading is not legible on this scan.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "2 of 29 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.048,
+     "share_valid": 1.0,
+     "says": "2 of the grid's 42 clue numbers start OCR lines in the areas named (5%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One page, one puzzle at lower left; rest of the page is news.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

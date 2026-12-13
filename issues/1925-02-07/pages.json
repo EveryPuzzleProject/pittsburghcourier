@@ -1,0 +1,774 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-02-07",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-02-07",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:4e65a7ca5a9e842e97dda378d6c5e09c6f0df3acc4d5f8d6b4967fe02118528c",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-02-07",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3156,
+    3978
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:94dffe01b77d33c46fd3c1d84ec91623fdab964e96543f743ca1b970bbd0993b"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:be598ce46597f6f3d56f9fb5bcb1366edfdb7ca13a5857412fb469b3bfdb2769"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:11bcb64c6b82271e881099227998dc3b346c3139d600c6fdc6a4ffb39f84d0c7"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      1279,
+      560,
+      1994,
+      1257
+     ],
+     "quad": [
+      [
+       1278.9,
+       569.2
+      ],
+      [
+       1986.4,
+       560.3
+      ],
+      [
+       1994.2,
+       1253.4
+      ],
+      [
+       1285.9,
+       1257.2
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "____.....____",
+      "_.....#....._",
+      "_.#.......#._",
+      "_...##.##..._",
+      ".....#.......",
+      "...#.....#...",
+      ".#..#...#..#.",
+      "...#.....#...",
+      ".......#.....",
+      "_...##.##..._",
+      "_.#.......#._",
+      "_.....#....._",
+      "____.....____"
+     ],
+     "pitch": 50.8,
+     "from": "layout"
+    }
+   ],
+   "lines": 1259,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      91,
+      193,
+      1250,
+      3838
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "EIGHTEEN",
+     "n": 301
+    },
+    {
+     "id": "b2",
+     "box": [
+      96,
+      1577,
+      857,
+      3842
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      3
+     ],
+     "first": "Downingtown Industrial",
+     "n": 92
+    },
+    {
+     "id": "b3",
+     "box": [
+      584,
+      3189,
+      775,
+      3348
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SAVE",
+     "n": 2
+    },
+    {
+     "id": "b4",
+     "box": [
+      817,
+      237,
+      1251,
+      480
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MAN",
+     "n": 4
+    },
+    {
+     "id": "b5",
+     "box": [
+      994,
+      522,
+      1070,
+      586
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C",
+     "n": 3
+    },
+    {
+     "id": "b6",
+     "box": [
+      972,
+      2998,
+      1089,
+      3024
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "VIRGINIA",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      1135,
+      231,
+      1415,
+      355
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DONS",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      1274,
+      408,
+      1970,
+      531
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CROSS WORD PU",
+     "n": 2
+    },
+    {
+     "id": "b9",
+     "box": [
+      1177,
+      518,
+      1225,
+      559
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "R",
+     "n": 2
+    },
+    {
+     "id": "b10",
+     "box": [
+      1063,
+      543,
+      1089,
+      561
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "G",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      1252,
+      1258,
+      1998,
+      2071
+     ],
+     "clue_lines": 23,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      2,
+      3,
+      6,
+      9,
+      11,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      24,
+      30,
+      31,
+      32,
+      34,
+      36,
+      38,
+      42,
+      43,
+      44
+     ],
+     "first": "( by Western Newspaper Union.)",
+     "n": 40
+    },
+    {
+     "id": "b12",
+     "box": [
+      1271,
+      1275,
+      1633,
+      1742
+     ],
+     "clue_lines": 15,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      7,
+      10,
+      12,
+      16,
+      23,
+      25,
+      26,
+      27,
+      37,
+      39,
+      41,
+      46,
+      47
+     ],
+     "first": "ontal.",
+     "n": 25
+    },
+    {
+     "id": "b13",
+     "box": [
+      1247,
+      1819,
+      2017,
+      3461
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "STEUBENVILLE, O.",
+     "n": 210
+    },
+    {
+     "id": "b14",
+     "box": [
+      1254,
+      2101,
+      1629,
+      2269
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "STOPPED",
+     "n": 5
+    },
+    {
+     "id": "b15",
+     "box": [
+      1259,
+      2112,
+      1278,
+      2130
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "99",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      1176,
+      2763,
+      1241,
+      3266
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Reps.",
+     "n": 14
+    },
+    {
+     "id": "b17",
+     "box": [
+      1152,
+      3156,
+      1162,
+      3168
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "D",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      1330,
+      3505,
+      1510,
+      3601
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "take",
+     "n": 2
+    },
+    {
+     "id": "b19",
+     "box": [
+      1255,
+      3533,
+      1353,
+      3581
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Easy",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      1288,
+      3599,
+      1603,
+      3810
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ASTOR OIL",
+     "n": 8
+    },
+    {
+     "id": "b21",
+     "box": [
+      1418,
+      183,
+      1703,
+      357
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE PITTSBURGI",
+     "n": 2
+    },
+    {
+     "id": "b22",
+     "box": [
+      1451,
+      1435,
+      1536,
+      1475
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "t wood",
+     "n": 2
+    },
+    {
+     "id": "b23",
+     "box": [
+      1480,
+      3425,
+      1526,
+      3444
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Stata",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      1625,
+      3513,
+      2008,
+      3816
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Complete in Itself",
+     "n": 8
+    },
+    {
+     "id": "b25",
+     "box": [
+      2020,
+      228,
+      3105,
+      3732
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      1,
+      700
+     ],
+     "first": "TOGA",
+     "n": 219
+    },
+    {
+     "id": "b26",
+     "box": [
+      2055,
+      2719,
+      2312,
+      3513
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Your Profits",
+     "n": 38
+    },
+    {
+     "id": "b27",
+     "box": [
+      2408,
+      158,
+      3075,
+      1365
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      27
+     ],
+     "first": "SATURDAY, FEBRUARY 7,",
+     "n": 104
+    },
+    {
+     "id": "b28",
+     "box": [
+      2410,
+      1407,
+      2794,
+      1736
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      13
+     ],
+     "first": "NEW JERSEY",
+     "n": 11
+    },
+    {
+     "id": "b29",
+     "box": [
+      2437,
+      1829,
+      3058,
+      2055
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Co-Operate h",
+     "n": 12
+    },
+    {
+     "id": "b30",
+     "box": [
+      2337,
+      3587,
+      2714,
+      3834
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "We Furnish An",
+     "n": 13
+    },
+    {
+     "id": "b31",
+     "box": [
+      2818,
+      1102,
+      3061,
+      1707
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MISS VIRGINIA LISTON",
+     "n": 26
+    },
+    {
+     "id": "b32",
+     "box": [
+      2695,
+      1781,
+      2859,
+      1919
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JOIN THE",
+     "n": 3
+    },
+    {
+     "id": "b33",
+     "box": [
+      2810,
+      1889,
+      2859,
+      1918
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BE",
+     "n": 1
+    },
+    {
+     "id": "b34",
+     "box": [
+      3127,
+      860,
+      3155,
+      933
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ed",
+     "n": 2
+    },
+    {
+     "id": "b35",
+     "box": [
+      3125,
+      992,
+      3155,
+      1459
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NO",
+     "n": 16
+    },
+    {
+     "id": "b36",
+     "box": [
+      3121,
+      1905,
+      3155,
+      2413
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "R.S.",
+     "n": 21
+    },
+    {
+     "id": "b37",
+     "box": [
+      3120,
+      2568,
+      3155,
+      2711
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "alch",
+     "n": 6
+    },
+    {
+     "id": "b38",
+     "box": [
+      3119,
+      2789,
+      3155,
+      2906
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "It",
+     "n": 3
+    },
+    {
+     "id": "b39",
+     "box": [
+      2905,
+      3080,
+      3057,
+      3170
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Made By",
+     "n": 2
+    },
+    {
+     "id": "b40",
+     "box": [
+      3117,
+      3090,
+      3155,
+      3419
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "UT",
+     "n": 13
+    },
+    {
+     "id": "b41",
+     "box": [
+      3120,
+      3473,
+      3155,
+      3509
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "M",
+     "n": 2
+    },
+    {
+     "id": "b42",
+     "box": [
+      3108,
+      3692,
+      3155,
+      3756
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TH",
+     "n": 2
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Answer to Puzzle",
+     "line": "Answer to Puzzle No. 3",
+     "box": [
+      873,
+      389,
+      1251,
+      444
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

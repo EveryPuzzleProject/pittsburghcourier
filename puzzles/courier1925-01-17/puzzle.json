@@ -1,0 +1,406 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "courier1925-01-17",
+ "publication": "courier",
+ "issue": "1925-01-17",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 14
+ },
+ "title_printed": "CROSS WORD PUZZLE—NO. 1",
+ "pages": [
+  {
+   "source": "scan:pittsburgh-courier-1925-01-17",
+   "scan": "pittsburgh-courier-1925-01-17",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1856,
+    596,
+    2563,
+    1242
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:b4d51fd065cb): its quad's bounding box, grid s0-L000-g1 14x15",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-01-17",
+   "scan": "pittsburgh-courier-1925-01-17",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1818,
+    1255,
+    2593,
+    3753
+   ],
+   "area_from": "OCR text blocks b17, b19 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b17",
+    "b19"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-01-24",
+   "scan": "pittsburgh-courier-1925-01-24",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    283,
+    423,
+    648,
+    756
+   ],
+   "area_from": "the grid finder (s0-L000-g2): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:e83414847417601f61df65b30b35ca958e12d1f250b2e94429ef9915e0e8610f",
+  "map_json": "sha256:3b8e45ace6c471f6b379f1e303f2a6a58205946cbfb5b6b0003309f1bfca7364",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "(The Key to This Puzzle Will Appear Next Week)",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-01-17/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-13T19:47:23Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: pittsburgh-courier-1925-01-24 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:12:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:12:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:12:21Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "298 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:12:26Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 84, loose 2, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:12:26Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:12:26Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:14:07Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T20:14:28Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: courier1925-01-17 (its date's next free letter (pinned in fixes/xdids.tsv)), batch courier-1925-27; edition made, manifest held (not-published: the edition of the batch courier-1925-27 has not been published)",
+   "state": "shipped"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE--NO. 1",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Feature: CROSS WORD PUZZLE (no own title)",
+    "why": "heading is a generic series name with a number, may not be a title"
+   },
+   {
+    "value": "cell:r8c3",
+    "reading": 1,
+    "where": "cell r8c3",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key prints F (no bottom bar); ORE / INCANDESCENT would need E: misprint? or faded stroke"
+   },
+   {
+    "value": "cell:r2c1",
+    "reading": 1,
+    "where": "cell r2c1",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "E",
+    "why": "very faint letter in key column 1"
+   },
+   {
+    "value": "cell:r4c1",
+    "reading": 1,
+    "where": "cell r4c1",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "very faint letter in key column 1"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "In (prefix).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "In. (prefix).",
+    "why": "small dot after In, probably a speck"
+   },
+   {
+    "value": "clue:A59",
+    "reading": 1,
+    "where": "A59",
+    "wrote": "Of the preceeding",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? (preceeding; no closing period)"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE--NO. 1",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Feature: Cross Word Puzzle (numbered series)",
+    "why": "numbered series heading; title vs feature unclear"
+   },
+   {
+    "value": "cell:r8c3",
+    "reading": 2,
+    "where": "cell r8c3",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key letter looks like F; makes A41 ORF and D14 INCANDFSCENT; misprint?"
+   },
+   {
+    "value": "cell:r2c1",
+    "reading": 2,
+    "where": "cell r2c1",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "E",
+    "why": "faint letter in key"
+   },
+   {
+    "value": "clue:D45",
+    "reading": 2,
+    "where": "D45",
+    "wrote": "TU",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "W",
+    "why": "misprint? key prints TU for Tungsten (Symbol)"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c3": 14,
+   "r2c5": 15,
+   "r2c13": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c9": 19,
+   "r3c12": 20,
+   "r4c1": 21,
+   "r4c5": 22,
+   "r4c9": 23,
+   "r4c11": 24,
+   "r4c13": 25,
+   "r5c3": 26,
+   "r5c4": 27,
+   "r5c8": 28,
+   "r5c10": 29,
+   "r5c12": 30,
+   "r6c2": 31,
+   "r6c7": 32,
+   "r6c9": 33,
+   "r6c11": 34,
+   "r6c14": 35,
+   "r7c1": 36,
+   "r7c6": 37,
+   "r7c10": 38,
+   "r7c12": 39,
+   "r7c15": 40,
+   "r8c1": 41,
+   "r8c5": 42,
+   "r8c13": 43,
+   "r9c2": 44,
+   "r9c4": 45,
+   "r9c6": 46,
+   "r9c12": 47,
+   "r10c1": 48,
+   "r10c3": 49,
+   "r10c5": 50,
+   "r10c7": 51,
+   "r10c11": 52,
+   "r10c15": 53,
+   "r11c1": 54,
+   "r11c2": 55,
+   "r11c5": 56,
+   "r11c6": 57,
+   "r11c10": 58,
+   "r11c13": 59,
+   "r11c14": 60,
+   "r12c1": 61,
+   "r12c6": 62,
+   "r12c7": 63,
+   "r12c9": 64,
+   "r12c12": 65,
+   "r13c1": 66,
+   "r13c5": 67,
+   "r13c9": 68,
+   "r13c11": 69,
+   "r13c13": 70,
+   "r14c1": 71,
+   "r14c4": 72,
+   "r14c14": 73
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
+    "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
+   }
+  ],
+  "transcription": "sha256:9a4b63f6dde9336830170f6fb45de5b91f7255774c5a63e526f97be7259ea3cc",
+  "inputs": {
+   "readings/1.xd": "sha256:4f84ff83d73169543614f51b58baad365577a7eec588c52e9aaee78cd8753a33",
+   "readings/1.doubts.tsv": "sha256:ddd4f051b38ad14bd3b578255fa9bb8b3c94de48beee6c200e50730e64c223b0",
+   "readings/2.xd": "sha256:4f84ff83d73169543614f51b58baad365577a7eec588c52e9aaee78cd8753a33",
+   "readings/2.doubts.tsv": "sha256:d0620a4f8ba365efdc06732d6d06ce4e2ca6e2885bf811fca157c522fe316bfe",
+   "compare.json": "sha256:f0a2ed7f0b5e3b878cf77b92b70d281182066d06bf9a4e8d4cd38e394a68f0fb",
+   "trace.json": "sha256:a1d863f68bee9728f04d5286679b2f361164b99dcddaa2517ef4a098e559f10b",
+   "checks.json": "sha256:848d73d0a9fcfbaff32ffc20a25349689a9a1b51ccc65405d1347677b00dc370",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:a852ab1bf40569810dbce443c7a06335fdb0035452619b2162538a5265a995bd"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T20:14:28Z",
+  "xdid": "courier1925-01-17",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "courier-1925-27",
+  "xd": "xd/courier1925-01-17.xd",
+  "xd_sha256": "sha256:f8b2c98924cb4b1e9a5f2556a4bc32ca223a6db342b2ebee0a2e6d1b448b1d19",
+  "xd_fp": "6c594a26805b",
+  "transcription": "sha256:9a4b63f6dde9336830170f6fb45de5b91f7255774c5a63e526f97be7259ea3cc",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1925-01-17",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/courier1925-01-17.xd",
+   "sha256": "f8b2c98924cb4b1e9a5f2556a4bc32ca223a6db342b2ebee0a2e6d1b448b1d19",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch courier-1925-27 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0d7ba13",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
+}

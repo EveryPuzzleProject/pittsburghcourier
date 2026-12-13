@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25",
+  "s2-leaf0000": "sha256:ddbcfd0054835d2da39f49fdc5b58e2cc548400b8b8497faddca31ff7d421683"
+ },
+ "tokens": 1052349,
+ "seconds": 69.9,
+ "made": "2026-12-13T20:12:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7d7984c4424873551afbf01e7b6d6b76f478656aea4570406b43732765283ebd",
+ "doubts": "sha256:d2f1cb0d19b6b335237eb4e6ad7284079c0714f3b3d94caebb6fb664fdd216c2",
+ "notes": "GRID: 11x11 (Cross Word Puzzle No. 6, Pittsburgh Courier, Feb 21 1925, leaf0000).\nSolution: \"Answer to Puzzle No. 6\" on s2-leaf0000 (the outlined key); its title names No. 6 and its black squares match the puzzle grid exactly.\nNo circled or shaded squares. No author/byline; a line \"(© by Western Newspaper Union.)\" is printed under the grid (not a byline).\nNumbering anomaly: the grid prints number 38 in r10c4 (L of IDOLS), a square that starts neither an across nor a down word (r9c4 and r11c4 are black). No clue 38 is printed. Because of it, the printed across numbers 39-42 are one higher than standard numbering would give; clues are written with the printed numbers. Listed as a shape doubt.\nClue number digits are heavily inked/smudged in the across list but every number is fixed by the grid.\nClues D13 (\"inter-nal\") and D25 (\"spe-cial\") are split at line ends; joined.\nSELF-CHECK: script work/check.py: 11 rows all length 11; 48 slots, 48 clues (24 across, 24 down); all answers match slot letters and lengths; only mismatch is the numbering after the printed 38 (printed A39-A42 = standard A38-A41), as noted.\n",
+ "usage": {
+  "input": 26,
+  "output": 7067,
+  "cache_read": 990241,
+  "cache_write": 55015
+ },
+ "dollars": 0.6146,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a76ee7bd4d2a98ff1.jsonl): every model call's usage, at list prices"
+}

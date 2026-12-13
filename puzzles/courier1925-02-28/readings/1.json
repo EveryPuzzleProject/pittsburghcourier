@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:ddbcfd0054835d2da39f49fdc5b58e2cc548400b8b8497faddca31ff7d421683",
+  "s2-leaf0000": "sha256:26b24911e584255079c44abcc9731b22e0ff2000dffac5fb7daf3c3b984c606b"
+ },
+ "tokens": 809052,
+ "seconds": 64.1,
+ "made": "2026-12-13T20:12:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ef27e36a50426896808725cb7bdd1b383b9556929776d222e69277b3ecf6b744",
+ "doubts": "sha256:382d153cac8be0125e917ac7340ef89b68190e79588ea8bcb1f83512237c0b51",
+ "notes": "GRID: 13x13 (counted on leaf0000; symmetric, 31 across and 31 down slots).\n\n- Puzzle: \"CROSS WORD PUZZLE--NO. 7\" (Pittsburgh Courier, Feb. 28 1925 page), \"(The Key to This Puzzle Will Appear Next Week)\", credit line \"(© by Western Newspaper Union.)\" under the grid (a copyright line, not a byline; left out).\n- Clues under \"Horizontal.\" and \"Vertical.\" below the grid, same box; \"Solution will appear in next issue.\"\n- Solution: \"Answer to Puzzle No. 7\" on s2-leaf0000 (the box outlined there). Its black-square pattern matches the puzzle grid square for square, and every slot's letters fit the clues' numbering.\n- Row 1 col 12 is a white square with no number: the last letter of 5 Across (NEAR); no down word starts there. Normal.\n- No circled or shaded squares. No unclued words.\n- Clue 11 Down is broken \"Pres-/ident\" across lines: joined as \"President\".\n\nSELF-CHECK: script over out.xd's grid: all rows 13 wide; computed numbering gives across 1..52 (31 slots) and down 2..50 (31 slots), identical to the printed clue numbers; 31 across + 31 down clues = 62 slots; every answer taken from its slot so lengths match. PASS.\n",
+ "usage": {
+  "input": 20,
+  "output": 6779,
+  "cache_read": 744845,
+  "cache_write": 57408
+ },
+ "dollars": 0.5717,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a96e9abc565d8c914.jsonl): every model call's usage, at list prices"
+}

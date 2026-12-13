@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:26b24911e584255079c44abcc9731b22e0ff2000dffac5fb7daf3c3b984c606b",
+  "s2-leaf0000": "sha256:de5c87dab61e453084c0c8e41f09c77a79bc1f5cc2747b7cbf2fecffc42aa611"
+ },
+ "tokens": 1056140,
+ "seconds": 88.4,
+ "made": "2026-12-13T20:12:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:49d4a8a7ba7c00c92797a71e948dfad41a1ecf1998a427662a0b36eb8fc3d601",
+ "doubts": "sha256:ddfff1733c6e2464e497d49f0bda9caf9c8a9d6cf26c39d1121bebfe13ac9e80",
+ "notes": "GRID: 15x15 (across by down), symmetric; 72 clued words (36 across, 36 down).\n\n- Puzzle: \"CROSS WORD PUZZLE--NO. 8\" on leaf0000, The Pittsburgh Courier, with \"(The Key to This Puzzle Will Appear Next Week)\" under the heading. Under the grid: \"(© by Western Newspaper Union.)\"; that is a copyright line, not a byline, so no Author/Byline header.\n- Solution: \"Answer to Puzzle No. 8\" on s2-leaf0000 (the box outlined in s2-leaf0000_where.jpg). Its title names No. 8, and its black-square pattern matches the puzzle grid square for square.\n- The key's letters agree with every clue I checked, except A22: the clue reads \"Growth produced on organic matter (var. sp.)\" and the key prints MOULT. The T crosses D5 ELECT (\"Choose\"), so the key is consistent with itself. Written as printed.\n- A pencil or scratch line runs across the key's rows 4-5, through OARLOCK/MOULT. The letters read clearly at enlargement.\n- Clue line-end hyphens removed: A20 \"ambas-sador\", D40 \"the-osophical\".\n- No circled or shaded squares. Every grid word has a printed clue.\n\nSELF-CHECK: script over out.xd: 36 across + 36 down slots from the grid numbering = 36 + 36 clues; every clue number matches a slot; every answer is taken from its slot, so the lengths match. OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 9240,
+  "cache_read": 988959,
+  "cache_write": 57915
+ },
+ "dollars": 0.6723,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7335758d74a721e3.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,107 @@
+{
+ "scan:pittsburgh-courier-1925-02-21/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+   },
+   "made": "2026-12-13T19:26:30+00:00",
+   "output": "sha256:21482679bedec38e9bb85fb57e7509ccbe1cb23a8f7ac3fc2ea5eb8df7538c98",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-13T19:26:29+00:00",
+   "output": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+   },
+   "made": "2026-12-13T19:26:30+00:00",
+   "output": "sha256:21482679bedec38e9bb85fb57e7509ccbe1cb23a8f7ac3fc2ea5eb8df7538c98",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+   },
+   "made": "2026-12-13T19:26:54+00:00",
+   "output": "sha256:ca4fa6c994d519743a495a95c2cdbc84384738a6f2710a0029d0b1a888c79235",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:pittsburgh-courier-1925-02-21/0000#fit-450690c6dbe1be43": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:98cca03823db5c7553f5044ccc4ac4e6ad5200354e9816419e06f965568961fd",
+    "image": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+   },
+   "made": "2026-12-13T19:47:33+00:00",
+   "output": "sha256:78988f04af97754a966b8fb57bd78ea0b63b5da8ccd2ac43fcf6eb7227326b16",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 20.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:pittsburgh-courier-1925-02-21/0000#fit-a0c37448a432091b": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:647f62fdb44404d5f1c453e77fd70f94311821194f03eb6b12d57ba8a8375720",
+    "image": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+   },
+   "made": "2026-12-13T19:47:33+00:00",
+   "output": "sha256:c88d016a2812bffb0dfa43c455f0eacc4fb6559fff592784b12d236c985ae49b",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 20.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:pittsburgh-courier-1925-02-21/0000#fit-c72fe6e16ace58dc": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:de50f96d4ab53af6bb8b722890c4a26688cb05aab6c717f97ecda47ba1927f16",
+    "image": "sha256:a287e29b7fddd71cd31a2563024ef570341dcf4ce3eb7944255d1a1da09f4e25"
+   },
+   "made": "2026-12-13T19:47:33+00:00",
+   "output": "sha256:f62e4faeeda0f8cab25a1f6b3fa63f99ddd9cc4ec6c397385afdbf043cd870fe",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 20.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ }
+}

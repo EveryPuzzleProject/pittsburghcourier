@@ -1,0 +1,38 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-04-11",
+ "made": "2026-12-13T19:55:14Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "courier1925-04-11",
+   "title": "The Grizzly-Bear Cross-Word Puzzle",
+   "size": "8x10",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-04-11",
+    "1925-04-18"
+   ],
+   "candidates": [],
+   "decision": "none"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "choose": 0,
+  "none": 1
+ },
+ "inputs": {
+  "1925-04-11/count.json": "sha256:38b9ce0b6825e31335f527d45c2c0dd14d5dbad98744ad7494e65e0a66a2af36",
+  "1925-04-18/count.json": "sha256:85854a734605b4b972b44f13233d041472a2658d8d485c74d34a647f250da4b0",
+  "1925-04-11/pages.json": "sha256:e65a2855ca59ece9649e056c329044720c9bd4a6ae1ff4faacf340cd9063157a",
+  "1925-04-18/pages.json": "sha256:15fa5c40b98ff14336d135accf238a5e1c60b05c9a43f52d51d9e2049ff439ca",
+  "rules/harvest.json": "sha256:44bcde6b73ba8e797578934a0ca4410098ae605bd94edb78612e50b039e260c7",
+  "rules/pins.tsv": "none"
+ }
+}

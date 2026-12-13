@@ -1,0 +1,67 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-04-25",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:a43b80465ba1f294edde20eb3069c8cbeda537e8b4d5b01bf69a176fb54d9a64",
+  "map.json": "sha256:3105f3d5afc085336503408e93561dd837e93f600c61c909be6c9a88fde24b5e"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1925-04-25",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "The Apple Tree Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "10x6",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Children's picture crossword shaped like a tree on 'COURIER COMICS FOR THE KIDDIES'; clues headed 'Across' (b25) and 'Up and Down' (b27). Grid box looks too narrow: squares of the tree's crown extend left and right beyond the red box (rows with 7, 10, 12, 13). Solution presumably as a solved picture next week; no pointer printed.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Solved picture of last week's puzzle (Peter Rabbit, headed 'Cross Word Puzzle', b46) at lower right of the comics page, below the lumber text column, letters filled in: an answer grid the finder did not list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

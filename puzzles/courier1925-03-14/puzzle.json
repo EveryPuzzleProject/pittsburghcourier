@@ -1,0 +1,90 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "courier1925-03-14",
+ "publication": "courier",
+ "issue": "1925-03-14",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 9,
+  "rows": 9
+ },
+ "title_printed": "CROSS WORD PUZZLE—NO. 9",
+ "pages": [
+  {
+   "source": "scan:pittsburgh-courier-1925-03-14",
+   "scan": "pittsburgh-courier-1925-03-14",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    789,
+    423,
+    1499,
+    1115
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:4ced73d5f749): its quad's bounding box, grid s0-L000-g2 9x9",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:pittsburgh-courier-1925-03-14",
+   "scan": "pittsburgh-courier-1925-03-14",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    761,
+    1113,
+    1516,
+    3865
+   ],
+   "area_from": "OCR text blocks b23, b24 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b23",
+    "b24"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:74e4d3fc5c1910ae4af99a8a30674dbf387b79fbfb1def0ee5e6131b6740fe02",
+  "map_json": "sha256:225c75cd87ec33d3eb010531d8e54736ad11351b781da15384e52dc737ebaf3a",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Solution will appear im next issue",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1925-03-14/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:47:23Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:47:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  }
+ ]
+}

@@ -1,0 +1,802 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-02-28",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-02-28",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:29cec1c4e0e761d47e4bbb1b0187cb085543ae1e3efb08439b313a775cc51e98",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-02-28",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3137,
+    3935
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:ddbcfd0054835d2da39f49fdc5b58e2cc548400b8b8497faddca31ff7d421683"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:0db440cb8e8b43e85a4f89ab140dfd520c6120228a43ceb0b09492acaab7e654"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:859618332c0fca444bdaec50c865cfe6a8a18f32f47c687f683e1549ec3d04db"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:859618332c0fca444bdaec50c865cfe6a8a18f32f47c687f683e1549ec3d04db"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      844,
+      338,
+      1553,
+      1029
+     ],
+     "quad": [
+      [
+       843.9,
+       351.4
+      ],
+      [
+       1543.8,
+       338.4
+      ],
+      [
+       1552.7,
+       1022.9
+      ],
+      [
+       853.1,
+       1028.6
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "#....###....#",
+      ".#....#....#.",
+      "..#...#...#..",
+      ".....###.....",
+      "......#......",
+      "#..#.....#..#",
+      "#####...#####",
+      "#..#.....#..#",
+      "......#......",
+      ".....###.....",
+      "..#...#...#..",
+      ".#....#....#.",
+      "#....###....#"
+     ],
+     "pitch": 50.2,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      853,
+      1757,
+      1197,
+      2092
+     ],
+     "quad": [
+      [
+       853.4,
+       1762.3
+      ],
+      [
+       1192.3,
+       1756.5
+      ],
+      [
+       1197.0,
+       2087.5
+      ],
+      [
+       856.1,
+       2091.9
+      ]
+     ],
+     "rows": 11,
+     "cols": 11,
+     "filled": true,
+     "cells": [
+      "...#...#...",
+      ".....#.....",
+      "...#...#...",
+      "#.#.....#.#",
+      "....#......",
+      ".#..###..#.",
+      "......#....",
+      "#.#.....#.#",
+      "...#...#...",
+      ".....#.....",
+      "...#...#..."
+     ],
+     "pitch": 27.8,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 1510,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      61,
+      138,
+      831,
+      2798
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      171
+     ],
+     "first": "EIGHTEEN",
+     "n": 215
+    },
+    {
+     "id": "b2",
+     "box": [
+      63,
+      886,
+      450,
+      2656
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The Hope Chest Contestant, known",
+     "n": 102
+    },
+    {
+     "id": "b3",
+     "box": [
+      116,
+      2715,
+      184,
+      2831
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "O",
+     "n": 2
+    },
+    {
+     "id": "b4",
+     "box": [
+      121,
+      3125,
+      296,
+      3186
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Thia Beants Bobhed",
+     "n": 6
+    },
+    {
+     "id": "b5",
+     "box": [
+      141,
+      3245,
+      357,
+      3390
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Valet",
+     "n": 4
+    },
+    {
+     "id": "b6",
+     "box": [
+      124,
+      3477,
+      811,
+      3742
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JOIN THE",
+     "n": 16
+    },
+    {
+     "id": "b7",
+     "box": [
+      173,
+      2701,
+      590,
+      2839
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAMILTON RIFLE",
+     "n": 4
+    },
+    {
+     "id": "b8",
+     "box": [
+      310,
+      2802,
+      804,
+      3190
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ANDADDRESS.",
+     "n": 18
+    },
+    {
+     "id": "b9",
+     "box": [
+      381,
+      3255,
+      779,
+      3390
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The Safety Razor that",
+     "n": 4
+    },
+    {
+     "id": "b10",
+     "box": [
+      639,
+      3101,
+      804,
+      3191
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      23
+     ],
+     "first": "Postpaid only 89c",
+     "n": 4
+    },
+    {
+     "id": "b11",
+     "box": [
+      817,
+      157,
+      1692,
+      309
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CROSS WORD PUZZLENO. 7 Elks",
+     "n": 2
+    },
+    {
+     "id": "b12",
+     "box": [
+      1057,
+      1025,
+      1992,
+      3756
+     ],
+     "clue_lines": 25,
+     "heading": "VERTI",
+     "numbers": [
+      2,
+      5,
+      6,
+      8,
+      12,
+      14,
+      17,
+      19,
+      21,
+      23,
+      24,
+      27,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      39,
+      40,
+      45,
+      46,
+      48,
+      50
+     ],
+     "first": "(© by Western Newapaper Unlon.)",
+     "n": 202
+    },
+    {
+     "id": "b13",
+     "box": [
+      839,
+      1048,
+      1203,
+      1655
+     ],
+     "clue_lines": 26,
+     "heading": null,
+     "numbers": [
+      1,
+      11,
+      15,
+      16,
+      17,
+      18,
+      20,
+      22,
+      24,
+      25,
+      26,
+      28,
+      30,
+      34,
+      36,
+      38,
+      41,
+      42,
+      44,
+      46,
+      47,
+      48,
+      49,
+      51
+     ],
+     "first": "Horlzontal.",
+     "n": 34
+    },
+    {
+     "id": "b14",
+     "box": [
+      830,
+      1699,
+      1210,
+      1751
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Answer to Puzzle No. 6",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      832,
+      2130,
+      1221,
+      3756
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hit with a wrench, but in court Mrs.",
+     "n": 266
+    },
+    {
+     "id": "b16",
+     "box": [
+      1228,
+      3339,
+      1444,
+      3361
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"remarkable formula\"s trial",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      1235,
+      3413,
+      1600,
+      3617
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Babies Love It",
+     "n": 6
+    },
+    {
+     "id": "b18",
+     "box": [
+      1363,
+      3689,
+      1484,
+      3729
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SYRUP",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      1567,
+      158,
+      1978,
+      1773
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Elks To Stage",
+     "n": 62
+    },
+    {
+     "id": "b20",
+     "box": [
+      1443,
+      1079,
+      1564,
+      1105
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "outhwestern",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1443,
+      1164,
+      1567,
+      1257
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "cement",
+     "n": 2
+    },
+    {
+     "id": "b22",
+     "box": [
+      1443,
+      3645,
+      1595,
+      3685
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ISLOW'S",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      1515,
+      3782,
+      1529,
+      3797
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "D",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      1965,
+      127,
+      2757,
+      2697
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "JERSEY CITY NOTES",
+     "n": 323
+    },
+    {
+     "id": "b25",
+     "box": [
+      1931,
+      3152,
+      1988,
+      3183
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      2049,
+      2798,
+      3058,
+      3346
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ThePrideofNewarkLodge,No.93.I.B.P.O.E.ofW.",
+     "n": 6
+    },
+    {
+     "id": "b27",
+     "box": [
+      2053,
+      3332,
+      3061,
+      3708
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TWO ORCHESTRAS",
+     "n": 7
+    },
+    {
+     "id": "b28",
+     "box": [
+      2536,
+      60,
+      3044,
+      393
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SATURDAY, FEBRUARY 28, 192",
+     "n": 7
+    },
+    {
+     "id": "b29",
+     "box": [
+      2741,
+      449,
+      3045,
+      1391
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "between the two women and",
+     "n": 40
+    },
+    {
+     "id": "b30",
+     "box": [
+      2769,
+      1442,
+      3059,
+      2682
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      3,
+      9,
+      759
+     ],
+     "first": "Bishop I. E. Guim",
+     "n": 72
+    },
+    {
+     "id": "b31",
+     "box": [
+      3088,
+      410,
+      3136,
+      469
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "n",
+     "n": 1
+    },
+    {
+     "id": "b32",
+     "box": [
+      3093,
+      608,
+      3136,
+      1455
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "roy",
+     "n": 29
+    },
+    {
+     "id": "b33",
+     "box": [
+      3097,
+      1506,
+      3136,
+      1887
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ILA",
+     "n": 14
+    },
+    {
+     "id": "b34",
+     "box": [
+      3100,
+      2021,
+      3136,
+      2107
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "uslo",
+     "n": 2
+    },
+    {
+     "id": "b35",
+     "box": [
+      3106,
+      2493,
+      3135,
+      2551
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "136",
+     "n": 2
+    },
+    {
+     "id": "b36",
+     "box": [
+      3095,
+      2882,
+      3136,
+      3009
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Un",
+     "n": 3
+    },
+    {
+     "id": "b37",
+     "box": [
+      3109,
+      3213,
+      3136,
+      3243
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MA",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      3106,
+      3493,
+      3136,
+      3555
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "E",
+     "n": 2
+    },
+    {
+     "id": "b39",
+     "box": [
+      3116,
+      3709,
+      3136,
+      3735
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "B",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answers-elsewhere",
+     "quote": "Solution will appear in next issue",
+     "line": "Solution will appear in next issue.",
+     "box": [
+      846,
+      1625,
+      1203,
+      1655
+     ],
+     "folios": [],
+     "leaves": []
+    },
+    {
+     "kind": "answer-heading",
+     "quote": "Answer to Puzzle",
+     "line": "Answer to Puzzle No. 6",
+     "box": [
+      830,
+      1699,
+      1210,
+      1751
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 2,
+  "duplicates": 0
+ }
+}

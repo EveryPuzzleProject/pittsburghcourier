@@ -1,0 +1,267 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1927-11-05",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1927-11-05",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:4097580eaa9604ef61c45361d2da387b5e3dc270b8aaf1b2eaaba19bc7c16dd2",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1927-11-05",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3329,
+    3949
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:afe990c1c4ba550d6d8890f367fa3b865f7d75ad23ded0550b89d02805a6a22b"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:9fb91b4694c82e3a0346570bf7baa3c33283795ba99a75cff6c6030ccdf8598d"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:36cb87590c0f0b1f831d29870673d7099c3c16dcec8b09ec53d6988576943549"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      170,
+      2669,
+      738,
+      3352
+     ],
+     "quad": [
+      [
+       169.6,
+       2672.2
+      ],
+      [
+       732.3,
+       2669.3
+      ],
+      [
+       738.1,
+       3351.6
+      ],
+      [
+       172.0,
+       3348.4
+      ]
+     ],
+     "rows": 13,
+     "cols": 10,
+     "filled": false,
+     "cells": [
+      ".#.#.#...#",
+      "...#...###",
+      "..###..#..",
+      "#..#..#..#",
+      ".#.#.#....",
+      "........#.",
+      "..###.####",
+      "........#.",
+      ".#.#.#....",
+      "#..#..#..#",
+      "..###..#..",
+      "...#...###",
+      ".#.#.#...#"
+     ],
+     "pitch": 53.5,
+     "from": "layout"
+    }
+   ],
+   "lines": 728,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      52,
+      60,
+      1796,
+      837
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "COND SECTION",
+     "n": 10
+    },
+    {
+     "id": "b2",
+     "box": [
+      58,
+      1020,
+      758,
+      1141
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "e tlk on \"The One Hundredth Anniversary of the Negro Press.\"",
+     "n": 4
+    },
+    {
+     "id": "b3",
+     "box": [
+      53,
+      1215,
+      764,
+      2647
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Dr. R. R. Moton, Eugene Gordon, C. C. Spaulding, Dr. Henry M",
+     "n": 94
+    },
+    {
+     "id": "b4",
+     "box": [
+      58,
+      3376,
+      368,
+      3694
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      2
+     ],
+     "first": "t pending.)",
+     "n": 8
+    },
+    {
+     "id": "b5",
+     "box": [
+      55,
+      3376,
+      130,
+      3413
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      4
+     ],
+     "first": "4 Gover:",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      373,
+      3363,
+      765,
+      3686
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "To descrlbe clearly. '8L)",
+     "n": 20
+    },
+    {
+     "id": "b7",
+     "box": [
+      760,
+      403,
+      3147,
+      3725
+     ],
+     "clue_lines": 1,
+     "heading": "DOWN",
+     "numbers": [
+      1
+     ],
+     "first": "ture On N. Y. Radio",
+     "n": 560
+    },
+    {
+     "id": "b8",
+     "box": [
+      832,
+      643,
+      1470,
+      723
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Returns To Sunny California",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      1531,
+      217,
+      1897,
+      301
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tourier",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      2373,
+      175,
+      3101,
+      480
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FEATURES",
+     "n": 3
+    }
+   ],
+   "pointers": []
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ }
+}

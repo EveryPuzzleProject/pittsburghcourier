@@ -1,0 +1,101 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-02-14",
+ "made": "2026-12-13T19:47:38Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "courier1925-02-14",
+   "title": "CROSS WORD PUZZLE—NO. 5",
+   "size": "15x15",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-02-14",
+    "1925-02-21",
+    "1925-02-28"
+   ],
+   "candidates": [
+    {
+     "issue": "1925-02-21",
+     "page": "s0-L000",
+     "scan": "pittsburgh-courier-1925-02-21",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      1179,
+      1694,
+      1525,
+      2024
+     ],
+     "by": "grid finder",
+     "key": "s0-L000-g1",
+     "copy_of": "s0-L000-g1",
+     "window_at": null,
+     "mismatches": 1,
+     "title": "Answer to Puzzle No. 5",
+     "answers": {
+      "quote": "Answer to Puzzle No. 5",
+      "title": "CROSS WORD PUZZLE—NO. 5"
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:78988f04af97754a966b8fb57bd78ea0b63b5da8ccd2ac43fcf6eb7227326b16"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": true,
+     "rank": [
+      0,
+      1,
+      1,
+      0,
+      1
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1925-02-21",
+    "source": "scan",
+    "scan": "pittsburgh-courier-1925-02-21",
+    "leaf": 0,
+    "page": "s0-L000",
+    "box": [
+     1179,
+     1694,
+     1525,
+     2024
+    ],
+    "by": "grid finder",
+    "key": "s0-L000-g1",
+    "mismatches": 1,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1925-02-14/count.json": "sha256:c45326de267780c99a34f7d53019a607f936d5d1331e1c7e35bc2ff71632c52b",
+  "1925-02-21/count.json": "sha256:107095aa4748dc7e65c701a8530356376a0e367faa55cd9bcbb99c31dd73d85d",
+  "1925-02-28/count.json": "sha256:a757fe67178c0b9f8d3e06eb433b48b59c286218446bd3c2c51cee88f22aae2e",
+  "1925-02-14/pages.json": "sha256:8fba5d60866f34e09b31a0c26182c74ebf5a39ef866444c039c01db6877a3527",
+  "1925-02-21/pages.json": "sha256:5cd4467b2af9601fc6c93869a47b1030080e509691e19debb8e4dac26faf24d0",
+  "1925-02-28/pages.json": "sha256:2c8e7d580b2a03961c73a020f863d0546844da7546ee73657e88fd1afe2a397d",
+  "rules/harvest.json": "sha256:582276ec795c7070187956347f6390620b53222e2284e80a59cb7433242b0e55",
+  "rules/pins.tsv": "none"
+ }
+}

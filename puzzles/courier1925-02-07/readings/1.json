@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:94dffe01b77d33c46fd3c1d84ec91623fdab964e96543f743ca1b970bbd0993b",
+  "s2-leaf0000": "sha256:d69ada451c07b1e8857175a0b8a0d4368c32f59e57e777eb5a75695d0ba2a4f1"
+ },
+ "tokens": 1264947,
+ "seconds": 101.2,
+ "made": "2026-12-13T20:12:15Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:56a132189d040036a000d741b55327e774a145988170d731ecf0477639114b7c",
+ "doubts": "sha256:0f86a39b238ca28979b35d47bdede8357fe0b76cdd8f06e74a7c690f58daea18",
+ "notes": "GRID: 13x13 (irregular outline: rows 1 and 13 have 5 squares at cols 5-9; rows 2-4 and 10-12 span cols 2-12; rows 5-9 full width). Outside positions written `_`.\n\nSolution used: \"Answer to Puzzle No. 4\" on s2-leaf0000 (the outlined key); its outline and black squares match this grid square for square, and its heading names Puzzle No. 4, matching \"CROSS WORD PUZZLE--NO. 4\".\n\nHeading printed: \"(The Key to This Puzzle Will Appear Next Week)\"; credit \"(© by Western Newspaper Union.)\" under the grid (syndicator, not an author, so no Author/Byline). Footer: \"Solution will appear in next issue.\"\n\nSquares r4c7 (A) and r10c7 (S) are in no across word (single squares between blacks); they belong only to 11 Down.\n\nThe down clue for ALOE is printed with a number that looks like 18; the grid numbers it 19 (no 18 Down slot exists). Written as D19.\n\nType is worn bold; u/n and a/n are hard to tell apart (Hideous, Relating).\n\nSELF-CHECK: script over out.xd: 25 across / 27 down clues = 25 across / 27 down slots; all clue numbers match grid numbering; all answer lengths match slots. OK.\n",
+ "usage": {
+  "input": 30,
+  "output": 10170,
+  "cache_read": 1192738,
+  "cache_write": 62009
+ },
+ "dollars": 0.7521,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0292242fa4fad082.jsonl): every model call's usage, at list prices"
+}

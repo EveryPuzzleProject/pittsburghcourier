@@ -1,0 +1,63 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-04-18",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:15fa5c40b98ff14336d135accf238a5e1c60b05c9a43f52d51d9e2049ff439ca",
+  "map.json": "sha256:2b354ef1dbbf7a6170ada73f02da17d500687e59c8a6a71f01cde265b3e1a430"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1925-04-18",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "Peter Rabbit Cross Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "11x9",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 8 of the grid's 28 clue numbers start OCR lines in the areas named (29%, at least 40%); 8 of the 8 numbers read are start squares of the grid (100%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Children's picture crossword shaped like a rabbit on the 'Courier Comics for the Kiddies' page; clues headed Across (b8) and Up and Down (b16). Title split across b7 ('PETER RAB...') and b15 ('Cross Word Puzzle'). No solved picture of the previous week's puzzle seen on this page.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-04-18",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:21Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 295377,
+ "seconds": 16.1,
+ "usage": {
+  "input": 8,
+  "output": 1119,
+  "cache_read": 251247,
+  "cache_write": 43003
+ },
+ "dollars": 0.2877,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8b1217c1c91e6d1c.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:15fa5c40b98ff14336d135accf238a5e1c60b05c9a43f52d51d9e2049ff439ca"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.40744,
+   "source": "sha256:d5ab5331f3408a314c4c0785c1a62549d20dd430485ecb5f349bb809f1ab565e"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Peter Rabbit Cross Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b8",
+      "b16"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Children's picture crossword shaped like a rabbit on the 'Courier Comics for the Kiddies' page; clues headed Across (b8) and Up and Down (b16). Title split across b7 ('PETER RAB...') and b15 ('Cross Word Puzzle'). No solved picture of the previous week's puzzle seen on this page.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "8 of 23 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.286,
+     "share_valid": 1.0,
+     "says": "8 of the grid's 28 clue numbers start OCR lines in the areas named (29%, at least 40%); 8 of the 8 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One puzzle on the kids' comics page; other items (dot-to-dot, 'How many things can you find', number-code puzzle in b52) are not grids.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

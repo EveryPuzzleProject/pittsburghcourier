@@ -1,0 +1,94 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-04-04",
+ "made": "2026-12-13T19:55:20Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "courier1925-04-04",
+   "title": "Village Church",
+   "size": "8x13",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-04-04",
+    "1925-04-11"
+   ],
+   "candidates": [
+    {
+     "issue": "1925-04-11",
+     "page": "s0-L000",
+     "scan": "pittsburgh-courier-1925-04-11",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      148,
+      3577,
+      412,
+      3723
+     ],
+     "by": "grid finder",
+     "key": "s0-L000-g2",
+     "copy_of": "s0-L000-g2",
+     "window_at": null,
+     "mismatches": 9,
+     "title": "Village Church Cross-Word Puzzle",
+     "answers": {
+      "quote": "Village Church Cross-Word Puzzle",
+      "title": "Village Church"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": true,
+     "rank": [
+      0,
+      1,
+      1,
+      0,
+      9
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1925-04-11",
+    "source": "scan",
+    "scan": "pittsburgh-courier-1925-04-11",
+    "leaf": 0,
+    "page": "s0-L000",
+    "box": [
+     148,
+     3577,
+     412,
+     3723
+    ],
+    "by": "grid finder",
+    "key": "s0-L000-g2",
+    "mismatches": 9,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": true
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1925-04-04/count.json": "sha256:977cf96a016454cd319de1681db99b1e84ef8daaf07d87bc91c9da35195ad71c",
+  "1925-04-11/count.json": "sha256:38b9ce0b6825e31335f527d45c2c0dd14d5dbad98744ad7494e65e0a66a2af36",
+  "1925-04-04/pages.json": "sha256:996a36d605db43d8d08c2eacc90911a0a1687ab7de88714ffe427a4405bfcf58",
+  "1925-04-11/pages.json": "sha256:e65a2855ca59ece9649e056c329044720c9bd4a6ae1ff4faacf340cd9063157a",
+  "rules/harvest.json": "sha256:44bcde6b73ba8e797578934a0ca4410098ae605bd94edb78612e50b039e260c7",
+  "rules/pins.tsv": "none"
+ }
+}

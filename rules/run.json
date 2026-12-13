@@ -1,0 +1,10 @@
+{
+ "_about": "The Pittsburgh Courier's run rules (blitz run/decide.py). headers_not_printed: headers the paper did not print, so their absence is no reason to wait.",
+ "headers_not_printed": [
+  {
+   "header": "Author",
+   "why": "no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not)",
+   "source": "pittsburghcourier puzzles.tsv credit column (empty for all 15)"
+  }
+ ]
+}

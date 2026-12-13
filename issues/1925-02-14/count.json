@@ -1,0 +1,86 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-02-14",
+ "publication": "courier",
+ "made": "2026-12-13T19:47:23Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:8fba5d60866f34e09b31a0c26182c74ebf5a39ef866444c039c01db6877a3527",
+  "map.json": "sha256:07c4fa1d9f1fc91318c0b4daa64c3774ee10f25d5c91dd6e49eb33564bdf7476"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "courier1925-02-14",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's crossword",
+   "title": "CROSS WORD PUZZLE—NO. 5",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "solution-quote: not found in the OCR of s0-L000 (best 0.49)"
+   ],
+   "solution_pointer": {
+    "quote": "(The Key to This Puzzle Will Appear Next Week)",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "b20 holds Horizontal, b18 Vertical (starts with the WNU copyright line). A line under the clues also says the solution appears in the next issue.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g2",
+   "page": "s0-L000",
+   "scan": "pittsburgh-courier-1925-02-14",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    799,
+    2004,
+    1147,
+    2340
+   ],
+   "rows": 13,
+   "cols": 13,
+   "filled": true,
+   "title": "Answer to Puzzle No. 4",
+   "answers": {
+    "quote": "Answer to Puzzle No. 4",
+    "title": "CROSS WORD PUZZLE—NO. 4"
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

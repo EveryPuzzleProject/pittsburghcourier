@@ -1,0 +1,822 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-03-14",
+ "publication": "courier",
+ "made": "2026-12-13T19:28:49Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "up and down"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "pittsburgh-courier-1925-03-14",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:47cfbf8c6c7defb1de1ae0a99f0d95e79edb9f65aafeb73ca3f070e7f392659e",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "pittsburgh-courier-1925-03-14",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3107,
+    3949
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:de5c87dab61e453084c0c8e41f09c77a79bc1f5cc2747b7cbf2fecffc42aa611"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:0af3b7d5e7ded6f4de97561ab01bdb9145e34ea20cefbb2729ff9d013babd21e"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:4ced73d5f749ce3f9d6b5bbba93602faf7715a5ada44103e2684965d14a7e34e"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:4ced73d5f749ce3f9d6b5bbba93602faf7715a5ada44103e2684965d14a7e34e"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      1182,
+      1649,
+      1526,
+      1963
+     ],
+     "quad": [
+      [
+       1182.8,
+       1649.9
+      ],
+      [
+       1525.9,
+       1649.3
+      ],
+      [
+       1525.4,
+       1961.7
+      ],
+      [
+       1181.8,
+       1963.2
+      ]
+     ],
+     "rows": 14,
+     "cols": 15,
+     "filled": true,
+     "cells": [
+      "#......#......#",
+      ".......#.......",
+      "...#.......#...",
+      "....#.....#....",
+      ".....#...#.....",
+      "#.....#.#.....#",
+      "###....#....###",
+      "#.....#.#.....#",
+      ".....#...#.....",
+      "....#.....#....",
+      "...#.......#...",
+      ".......#.......",
+      "#......#......#",
+      "##....###....##"
+     ],
+     "pitch": 23.3,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      789,
+      423,
+      1499,
+      1115
+     ],
+     "quad": [
+      [
+       789.5,
+       422.9
+      ],
+      [
+       1498.4,
+       429.1
+      ],
+      [
+       1499.0,
+       1115.0
+      ],
+      [
+       794.8,
+       1110.6
+      ]
+     ],
+     "rows": 9,
+     "cols": 9,
+     "filled": false,
+     "cells": [
+      "....#....",
+      ".........",
+      "..#...#..",
+      "....#....",
+      "#..###..#",
+      "....#....",
+      "..#...#..",
+      ".........",
+      "....#...."
+     ],
+     "pitch": 68.1,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 1010,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      0,
+      163,
+      42,
+      210
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "925",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      67,
+      165,
+      767,
+      2580
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      14,
+      93
+     ],
+     "first": "SATURDAY, MARCH 14, 1925",
+     "n": 209
+    },
+    {
+     "id": "b3",
+     "box": [
+      78,
+      681,
+      151,
+      753
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "David D",
+     "n": 4
+    },
+    {
+     "id": "b4",
+     "box": [
+      135,
+      693,
+      204,
+      715
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Woody,",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      73,
+      801,
+      374,
+      1818
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      76
+     ],
+     "first": "Timothy Bi Bell,",
+     "n": 38
+    },
+    {
+     "id": "b6",
+     "box": [
+      0,
+      920,
+      48,
+      1490
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      67
+     ],
+     "first": "oroide",
+     "n": 28
+    },
+    {
+     "id": "b7",
+     "box": [
+      0,
+      1875,
+      47,
+      1947
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ridially",
+     "n": 2
+    },
+    {
+     "id": "b8",
+     "box": [
+      0,
+      2006,
+      47,
+      2187
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "10.",
+     "n": 6
+    },
+    {
+     "id": "b9",
+     "box": [
+      0,
+      2570,
+      50,
+      2697
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SS",
+     "n": 4
+    },
+    {
+     "id": "b10",
+     "box": [
+      97,
+      2619,
+      277,
+      2771
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Valet",
+     "n": 4
+    },
+    {
+     "id": "b11",
+     "box": [
+      0,
+      2791,
+      55,
+      2863
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "'s",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      88,
+      3033,
+      163,
+      3062
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Fig and made",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      85,
+      3199,
+      735,
+      3435
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Co-Operate in",
+     "n": 12
+    },
+    {
+     "id": "b14",
+     "box": [
+      96,
+      3518,
+      201,
+      3623
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "“3 1N 1\"",
+     "n": 5
+    },
+    {
+     "id": "b15",
+     "box": [
+      109,
+      3736,
+      206,
+      3800
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NO.",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      153,
+      3909,
+      174,
+      3937
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "2",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      212,
+      679,
+      365,
+      725
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Orange, N. J.:",
+     "n": 2
+    },
+    {
+     "id": "b18",
+     "box": [
+      306,
+      2635,
+      707,
+      2771
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The Safety Razor that",
+     "n": 4
+    },
+    {
+     "id": "b19",
+     "box": [
+      225,
+      2840,
+      729,
+      3102
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      23
+     ],
+     "first": "STYLE BOOK",
+     "n": 19
+    },
+    {
+     "id": "b20",
+     "box": [
+      159,
+      3030,
+      213,
+      3090
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Bodbed",
+     "n": 3
+    },
+    {
+     "id": "b21",
+     "box": [
+      319,
+      3165,
+      442,
+      3193
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JOIN THE",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      178,
+      3507,
+      727,
+      3857
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      50
+     ],
+     "first": "MALT",
+     "n": 19
+    },
+    {
+     "id": "b23",
+     "box": [
+      761,
+      1130,
+      1159,
+      3865
+     ],
+     "clue_lines": 15,
+     "heading": null,
+     "numbers": [
+      1,
+      9,
+      11,
+      13,
+      14,
+      16,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      27,
+      31,
+      32
+     ],
+     "first": "Horlzontal.",
+     "n": 149
+    },
+    {
+     "id": "b24",
+     "box": [
+      1006,
+      1113,
+      1516,
+      1562
+     ],
+     "clue_lines": 9,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      4,
+      7,
+      8,
+      10,
+      15,
+      17,
+      20,
+      22
+     ],
+     "first": "(© by Western Newspaper Union,)",
+     "n": 21
+    },
+    {
+     "id": "b25",
+     "box": [
+      1296,
+      193,
+      1676,
+      398
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE PITTSBURGH COU",
+     "n": 3
+    },
+    {
+     "id": "b26",
+     "box": [
+      1236,
+      207,
+      1253,
+      229
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      1387,
+      1389,
+      1536,
+      1653
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "rly Ger-",
+     "n": 6
+    },
+    {
+     "id": "b28",
+     "box": [
+      1229,
+      1627,
+      1322,
+      1653
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PASS",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      1153,
+      1977,
+      1549,
+      3861
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MAN KILLED",
+     "n": 81
+    },
+    {
+     "id": "b30",
+     "box": [
+      1518,
+      236,
+      2312,
+      1753
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "PARKER FACTION WINS",
+     "n": 61
+    },
+    {
+     "id": "b31",
+     "box": [
+      1583,
+      1827,
+      1817,
+      2131
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "YO",
+     "n": 3
+    },
+    {
+     "id": "b32",
+     "box": [
+      1593,
+      2237,
+      1676,
+      2323
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Pene",
+     "n": 2
+    },
+    {
+     "id": "b33",
+     "box": [
+      1591,
+      2435,
+      3032,
+      2594
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "All th",
+     "n": 7
+    },
+    {
+     "id": "b34",
+     "box": [
+      1630,
+      3399,
+      2251,
+      3803
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "EREE SAMPLE",
+     "n": 6
+    },
+    {
+     "id": "b35",
+     "box": [
+      1915,
+      610,
+      2304,
+      1748
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Johnson, L. B. Vaughn, Dr. R. L.",
+     "n": 56
+    },
+    {
+     "id": "b36",
+     "box": [
+      1784,
+      1893,
+      3050,
+      2131
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MONTHS—OR COSTS YOU NOTHING.",
+     "n": 2
+    },
+    {
+     "id": "b37",
+     "box": [
+      1956,
+      2152,
+      2665,
+      2227
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAIR GROWER",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      1869,
+      3318,
+      2768,
+      3366
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The above photo is of Dr. Delano and his family, and appears",
+     "n": 2
+    },
+    {
+     "id": "b39",
+     "box": [
+      2302,
+      190,
+      3046,
+      1747
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SEVENTEEN",
+     "n": 91
+    },
+    {
+     "id": "b40",
+     "box": [
+      2075,
+      2367,
+      2536,
+      2418
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AND WITHOUT LUSTRE?",
+     "n": 1
+    },
+    {
+     "id": "b41",
+     "box": [
+      2364,
+      3415,
+      2941,
+      3774
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "COUPON",
+     "n": 10
+    },
+    {
+     "id": "b42",
+     "box": [
+      2681,
+      408,
+      3073,
+      1742
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "York City, being, prominently con-",
+     "n": 77
+    },
+    {
+     "id": "b43",
+     "box": [
+      2800,
+      2317,
+      3027,
+      2366
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "IS IT DULL",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answers-elsewhere",
+     "quote": "Solution will appear im next issue",
+     "line": "Solution will appear im next issue.",
+     "box": [
+      785,
+      1522,
+      1144,
+      1548
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

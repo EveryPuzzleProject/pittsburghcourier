@@ -1,0 +1,101 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:12:38Z",
+ "inputs": {
+  "readings/1.xd": "sha256:7d7984c4424873551afbf01e7b6d6b76f478656aea4570406b43732765283ebd",
+  "readings/2.xd": "sha256:7d7984c4424873551afbf01e7b6d6b76f478656aea4570406b43732765283ebd",
+  "compare.json": "sha256:2845e3633ff442ad31e297a797d0a5b3241f19fe0c1f593d6df59af88da8fd1f",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:71ede541c7a08a85c705d9d0e5fc5456782ee60802cf003d402fdd4ce61a7158",
+  "trace.json": "sha256:c0f06759b5742bdb4470b7dcc8f0bb0b6ddf53b59e0817106663a423a2351c22"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 5,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "11x11"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "48 clues for 48 slots; no clue for A38; no slot for A42"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A39, A40, A41; reading 2: answer not the slot's: A39, A40, A41"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "48 clues for 48 slots; no clue for A38; no slot for A42"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A39, A40, A41"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "48 clues for 48 slots; no clue for A38; no slot for A42"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A39, A40, A41"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}
