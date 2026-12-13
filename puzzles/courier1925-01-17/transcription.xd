@@ -1,4 +1,4 @@
-Title: CROSS WORD PUZZLE--NO. 1
+Number: 1
 
 
 AB#DIETETICS#PS
@@ -106,4 +106,6 @@ D67. A continent. ~ SA
 D69. Titanium (Symbol). ~ TI
 
 
+Publication rule: Title “CROSS WORD PUZZLE--NO. 1” is the series heading and its number: Number: 1: Nos. 1-9 of 1925 print only the paper's heading 'CROSS WORD PUZZLE—NO. n' over each puzzle; the number is the puzzle's, the heading the series' (rules/run.json title_numbers; pittsburghcourier puzzles.tsv heading column)
+Publication rule: no Title: the numbered series (Nos. 1-9) prints no title of its own, only 'CROSS WORD PUZZLE—NO. n' (title_numbers makes it Number) (rules/run.json headers_not_printed; pittsburghcourier puzzles.tsv heading column)
 Publication rule: no Author: no puzzle of 1925 names a maker: the numbered series (Nos. 1-9) prints only '(© by Western Newspaper Union.)' from No. 2 on, No. 1 nothing, and the children's picture crosswords nothing (their page's comic panels are signed COBB SHINN, the puzzles are not) (rules/run.json headers_not_printed; pittsburghcourier puzzles.tsv credit column (empty for all 15))

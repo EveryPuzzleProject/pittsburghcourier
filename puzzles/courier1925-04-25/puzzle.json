@@ -61,7 +61,7 @@
   },
   "doubts": [],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "none",
    "pairing_json": "issues/1925-04-25/pairing.json"
   },
@@ -91,6 +91,12 @@
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T20:44:25Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
   }
  ]
 }

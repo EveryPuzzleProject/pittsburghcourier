@@ -1,8 +1,8 @@
 {
  "format": "issue-pairing/1",
- "version": "pair/1",
+ "version": "pair/2",
  "issue": "1925-03-14",
- "made": "2026-12-13T19:47:38Z",
+ "made": "2026-12-13T20:44:25Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -19,23 +19,39 @@
     "1925-04-11"
    ],
    "candidates": [],
-   "decision": "none"
+   "decision": "none",
+   "nearest": {
+    "issue": "1925-03-14",
+    "scan": "pittsburgh-courier-1925-03-14",
+    "leaf": 0,
+    "box": [
+     1182,
+     1649,
+     1526,
+     1963
+    ],
+    "key": "s0-L000-g1",
+    "mismatches": 18,
+    "limit": 10,
+    "from": "answer-layout"
+   }
   }
  ],
  "counts": {
   "paired": 0,
   "pinned": 0,
+  "unsolved": 0,
   "choose": 0,
   "none": 1
  },
  "inputs": {
   "1925-03-14/count.json": "sha256:7e0c7b35bb21ba0d06cf9d99a147a84abe88433a049a5253c3ec7ab262367587",
   "1925-04-04/count.json": "sha256:977cf96a016454cd319de1681db99b1e84ef8daaf07d87bc91c9da35195ad71c",
-  "1925-04-11/count.json": "sha256:ee7069bad0f43df7f9b2b2c49a91e0065405319c629cfd3c24975780a547fad8",
+  "1925-04-11/count.json": "sha256:38b9ce0b6825e31335f527d45c2c0dd14d5dbad98744ad7494e65e0a66a2af36",
   "1925-03-14/pages.json": "sha256:74e4d3fc5c1910ae4af99a8a30674dbf387b79fbfb1def0ee5e6131b6740fe02",
   "1925-04-04/pages.json": "sha256:996a36d605db43d8d08c2eacc90911a0a1687ab7de88714ffe427a4405bfcf58",
-  "1925-04-11/pages.json": "sha256:463be0837ab3805f88631605b313d8f63f616874ebb804dc316f524426a80c96",
-  "rules/harvest.json": "sha256:582276ec795c7070187956347f6390620b53222e2284e80a59cb7433242b0e55",
+  "1925-04-11/pages.json": "sha256:e65a2855ca59ece9649e056c329044720c9bd4a6ae1ff4faacf340cd9063157a",
+  "rules/harvest.json": "sha256:44bcde6b73ba8e797578934a0ca4410098ae605bd94edb78612e50b039e260c7",
   "rules/pins.tsv": "none"
  }
 }

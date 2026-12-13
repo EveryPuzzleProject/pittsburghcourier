@@ -1,8 +1,8 @@
 {
  "format": "issue-pairing/1",
- "version": "pair/1",
+ "version": "pair/2",
  "issue": "1925-04-18",
- "made": "2026-12-13T19:47:38Z",
+ "made": "2026-12-13T20:44:25Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -76,6 +76,7 @@
  "counts": {
   "paired": 1,
   "pinned": 0,
+  "unsolved": 0,
   "choose": 0,
   "none": 0
  },
@@ -84,7 +85,7 @@
   "1925-04-25/count.json": "sha256:3ea01021658e65a3e0f8f2329a03ba71910d0be1229a7f8b02849b8f4685e362",
   "1925-04-18/pages.json": "sha256:15fa5c40b98ff14336d135accf238a5e1c60b05c9a43f52d51d9e2049ff439ca",
   "1925-04-25/pages.json": "sha256:a43b80465ba1f294edde20eb3069c8cbeda537e8b4d5b01bf69a176fb54d9a64",
-  "rules/harvest.json": "sha256:582276ec795c7070187956347f6390620b53222e2284e80a59cb7433242b0e55",
+  "rules/harvest.json": "sha256:44bcde6b73ba8e797578934a0ca4410098ae605bd94edb78612e50b039e260c7",
   "rules/pins.tsv": "none"
  }
 }

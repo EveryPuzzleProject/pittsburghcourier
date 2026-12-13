@@ -61,10 +61,10 @@
   },
   "doubts": [],
   "held": [
-   "pages (solution): no printed key in the window fits the puzzle's black squares"
+   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-03-14 pittsburgh-courier-1925-03-14 leaf 0 box [1182, 1649, 1526, 1963], answer-layout: 18 squares disagree, at most 10 for a fit)"
   ],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "none",
    "pairing_json": "issues/1925-03-14/pairing.json"
   }
@@ -85,6 +85,12 @@
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T20:44:25Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
   }
  ]
 }

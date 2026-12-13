@@ -1,8 +1,8 @@
 {
  "format": "issue-pairing/1",
- "version": "pair/1",
+ "version": "pair/2",
  "issue": "1925-04-04",
- "made": "2026-12-13T19:55:20Z",
+ "made": "2026-12-13T20:44:25Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -31,7 +31,8 @@
       412,
       3723
      ],
-     "by": "grid finder",
+     "by": "drawn grid",
+     "drawn": "drawn by a person (rules/grids.tsv, Claude for the owner: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)",
      "key": "s0-L000-g2",
      "copy_of": "s0-L000-g2",
      "window_at": null,
@@ -57,6 +58,7 @@
    ],
    "decision": "paired",
    "paired": {
+    "drawn": "drawn by a person (rules/grids.tsv, Claude for the owner: answer grid the finder missed; picture-shaped (Village Church), bounding rectangle drawn: cells outside the outline are picture, not squares; tool read only 3 blacks, most shaded squares missed)",
     "issue": "1925-04-11",
     "source": "scan",
     "scan": "pittsburgh-courier-1925-04-11",
@@ -68,7 +70,7 @@
      412,
      3723
     ],
-    "by": "grid finder",
+    "by": "drawn grid",
     "key": "s0-L000-g2",
     "mismatches": 9,
     "relation": "next issue",
@@ -80,6 +82,7 @@
  "counts": {
   "paired": 1,
   "pinned": 0,
+  "unsolved": 0,
   "choose": 0,
   "none": 0
  },
